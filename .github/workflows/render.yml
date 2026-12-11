@@ -60,17 +60,22 @@ jobs:
             *..*) echo "error: output path must not contain '..': $OUT" >&2; exit 1 ;;
           esac
 
+          # Reject paths ending in a slash (a directory, not a file)
+          case "$OUT" in
+            */) echo "error: output path must be a file, not a directory: $OUT" >&2; exit 1 ;;
+          esac
+
           # Require the path to resolve inside output/
           case "$OUT" in
             output/*) ;;
             *) echo "error: output path must be inside output/: $OUT" >&2; exit 1 ;;
           esac
 
-          # Reject the directory itself; a file path is required
-          if [ "$OUT" = "output" ] || [ "$OUT" = "output/" ]; then
-            echo "error: output path must be a file inside output/, not the directory itself" >&2
-            exit 1
-          fi
+          # Require the .mp4 extension
+          case "$OUT" in
+            *.mp4) ;;
+            *) echo "error: output path must have a .mp4 extension: $OUT" >&2; exit 1 ;;
+          esac
 
           echo "output=$OUT" >> "$GITHUB_OUTPUT"
 

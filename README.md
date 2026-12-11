@@ -126,9 +126,8 @@ Exact pinned versions (all `0.6.2`, a coherent stable release):
 
 - `@anime-studio/core` — formats, validation, rigs, scenes, camera, lighting, FX, SVG output
 - `@anime-studio/kit` — `cartoonCharacter`, `humanCharacter`, `animalCharacter`, and the ready-made character kit
-- `@anime-studio/rigid` — `prepareScene` (compile + rigid-body bake) for rendering
 - `@anime-studio/director` — `check`, `direct`, `describeKit` for whole-episode staging
-- `@anime-studio/cli` — the local `toon` CLI (validate, describe, render, video)
+- `@anime-studio/cli` — the local `toon` CLI (validate, describe, render, video); supplies `@anime-studio/rigid` transitively for rigid-body baking
 - `tsx` (dev dependency) — runs the official Director examples and TypeScript staging scripts
 
 `npm ci` must work from a clean checkout; `package-lock.json` is committed.
