@@ -1,0 +1,84 @@
+name: Render animeStudio sequence
+
+on:
+  workflow_dispatch:
+    inputs:
+      sequence:
+        description: "Path to the toon-sequence document to render"
+        required: true
+        default: "sequence.sequence.json"
+      output:
+        description: "Output MP4 path (relative, inside output/)"
+        required: false
+        default: "output/render.mp4"
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install FFmpeg and ffprobe
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Resolve sequence path
+        id: resolve
+        env:
+          SEQUENCE: ${{ github.event.inputs.sequence }}
+        run: |
+          SEQ="$SEQUENCE"
+          if [ ! -f "$SEQ" ]; then
+            echo "error: sequence file not found: $SEQ" >&2
+            exit 1
+          fi
+          echo "sequence=$SEQ" >> "$GITHUB_OUTPUT"
+
+      - name: Validate sequence with toon CLI
+        env:
+          SEQUENCE: ${{ steps.resolve.outputs.sequence }}
+        run: ./node_modules/.bin/toon validate "$SEQUENCE"
+
+      - name: Render video with toon CLI
+        env:
+          SEQUENCE: ${{ steps.resolve.outputs.sequence }}
+          OUTPUT: ${{ github.event.inputs.output }}
+        run: |
+          SEQ="$SEQUENCE"
+          OUT="${OUTPUT:-output/render.mp4}"
+          mkdir -p "$(dirname "$OUT")"
+          ./node_modules/.bin/toon video "$SEQ" -o "$OUT"
+
+      - name: Verify rendered MP4 with ffprobe
+        id: verify
+        env:
+          OUTPUT: ${{ github.event.inputs.output }}
+        run: |
+          OUT="${OUTPUT:-output/render.mp4}"
+          if [ ! -f "$OUT" ]; then
+            echo "error: rendered MP4 not found: $OUT" >&2
+            exit 1
+          fi
+          DURATION="$(ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 "$OUT")"
+          if [ -z "$DURATION" ]; then
+            echo "error: ffprobe could not read the MP4: $OUT" >&2
+            exit 1
+          fi
+          echo "output=$OUT" >> "$GITHUB_OUTPUT"
+          echo "duration=$DURATION" >> "$GITHUB_OUTPUT"
+
+      - name: Upload MP4 as artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: animestudio-render
+          path: ${{ steps.verify.outputs.output }}
+          retention-days: 30
