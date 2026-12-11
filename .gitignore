@@ -7,10 +7,6 @@ output/
 *.webm
 *.mov
 *.gif
-*.png
-*.svg
-*.wav
-*.mp3
 
 # Environment and logs
 .env

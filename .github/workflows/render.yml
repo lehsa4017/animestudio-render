@@ -32,7 +32,7 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y ffmpeg
 
       - name: Resolve sequence path
-        id: resolve
+        id: resolve-sequence
         env:
           SEQUENCE: ${{ github.event.inputs.sequence }}
         run: |
@@ -43,27 +43,58 @@ jobs:
           fi
           echo "sequence=$SEQ" >> "$GITHUB_OUTPUT"
 
+      - name: Resolve and validate output path
+        id: resolve-output
+        env:
+          OUTPUT: ${{ github.event.inputs.output }}
+        run: |
+          OUT="${OUTPUT:-output/render.mp4}"
+
+          # Reject absolute paths
+          case "$OUT" in
+            /*) echo "error: output path must be relative: $OUT" >&2; exit 1 ;;
+          esac
+
+          # Reject path traversal
+          case "$OUT" in
+            *..*) echo "error: output path must not contain '..': $OUT" >&2; exit 1 ;;
+          esac
+
+          # Require the path to resolve inside output/
+          case "$OUT" in
+            output/*) ;;
+            *) echo "error: output path must be inside output/: $OUT" >&2; exit 1 ;;
+          esac
+
+          # Reject the directory itself; a file path is required
+          if [ "$OUT" = "output" ] || [ "$OUT" = "output/" ]; then
+            echo "error: output path must be a file inside output/, not the directory itself" >&2
+            exit 1
+          fi
+
+          echo "output=$OUT" >> "$GITHUB_OUTPUT"
+
       - name: Validate sequence with toon CLI
         env:
-          SEQUENCE: ${{ steps.resolve.outputs.sequence }}
+          SEQUENCE: ${{ steps.resolve-sequence.outputs.sequence }}
         run: ./node_modules/.bin/toon validate "$SEQUENCE"
 
       - name: Render video with toon CLI
         env:
-          SEQUENCE: ${{ steps.resolve.outputs.sequence }}
-          OUTPUT: ${{ github.event.inputs.output }}
+          SEQUENCE: ${{ steps.resolve-sequence.outputs.sequence }}
+          OUTPUT: ${{ steps.resolve-output.outputs.output }}
         run: |
           SEQ="$SEQUENCE"
-          OUT="${OUTPUT:-output/render.mp4}"
+          OUT="$OUTPUT"
           mkdir -p "$(dirname "$OUT")"
           ./node_modules/.bin/toon video "$SEQ" -o "$OUT"
 
       - name: Verify rendered MP4 with ffprobe
         id: verify
         env:
-          OUTPUT: ${{ github.event.inputs.output }}
+          OUTPUT: ${{ steps.resolve-output.outputs.output }}
         run: |
-          OUT="${OUTPUT:-output/render.mp4}"
+          OUT="$OUTPUT"
           if [ ! -f "$OUT" ]; then
             echo "error: rendered MP4 not found: $OUT" >&2
             exit 1
