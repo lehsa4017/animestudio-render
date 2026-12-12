@@ -1,0 +1,970 @@
+{
+  "format": "toon-scene",
+  "version": 1,
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "duration": 26.82,
+  "clock": 45.25,
+  "background": "#2a1f2a",
+  "characters": {
+    "eli": "./characters/eli.toon.json",
+    "dog": "./characters/dog.toon.json"
+  },
+  "camera": {
+    "x": 640,
+    "y": 360,
+    "zoom": 1,
+    "bounds": [
+      -400,
+      0,
+      1680,
+      720
+    ]
+  },
+  "layers": [
+    {
+      "id": "walls",
+      "art": "<rect x=\"-400\" y=\"-200\" width=\"2080\" height=\"1120\" fill=\"#2a1f2a\"/>",
+      "parallax": 1,
+      "z": -100
+    },
+    {
+      "id": "floor",
+      "art": "<rect x=\"-800\" y=\"580\" width=\"2880\" height=\"200\" fill=\"#3d2d3d\"/><path d=\"M-800 580 H2080\" stroke=\"#4a3a4a\" stroke-width=\"2\"/>",
+      "parallax": 1,
+      "z": -60
+    },
+    {
+      "id": "heater",
+      "art": "<g fill='#8a5a6a' stroke='#5a3a4a' stroke-width='2'><rect x=\"1000\" y=\"540\" width=\"120\" height=\"40\"/><rect x=\"1010\" y=\"548\" width=\"100\" height=\"24\" fill=\"#c98a5a\" opacity=\"0.6\"/></g>",
+      "parallax": 1,
+      "z": -40
+    },
+    {
+      "id": "rain-window",
+      "art": "<g><line x1=\"-100\" y1=\"</g>",
+      "parallax": 0,
+      "z": 200
+    }
+  ],
+  "actors": [
+    {
+      "id": "eli",
+      "character": "eli",
+      "x": 1060,
+      "y": 580,
+      "scale": 0.8,
+      "flip": false,
+      "z": 2
+    },
+    {
+      "id": "dog",
+      "character": "dog",
+      "x": 900,
+      "y": 580,
+      "scale": 0.5,
+      "flip": false,
+      "z": 2
+    }
+  ],
+  "props": [],
+  "tracks": {},
+  "script": [
+    {
+      "at": 0,
+      "actor": "eli",
+      "action": "play",
+      "clip": "idle",
+      "loop": true,
+      "layer": -1,
+      "fadeIn": 0
+    },
+    {
+      "at": 0,
+      "actor": "eli",
+      "action": "pose",
+      "control": "emotion",
+      "value": "happy",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "actor": "eli",
+      "action": "pose",
+      "control": "view",
+      "value": "profile",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "actor": "dog",
+      "action": "play",
+      "clip": "idle",
+      "loop": true,
+      "layer": -1,
+      "fadeIn": 0
+    },
+    {
+      "at": 0,
+      "actor": "dog",
+      "action": "pose",
+      "control": "emotion",
+      "value": "happy",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "actor": "dog",
+      "action": "pose",
+      "control": "view",
+      "value": "profile",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "action": "camera",
+      "frame": [
+        "eli",
+        "dog"
+      ],
+      "padding": 260,
+      "minZoom": 1,
+      "maxZoom": 1.15,
+      "blend": 1.2,
+      "band": [
+        138,
+        610
+      ]
+    },
+    {
+      "at": 0.25,
+      "action": "camera",
+      "frame": [
+        "eli",
+        "dog"
+      ],
+      "padding": 140,
+      "minZoom": 1,
+      "maxZoom": 2.4,
+      "blend": 1.2,
+      "band": [
+        104,
+        591
+      ]
+    },
+    {
+      "at": 0.483,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 0.549,
+      "actor": "dog",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 0.603,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 0.669,
+      "actor": "dog",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 2.596,
+      "actor": "dog",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 2.716,
+      "actor": "dog",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 2.853,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 2.973,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 4.639,
+      "actor": "dog",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 4.759,
+      "actor": "dog",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 5.237,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 5.357,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 6.15,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 6.15,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 6.15,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 6.15,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 6.15,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 6.15,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 6.15,
+      "actor": "eli",
+      "action": "play",
+      "clip": "present",
+      "loop": false,
+      "fadeIn": 0.25,
+      "fadeOut": 0.3
+    },
+    {
+      "at": 6.677,
+      "actor": "dog",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 6.797,
+      "actor": "dog",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 7.617,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 7.737,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 8.71,
+      "actor": "dog",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 8.83,
+      "actor": "dog",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 9.936,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 10.056,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 10.814,
+      "actor": "dog",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 10.934,
+      "actor": "dog",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 12.249,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 12.25,
+      "actor": "dog",
+      "action": "pose",
+      "control": "emotion",
+      "value": "happy",
+      "duration": 0.35
+    },
+    {
+      "at": 12.25,
+      "action": "camera",
+      "frame": [
+        "dog"
+      ],
+      "on": "face",
+      "padding": 110,
+      "minZoom": 1.6,
+      "maxZoom": 2.8,
+      "blend": 0.8
+    },
+    {
+      "at": 12.369,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 12.913,
+      "actor": "dog",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 13.033,
+      "actor": "dog",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 14.577,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 14.697,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 14.951,
+      "actor": "dog",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 15.071,
+      "actor": "dog",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 15.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "y",
+      "value": 763,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 15.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.ground.y",
+      "value": -228.75,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 15.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "ik.footF.mix",
+      "value": 0,
+      "duration": 0.3
+    },
+    {
+      "at": 15.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "ik.footB.mix",
+      "value": 0,
+      "duration": 0.3
+    },
+    {
+      "at": 15.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.footF.rotation",
+      "value": -70,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 15.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.footB.rotation",
+      "value": -70,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 15.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.legF1.rotation",
+      "value": -86,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 15.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.legF1.turn",
+      "value": -6,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 15.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.legF2.rotation",
+      "value": 4,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 15.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.legB1.rotation",
+      "value": -86,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 15.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.legB1.turn",
+      "value": 6,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 15.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.legB2.rotation",
+      "value": 4,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 15.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.body.rotation",
+      "value": 16,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 15.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 25.05,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 15.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": -4.31,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 15.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 15.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": 5.78,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 15.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": -71.3,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 15.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 15.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": 25.05,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 15.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": 4.31,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 15.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 15.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": 5.78,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 15.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": 71.3,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 15.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 15.25,
+      "actor": "eli",
+      "action": "pose",
+      "control": "emotion",
+      "value": "calm",
+      "duration": 0.35
+    },
+    {
+      "at": 16.91,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 16.993,
+      "actor": "dog",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 17.03,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 17.113,
+      "actor": "dog",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 17.57,
+      "actor": "dog",
+      "action": "set",
+      "channel": "rotation",
+      "value": -3,
+      "duration": 0.18,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 17.75,
+      "actor": "dog",
+      "action": "lookAt",
+      "target": null
+    },
+    {
+      "at": 17.75,
+      "actor": "dog",
+      "action": "walkTo",
+      "x": 1197,
+      "duration": 6.602,
+      "clip": "walk"
+    },
+    {
+      "at": 17.75,
+      "actor": "dog",
+      "action": "pose",
+      "control": "emotion",
+      "value": "sleep",
+      "duration": 0.35
+    },
+    {
+      "at": 17.75,
+      "action": "camera",
+      "frame": [
+        "eli"
+      ],
+      "on": "face",
+      "padding": 110,
+      "minZoom": 1.6,
+      "maxZoom": 2.8,
+      "blend": 0.8
+    },
+    {
+      "at": 17.75,
+      "actor": "dog",
+      "action": "set",
+      "channel": "rotation",
+      "value": 5,
+      "duration": 0.25,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 19.228,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 19.348,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 21.552,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 21.672,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 21.75,
+      "actor": "eli",
+      "action": "pose",
+      "control": "emotion",
+      "value": "happy",
+      "duration": 0.35
+    },
+    {
+      "at": 21.75,
+      "actor": "dog",
+      "action": "pose",
+      "control": "emotion",
+      "value": "happy",
+      "duration": 0.35
+    },
+    {
+      "at": 21.75,
+      "action": "camera",
+      "frame": [
+        "eli",
+        "dog"
+      ],
+      "padding": 140,
+      "minZoom": 1,
+      "maxZoom": 2.4,
+      "blend": 4,
+      "band": [
+        293,
+        699
+      ],
+      "lag": 1.4
+    },
+    {
+      "at": 23.861,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 23.981,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 24.352,
+      "actor": "dog",
+      "action": "set",
+      "channel": "rotation",
+      "value": -2.5,
+      "duration": 0.15,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 24.502,
+      "actor": "dog",
+      "action": "set",
+      "channel": "rotation",
+      "value": 0,
+      "duration": 0.3,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 25.136,
+      "actor": "dog",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 25.256,
+      "actor": "dog",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 26.175,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 26.295,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    }
+  ]
+}

@@ -142,13 +142,12 @@ Exact pinned versions (all `0.6.2`, a coherent stable release):
 
 ## What this repository intentionally does NOT contain
 
-- No sample characters, sets, narration, story files, scenes, sequences, or demo assets
 - No custom animation engine, custom story parser, or alternative Director
 - No custom production framework or TypeScript helper wrappers
 - No TTS service, voice-generation dependency, paid API, or LLM integration
 - No web app, dashboard, or GUI
 - No Remotion (not a documented production requirement yet)
-- No rendered media (no MP4, PNG frames, contact sheets)
+- No rendered media committed to Git (generated MP4s live in `output/`, git-ignored)
 
 ## Persistent operating instructions
 

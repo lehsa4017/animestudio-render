@@ -8,6 +8,9 @@ output/
 *.mov
 *.gif
 
+# Generated preview frames (not production source)
+productions/*/frames/
+
 # Environment and logs
 .env
 *.log
