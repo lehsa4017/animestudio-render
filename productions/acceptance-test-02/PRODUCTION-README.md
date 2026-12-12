@@ -20,5 +20,5 @@ See `BEAT-LEDGER.md` for the full event → visual action mapping.
 ``
 ## Notes
 - No lighting block (resvg crash with rigged characters, upstream 0.6.2 bug)
-- No rain particles (dog + rain crashes resvg); rain drawn as SVG streaks
+- Rain particles in street scene (Eli alone — safe); drawn rain streaks elsewhere
 - Silent video (no audio per workflow rules)

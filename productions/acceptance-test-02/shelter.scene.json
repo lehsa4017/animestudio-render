@@ -49,13 +49,13 @@
     },
     {
       "id": "bench",
-      "art": "<g stroke='#6a5a4a' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' fill='#8a7a6a'><rect x='650' y='574' width='190' height='10'/><rect x='675' y='578' width='10' height='34'/><rect x='815' y='578' width='10' height='34'/></g>",
+      "art": "<g stroke='#6a5a4a' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' fill='#8a7a6a'><rect x='640' y='485' width='190' height='10'/><rect x='650' y='485' width='10' height='95'/><rect x='820' y='485' width='10' height='95'/></g>",
       "parallax": 1,
       "z": 2
     },
     {
       "id": "rain",
-      "art": "<g><line x1=\"-100\" y1=\"-100\" x2=\"-104\" y2=\"-85\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"-3\" y1=\"31\" x2=\"-7\" y2=\"47\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"94\" y1=\"162\" x2=\"90\" y2=\"179\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"191\" y1=\"293\" x2=\"187\" y2=\"311\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"288\" y1=\"424\" x2=\"284\" y2=\"443\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"385\" y1=\"555\" x2=\"381\" y2=\"575\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"482\" y1=\"686\" x2=\"478\" y2=\"707\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"579\" y1=\"817\" x2=\"575\" y2=\"839\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"676\" y1=\"28\" x2=\"672\" y2=\"51\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"773\" y1=\"159\" x2=\"769\" y2=\"183\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"870\" y1=\"290\" x2=\"866\" y2=\"305\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"967\" y1=\"421\" x2=\"963\" y2=\"437\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"1064\" y1=\"552\" x2=\"1060\" y2=\"569\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"1161\" y1=\"683\" x2=\"1157\" y2=\"701\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"-22\" y1=\"814\" x2=\"-26\" y2=\"833\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"75\" y1=\"25\" x2=\"71\" y2=\"45\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"172\" y1=\"156\" x2=\"168\" y2=\"177\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"269\" y1=\"287\" x2=\"265\" y2=\"309\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"366\" y1=\"418\" x2=\"362\" y2=\"441\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"463\" y1=\"549\" x2=\"459\" y2=\"573\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"560\" y1=\"680\" x2=\"556\" y2=\"695\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"657\" y1=\"811\" x2=\"653\" y2=\"827\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"754\" y1=\"22\" x2=\"750\" y2=\"39\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"851\" y1=\"153\" x2=\"847\" y2=\"171\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"948\" y1=\"284\" x2=\"944\" y2=\"303\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"1045\" y1=\"415\" x2=\"1041\" y2=\"435\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"1142\" y1=\"546\" x2=\"1138\" y2=\"567\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"-41\" y1=\"677\" x2=\"-45\" y2=\"699\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"56\" y1=\"808\" x2=\"52\" y2=\"831\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"153\" y1=\"19\" x2=\"149\" y2=\"43\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"250\" y1=\"150\" x2=\"246\" y2=\"165\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"347\" y1=\"281\" x2=\"343\" y2=\"297\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"444\" y1=\"412\" x2=\"440\" y2=\"429\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"541\" y1=\"543\" x2=\"537\" y2=\"561\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"638\" y1=\"674\" x2=\"634\" y2=\"693\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"735\" y1=\"805\" x2=\"731\" y2=\"825\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"832\" y1=\"16\" x2=\"828\" y2=\"37\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"929\" y1=\"147\" x2=\"925\" y2=\"169\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"1026\" y1=\"278\" x2=\"1022\" y2=\"301\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"1123\" y1=\"409\" x2=\"1119\" y2=\"433\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/></g>",
+      "art": "<g><line x1=\"-100\" y1=\"-100\" x2=\"-104\" y2=\"-85\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"-3\" y1=\"31\" x2=\"-7\" y2=\"47\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"94\" y1=\"162\" x2=\"90\" y2=\"179\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"191\" y1=\"293\" x2=\"187\" y2=\"311\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"288\" y1=\"424\" x2=\"284\" y2=\"443\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"385\" y1=\"555\" x2=\"381\" y2=\"575\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"482\" y1=\"686\" x2=\"478\" y2=\"707\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"579\" y1=\"817\" x2=\"575\" y2=\"839\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"676\" y1=\"28\" x2=\"672\" y2=\"51\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"773\" y1=\"159\" x2=\"769\" y2=\"183\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"870\" y1=\"290\" x2=\"866\" y2=\"305\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"967\" y1=\"421\" x2=\"963\" y2=\"437\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"1064\" y1=\"552\" x2=\"1060\" y2=\"569\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"1161\" y1=\"683\" x2=\"1157\" y2=\"701\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"-22\" y1=\"814\" x2=\"-26\" y2=\"833\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"75\" y1=\"25\" x2=\"71\" y2=\"45\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"172\" y1=\"156\" x2=\"168\" y2=\"177\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"269\" y1=\"287\" x2=\"265\" y2=\"309\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"366\" y1=\"418\" x2=\"362\" y2=\"441\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"463\" y1=\"549\" x2=\"459\" y2=\"573\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"560\" y1=\"680\" x2=\"556\" y2=\"695\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"657\" y1=\"811\" x2=\"653\" y2=\"827\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"754\" y1=\"22\" x2=\"750\" y2=\"39\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"851\" y1=\"153\" x2=\"847\" y2=\"171\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"948\" y1=\"284\" x2=\"944\" y2=\"303\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"1045\" y1=\"415\" x2=\"1041\" y2=\"435\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"1142\" y1=\"546\" x2=\"1138\" y2=\"567\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"-41\" y1=\"677\" x2=\"-45\" y2=\"699\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"56\" y1=\"808\" x2=\"52\" y2=\"831\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/><line x1=\"153\" y1=\"19\" x2=\"149\" y2=\"43\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.7\"/></g>",
       "parallax": 0,
       "z": 200
     }
@@ -64,7 +64,7 @@
     {
       "id": "eli",
       "character": "eli",
-      "x": 640,
+      "x": 300,
       "y": 580,
       "scale": 0.8,
       "flip": false,
@@ -91,7 +91,7 @@
     {
       "id": "scarf",
       "art": "<rect x=\"-18\" y=\"-4\" width=\"36\" height=\"8\" fill=\"#d4a373\" rx=\"2\"/>",
-      "x": 640,
+      "x": 300,
       "y": 576,
       "z": 4
     }
@@ -100,7 +100,7 @@
     "props.bag.x": [
       [
         4.25,
-        592,
+        348,
         "sineInOut"
       ]
     ],
@@ -342,6 +342,15 @@
       "ease": "sineIn"
     },
     {
+      "at": 3.17,
+      "actor": "eli",
+      "action": "set",
+      "channel": "rotation",
+      "value": -3,
+      "duration": 0.18,
+      "ease": "sineInOut"
+    },
+    {
       "at": 3.175,
       "actor": "dog",
       "action": "set",
@@ -360,195 +369,42 @@
       "ease": "sineIn"
     },
     {
-      "at": 3.391,
+      "at": 3.35,
+      "actor": "eli",
+      "action": "lookAt",
+      "target": null
+    },
+    {
+      "at": 3.35,
+      "actor": "eli",
+      "action": "pose",
+      "control": "head",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 3.35,
+      "actor": "eli",
+      "action": "walkTo",
+      "x": 640,
+      "duration": 0.8
+    },
+    {
+      "at": 3.35,
       "actor": "eli",
       "action": "set",
-      "channel": "bones.pupils.x",
-      "value": 2,
-      "duration": 0.03,
-      "ease": "sineOut"
-    },
-    {
-      "at": 3.511,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.pupils.x",
-      "value": 0,
-      "duration": 0.03,
-      "ease": "sineIn"
-    },
-    {
-      "at": 4.25,
-      "action": "release",
-      "actor": "eli",
-      "prop": "scarf"
-    },
-    {
-      "at": 4.25,
-      "action": "grab",
-      "actor": "eli",
-      "prop": "scarf",
-      "anchor": "handB",
-      "fit": [
-        {
-          "point": [
-            0,
-            -2
-          ],
-          "anchor": "palmB"
-        },
-        {
-          "point": [
-            0,
-            -52
-          ],
-          "angle": -90,
-          "fixed": true
-        }
-      ]
-    },
-    {
-      "at": 4.25,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armF1.rotation",
-      "value": 0,
-      "duration": 0,
-      "ease": "easeInOut"
-    },
-    {
-      "at": 4.25,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armF1.spread",
-      "value": 0,
-      "duration": 0,
-      "ease": "easeInOut"
-    },
-    {
-      "at": 4.25,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armF1.turn",
-      "value": 0,
-      "duration": 0,
-      "ease": "easeInOut"
-    },
-    {
-      "at": 4.25,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armF2.rotation",
-      "value": 0,
-      "duration": 0,
-      "ease": "easeInOut"
-    },
-    {
-      "at": 4.25,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armF2.spread",
-      "value": 0,
-      "duration": 0,
-      "ease": "easeInOut"
-    },
-    {
-      "at": 4.25,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armF2.turn",
-      "value": 0,
-      "duration": 0,
-      "ease": "easeInOut"
-    },
-    {
-      "at": 4.25,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armF1.clipMix",
-      "value": 1,
-      "duration": 0.2,
+      "channel": "rotation",
+      "value": 5,
+      "duration": 0.25,
       "ease": "sineInOut"
     },
     {
-      "at": 4.25,
+      "at": 4,
       "actor": "eli",
       "action": "set",
-      "channel": "bones.armF2.clipMix",
-      "value": 1,
-      "duration": 0.2,
-      "ease": "sineInOut"
-    },
-    {
-      "at": 4.25,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armB1.rotation",
-      "value": 0.04,
-      "duration": 0,
-      "ease": "easeInOut"
-    },
-    {
-      "at": 4.25,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armB1.spread",
-      "value": -15.63,
-      "duration": 0,
-      "ease": "easeInOut"
-    },
-    {
-      "at": 4.25,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armB1.turn",
+      "channel": "rotation",
       "value": 0,
-      "duration": 0,
-      "ease": "easeInOut"
-    },
-    {
-      "at": 4.25,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armB2.rotation",
-      "value": -70.04,
-      "duration": 0,
-      "ease": "easeInOut"
-    },
-    {
-      "at": 4.25,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armB2.turn",
-      "value": -28.57,
-      "duration": 0,
-      "ease": "easeInOut"
-    },
-    {
-      "at": 4.25,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armB2.spread",
-      "value": 0,
-      "duration": 0,
-      "ease": "easeInOut"
-    },
-    {
-      "at": 4.25,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armB1.clipMix",
-      "value": 0,
-      "duration": 0,
-      "ease": "sineInOut"
-    },
-    {
-      "at": 4.25,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armB2.clipMix",
-      "value": 0,
-      "duration": 0,
+      "duration": 0.25,
       "ease": "sineInOut"
     },
     {
@@ -569,8 +425,8 @@
       "at": 4.25,
       "actor": "eli",
       "action": "walkTo",
-      "x": 580,
-      "duration": 0.536,
+      "x": 560,
+      "duration": 2.321,
       "clip": "walk"
     },
     {
@@ -780,24 +636,6 @@
     {
       "at": 4.902,
       "actor": "dog",
-      "action": "set",
-      "channel": "bones.pupils.x",
-      "value": 0,
-      "duration": 0.03,
-      "ease": "sineIn"
-    },
-    {
-      "at": 5.072,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.pupils.x",
-      "value": -2,
-      "duration": 0.03,
-      "ease": "sineOut"
-    },
-    {
-      "at": 5.192,
-      "actor": "eli",
       "action": "set",
       "channel": "bones.pupils.x",
       "value": 0,
@@ -1461,8 +1299,8 @@
       "at": 12.25,
       "actor": "dog",
       "action": "walkTo",
-      "x": 880,
-      "duration": 0.889,
+      "x": 870,
+      "duration": 0.667,
       "clip": "walk"
     },
     {
@@ -1495,7 +1333,7 @@
       "ease": "sineInOut"
     },
     {
-      "at": 13.139,
+      "at": 12.917,
       "actor": "dog",
       "action": "set",
       "channel": "rotation",
@@ -1504,7 +1342,7 @@
       "ease": "sineInOut"
     },
     {
-      "at": 13.289,
+      "at": 13.067,
       "actor": "dog",
       "action": "set",
       "channel": "rotation",
@@ -1675,8 +1513,8 @@
       "at": 18.25,
       "actor": "dog",
       "action": "walkTo",
-      "x": 443,
-      "duration": 9.713,
+      "x": 423,
+      "duration": 9.935,
       "clip": "walk"
     },
     {
@@ -1821,11 +1659,368 @@
       "ease": "sineIn"
     },
     {
-      "at": 25.25,
+      "at": 24.458,
+      "actor": "eli",
+      "action": "set",
+      "channel": "behaviors.blink.mix",
+      "value": 0,
+      "duration": 0
+    },
+    {
+      "at": 24.65,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.ground.y",
+      "value": 0,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 24.65,
+      "actor": "eli",
+      "action": "set",
+      "channel": "parts.shadow.opacity",
+      "value": 1,
+      "duration": 0.3
+    },
+    {
+      "at": 24.65,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 0,
+      "duration": 0.45,
+      "ease": "easeOut"
+    },
+    {
+      "at": 24.65,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": 0,
+      "duration": 0.45,
+      "ease": "easeOut"
+    },
+    {
+      "at": 24.65,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.legF1.rotation",
+      "value": 0,
+      "duration": 0.45,
+      "ease": "easeOut"
+    },
+    {
+      "at": 24.65,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.legF2.rotation",
+      "value": 0,
+      "duration": 0.45,
+      "ease": "easeOut"
+    },
+    {
+      "at": 24.65,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.legF1.turn",
+      "value": 0,
+      "duration": 0.45,
+      "ease": "easeOut"
+    },
+    {
+      "at": 24.65,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.legF1.spread",
+      "value": 0,
+      "duration": 0.45,
+      "ease": "easeOut"
+    },
+    {
+      "at": 24.65,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.legF2.turn",
+      "value": 0,
+      "duration": 0.45,
+      "ease": "easeOut"
+    },
+    {
+      "at": 24.65,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.legF2.spread",
+      "value": 0,
+      "duration": 0.45,
+      "ease": "easeOut"
+    },
+    {
+      "at": 24.65,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 0,
+      "duration": 0.45,
+      "ease": "easeOut"
+    },
+    {
+      "at": 24.65,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 0,
+      "duration": 0.45,
+      "ease": "easeOut"
+    },
+    {
+      "at": 24.65,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.45,
+      "ease": "easeOut"
+    },
+    {
+      "at": 24.65,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.45,
+      "ease": "easeOut"
+    },
+    {
+      "at": 24.65,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.footF.rotation",
+      "value": 0,
+      "duration": 0.45,
+      "ease": "easeOut"
+    },
+    {
+      "at": 24.65,
       "actor": "eli",
       "action": "set",
       "channel": "bones.armB1.rotation",
-      "value": -10.83,
+      "value": 0,
+      "duration": 0.45,
+      "ease": "easeOut"
+    },
+    {
+      "at": 24.65,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": 0,
+      "duration": 0.45,
+      "ease": "easeOut"
+    },
+    {
+      "at": 24.65,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.legB1.rotation",
+      "value": 0,
+      "duration": 0.45,
+      "ease": "easeOut"
+    },
+    {
+      "at": 24.65,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.legB2.rotation",
+      "value": 0,
+      "duration": 0.45,
+      "ease": "easeOut"
+    },
+    {
+      "at": 24.65,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.legB1.turn",
+      "value": 0,
+      "duration": 0.45,
+      "ease": "easeOut"
+    },
+    {
+      "at": 24.65,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.legB1.spread",
+      "value": 0,
+      "duration": 0.45,
+      "ease": "easeOut"
+    },
+    {
+      "at": 24.65,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.legB2.turn",
+      "value": 0,
+      "duration": 0.45,
+      "ease": "easeOut"
+    },
+    {
+      "at": 24.65,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.legB2.spread",
+      "value": 0,
+      "duration": 0.45,
+      "ease": "easeOut"
+    },
+    {
+      "at": 24.65,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": 0,
+      "duration": 0.45,
+      "ease": "easeOut"
+    },
+    {
+      "at": 24.65,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": 0,
+      "duration": 0.45,
+      "ease": "easeOut"
+    },
+    {
+      "at": 24.65,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.45,
+      "ease": "easeOut"
+    },
+    {
+      "at": 24.65,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.45,
+      "ease": "easeOut"
+    },
+    {
+      "at": 24.65,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.footB.rotation",
+      "value": 0,
+      "duration": 0.45,
+      "ease": "easeOut"
+    },
+    {
+      "at": 24.65,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.body.rotation",
+      "value": 0,
+      "duration": 0.45,
+      "ease": "easeOut"
+    },
+    {
+      "at": 24.65,
+      "actor": "eli",
+      "action": "reach",
+      "chain": "footF",
+      "target": null,
+      "duration": 0.45
+    },
+    {
+      "at": 24.65,
+      "actor": "eli",
+      "action": "reach",
+      "chain": "footB",
+      "target": null,
+      "duration": 0.45
+    },
+    {
+      "at": 24.65,
+      "actor": "eli",
+      "action": "set",
+      "channel": "y",
+      "value": 580,
+      "duration": 0.5,
+      "ease": "backOut"
+    },
+    {
+      "at": 24.661,
+      "actor": "eli",
+      "action": "set",
+      "channel": "behaviors.blink.mix",
+      "value": 1,
+      "duration": 0
+    },
+    {
+      "at": 24.95,
+      "actor": "eli",
+      "action": "set",
+      "channel": "ik.footF.mix",
+      "value": 1,
+      "duration": 0.3
+    },
+    {
+      "at": 24.95,
+      "actor": "eli",
+      "action": "set",
+      "channel": "ik.footB.mix",
+      "value": 1,
+      "duration": 0.3
+    },
+    {
+      "at": 24.958,
+      "actor": "eli",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": "closed",
+      "duration": 0
+    },
+    {
+      "at": 25,
+      "actor": "eli",
+      "action": "pose",
+      "control": "view",
+      "value": "q24",
+      "duration": 0
+    },
+    {
+      "at": 25.083,
+      "actor": "eli",
+      "action": "pose",
+      "control": "view",
+      "value": "half",
+      "duration": 0
+    },
+    {
+      "at": 25.083,
+      "actor": "eli",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 25.167,
+      "actor": "eli",
+      "action": "pose",
+      "control": "view",
+      "value": "front",
+      "duration": 0
+    },
+    {
+      "at": 25.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -10.68,
       "duration": 0.1,
       "ease": "easeIn"
     },
@@ -1833,10 +2028,184 @@
       "at": 25.25,
       "actor": "eli",
       "action": "set",
-      "channel": "bones.armB1.spread",
-      "value": -9.75,
+      "channel": "bones.armF1.spread",
+      "value": 9.82,
       "duration": 0.1,
       "ease": "easeIn"
+    },
+    {
+      "at": 25.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.1,
+      "ease": "easeIn"
+    },
+    {
+      "at": 25.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -70.65,
+      "duration": 0.1,
+      "ease": "easeIn"
+    },
+    {
+      "at": 25.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 34.45,
+      "duration": 0.1,
+      "ease": "easeIn"
+    },
+    {
+      "at": 25.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.1,
+      "ease": "easeIn"
+    },
+    {
+      "at": 25.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.clipMix",
+      "value": 0,
+      "duration": 0.4,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 25.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.clipMix",
+      "value": 0,
+      "duration": 0.4,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 25.25,
+      "action": "release",
+      "actor": "eli",
+      "prop": "scarf"
+    },
+    {
+      "at": 25.25,
+      "action": "grab",
+      "actor": "eli",
+      "prop": "scarf",
+      "anchor": "handB",
+      "fit": [
+        {
+          "point": [
+            0,
+            -2
+          ],
+          "anchor": "palmB"
+        },
+        {
+          "point": [
+            0,
+            -52
+          ],
+          "angle": -90,
+          "fixed": true
+        }
+      ]
+    },
+    {
+      "at": 25.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 0,
+      "duration": 0,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 25.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 0,
+      "duration": 0,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 25.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 25.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": 0,
+      "duration": 0,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 25.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 25.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 0,
+      "duration": 0,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 25.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.clipMix",
+      "value": 1,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 25.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.clipMix",
+      "value": 1,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 25.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": 0.04,
+      "duration": 0,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 25.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": -15.63,
+      "duration": 0,
+      "ease": "easeInOut"
     },
     {
       "at": 25.25,
@@ -1844,26 +2213,26 @@
       "action": "set",
       "channel": "bones.armB1.turn",
       "value": 0,
-      "duration": 0.1,
-      "ease": "easeIn"
+      "duration": 0,
+      "ease": "easeInOut"
     },
     {
       "at": 25.25,
       "actor": "eli",
       "action": "set",
       "channel": "bones.armB2.rotation",
-      "value": -70.48,
-      "duration": 0.1,
-      "ease": "easeIn"
+      "value": -70.04,
+      "duration": 0,
+      "ease": "easeInOut"
     },
     {
       "at": 25.25,
       "actor": "eli",
       "action": "set",
       "channel": "bones.armB2.turn",
-      "value": -34.39,
-      "duration": 0.1,
-      "ease": "easeIn"
+      "value": -28.57,
+      "duration": 0,
+      "ease": "easeInOut"
     },
     {
       "at": 25.25,
@@ -1871,8 +2240,8 @@
       "action": "set",
       "channel": "bones.armB2.spread",
       "value": 0,
-      "duration": 0.1,
-      "ease": "easeIn"
+      "duration": 0,
+      "ease": "easeInOut"
     },
     {
       "at": 25.25,
@@ -1880,7 +2249,7 @@
       "action": "set",
       "channel": "bones.armB1.clipMix",
       "value": 0,
-      "duration": 0.4,
+      "duration": 0,
       "ease": "sineInOut"
     },
     {
@@ -1889,8 +2258,36 @@
       "action": "set",
       "channel": "bones.armB2.clipMix",
       "value": 0,
-      "duration": 0.4,
+      "duration": 0,
       "ease": "sineInOut"
+    },
+    {
+      "at": 25.25,
+      "actor": "eli",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 25.25,
+      "actor": "eli",
+      "action": "lookAt",
+      "target": null
+    },
+    {
+      "at": 25.25,
+      "actor": "eli",
+      "action": "pose",
+      "control": "head",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 25.25,
+      "actor": "eli",
+      "action": "walkTo",
+      "x": 651,
+      "duration": 0.812,
+      "clip": "walk"
     },
     {
       "at": 25.25,
@@ -1909,187 +2306,815 @@
       "duration": 0.35
     },
     {
+      "at": 25.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "rotation",
+      "value": 5,
+      "duration": 0.25,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 25.333,
+      "actor": "eli",
+      "action": "pose",
+      "control": "view",
+      "value": "half",
+      "duration": 0
+    },
+    {
       "at": 25.35,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -16.3,
+      "duration": 0.1,
+      "ease": "linear"
+    },
+    {
+      "at": 25.35,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 10.76,
+      "duration": 0.1,
+      "ease": "linear"
+    },
+    {
+      "at": 25.35,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.1,
+      "ease": "linear"
+    },
+    {
+      "at": 25.35,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -76.04,
+      "duration": 0.1,
+      "ease": "linear"
+    },
+    {
+      "at": 25.35,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 27.1,
+      "duration": 0.1,
+      "ease": "linear"
+    },
+    {
+      "at": 25.35,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.1,
+      "ease": "linear"
+    },
+    {
+      "at": 25.417,
+      "actor": "eli",
+      "action": "pose",
+      "control": "view",
+      "value": "q24",
+      "duration": 0
+    },
+    {
+      "at": 25.45,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -17.53,
+      "duration": 0.1,
+      "ease": "linear"
+    },
+    {
+      "at": 25.45,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 13.43,
+      "duration": 0.1,
+      "ease": "linear"
+    },
+    {
+      "at": 25.45,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.1,
+      "ease": "linear"
+    },
+    {
+      "at": 25.45,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -86.46,
+      "duration": 0.1,
+      "ease": "linear"
+    },
+    {
+      "at": 25.45,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 21.46,
+      "duration": 0.1,
+      "ease": "linear"
+    },
+    {
+      "at": 25.45,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.1,
+      "ease": "linear"
+    },
+    {
+      "at": 25.5,
+      "actor": "eli",
+      "action": "pose",
+      "control": "view",
+      "value": "profile",
+      "duration": 0
+    },
+    {
+      "at": 25.55,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -16.16,
+      "duration": 0.1,
+      "ease": "easeOut"
+    },
+    {
+      "at": 25.55,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 16.7,
+      "duration": 0.1,
+      "ease": "easeOut"
+    },
+    {
+      "at": 25.55,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.1,
+      "ease": "easeOut"
+    },
+    {
+      "at": 25.55,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -100.41,
+      "duration": 0.1,
+      "ease": "easeOut"
+    },
+    {
+      "at": 25.55,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 16.12,
+      "duration": 0.1,
+      "ease": "easeOut"
+    },
+    {
+      "at": 25.55,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.1,
+      "ease": "easeOut"
+    },
+    {
+      "at": 25.812,
+      "actor": "eli",
+      "action": "pose",
+      "control": "view",
+      "value": "q24",
+      "duration": 0
+    },
+    {
+      "at": 25.895,
+      "actor": "eli",
+      "action": "pose",
+      "control": "view",
+      "value": "half",
+      "duration": 0
+    },
+    {
+      "at": 25.979,
+      "actor": "eli",
+      "action": "pose",
+      "control": "view",
+      "value": "front",
+      "duration": 0
+    },
+    {
+      "at": 26.062,
+      "action": "release",
+      "actor": "eli",
+      "prop": "scarf"
+    },
+    {
+      "at": 26.062,
+      "action": "grab",
+      "actor": "eli",
+      "prop": "scarf",
+      "anchor": "hand",
+      "fit": [
+        {
+          "point": [
+            0,
+            -2
+          ],
+          "anchor": "palm"
+        },
+        {
+          "point": [
+            0,
+            -52
+          ],
+          "angle": -90,
+          "fixed": true
+        }
+      ]
+    },
+    {
+      "at": 26.062,
       "actor": "eli",
       "action": "set",
       "channel": "bones.armB1.rotation",
-      "value": -16.61,
-      "duration": 0.1,
-      "ease": "linear"
+      "value": 0,
+      "duration": 0,
+      "ease": "easeInOut"
     },
     {
-      "at": 25.35,
+      "at": 26.062,
       "actor": "eli",
       "action": "set",
       "channel": "bones.armB1.spread",
-      "value": -10.66,
-      "duration": 0.1,
-      "ease": "linear"
+      "value": 0,
+      "duration": 0,
+      "ease": "easeInOut"
     },
     {
-      "at": 25.35,
+      "at": 26.062,
       "actor": "eli",
       "action": "set",
       "channel": "bones.armB1.turn",
       "value": 0,
-      "duration": 0.1,
-      "ease": "linear"
+      "duration": 0,
+      "ease": "easeInOut"
     },
     {
-      "at": 25.35,
+      "at": 26.062,
       "actor": "eli",
       "action": "set",
       "channel": "bones.armB2.rotation",
-      "value": -75.67,
-      "duration": 0.1,
-      "ease": "linear"
+      "value": 0,
+      "duration": 0,
+      "ease": "easeInOut"
     },
     {
-      "at": 25.35,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armB2.turn",
-      "value": -27.03,
-      "duration": 0.1,
-      "ease": "linear"
-    },
-    {
-      "at": 25.35,
+      "at": 26.062,
       "actor": "eli",
       "action": "set",
       "channel": "bones.armB2.spread",
       "value": 0,
-      "duration": 0.1,
-      "ease": "linear"
+      "duration": 0,
+      "ease": "easeInOut"
     },
     {
-      "at": 25.45,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armB1.rotation",
-      "value": -17.96,
-      "duration": 0.1,
-      "ease": "linear"
-    },
-    {
-      "at": 25.45,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armB1.spread",
-      "value": -13.34,
-      "duration": 0.1,
-      "ease": "linear"
-    },
-    {
-      "at": 25.45,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armB1.turn",
-      "value": 0,
-      "duration": 0.1,
-      "ease": "linear"
-    },
-    {
-      "at": 25.45,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armB2.rotation",
-      "value": -85.92,
-      "duration": 0.1,
-      "ease": "linear"
-    },
-    {
-      "at": 25.45,
+      "at": 26.062,
       "actor": "eli",
       "action": "set",
       "channel": "bones.armB2.turn",
-      "value": -21.38,
-      "duration": 0.1,
+      "value": 0,
+      "duration": 0,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 26.062,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armB1.clipMix",
+      "value": 1,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 26.062,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armB2.clipMix",
+      "value": 1,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 26.062,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -12.43,
+      "duration": 0,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 26.062,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 16.44,
+      "duration": 0,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 26.062,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 26.062,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -100.3,
+      "duration": 0,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 26.062,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 17.27,
+      "duration": 0,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 26.062,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 26.062,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.clipMix",
+      "value": 0,
+      "duration": 0,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 26.062,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.clipMix",
+      "value": 0,
+      "duration": 0,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 26.062,
+      "actor": "eli",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 26.062,
+      "actor": "eli",
+      "action": "reach",
+      "chain": "handF",
+      "target": [
+        585,
+        543
+      ],
+      "duration": 0.4
+    },
+    {
+      "at": 26.062,
+      "actor": "dog",
+      "action": "reach",
+      "chain": "handF",
+      "target": [
+        585,
+        543
+      ],
+      "duration": 0.4
+    },
+    {
+      "at": 26.062,
+      "actor": "eli",
+      "action": "set",
+      "channel": "rotation",
+      "value": -2.5,
+      "duration": 0.15,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 26.145,
+      "actor": "eli",
+      "action": "pose",
+      "control": "view",
+      "value": "half",
+      "duration": 0
+    },
+    {
+      "at": 26.212,
+      "actor": "eli",
+      "action": "set",
+      "channel": "rotation",
+      "value": 0,
+      "duration": 0.3,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 26.229,
+      "actor": "eli",
+      "action": "pose",
+      "control": "view",
+      "value": "q24",
+      "duration": 0
+    },
+    {
+      "at": 26.312,
+      "actor": "eli",
+      "action": "pose",
+      "control": "view",
+      "value": "profile",
+      "duration": 0
+    },
+    {
+      "at": 26.562,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -9.322,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 26.562,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 26.562,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 12.33,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 26.562,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -75.225,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 26.562,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 12.953,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 26.562,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 26.562,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.clipMix",
+      "value": 1,
+      "duration": 0.3,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 26.562,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.clipMix",
+      "value": 1,
+      "duration": 0.3,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 26.562,
+      "action": "release",
+      "actor": "eli",
+      "prop": "scarf"
+    },
+    {
+      "at": 26.562,
+      "action": "grab",
+      "actor": "dog",
+      "prop": "scarf",
+      "anchor": "hand",
+      "fit": [
+        {
+          "point": [
+            0,
+            -2
+          ],
+          "anchor": "hand"
+        },
+        {
+          "point": [
+            0,
+            -52
+          ],
+          "angle": -90,
+          "fixed": true
+        }
+      ]
+    },
+    {
+      "at": 26.562,
+      "actor": "dog",
+      "action": "set",
+      "channel": "ik.handF.x",
+      "value": 39,
+      "duration": 0.25,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 26.562,
+      "actor": "dog",
+      "action": "set",
+      "channel": "ik.handF.y",
+      "value": -30,
+      "duration": 0.25,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 26.562,
+      "actor": "dog",
+      "action": "set",
+      "channel": "ik.handF.mix",
+      "value": 1,
+      "duration": 0.25,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 26.637,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -6.215,
+      "duration": 0.075,
       "ease": "linear"
     },
     {
-      "at": 25.45,
+      "at": 26.637,
       "actor": "eli",
       "action": "set",
-      "channel": "bones.armB2.spread",
+      "channel": "bones.armF1.turn",
       "value": 0,
-      "duration": 0.1,
+      "duration": 0.075,
       "ease": "linear"
     },
     {
-      "at": 25.55,
+      "at": 26.637,
       "actor": "eli",
       "action": "set",
-      "channel": "bones.armB1.rotation",
-      "value": -16.68,
-      "duration": 0.1,
-      "ease": "easeOut"
+      "channel": "bones.armF1.spread",
+      "value": 8.22,
+      "duration": 0.075,
+      "ease": "linear"
     },
     {
-      "at": 25.55,
+      "at": 26.637,
       "actor": "eli",
       "action": "set",
-      "channel": "bones.armB1.spread",
-      "value": -16.64,
-      "duration": 0.1,
-      "ease": "easeOut"
+      "channel": "bones.armF2.rotation",
+      "value": -50.15,
+      "duration": 0.075,
+      "ease": "linear"
     },
     {
-      "at": 25.55,
+      "at": 26.637,
       "actor": "eli",
       "action": "set",
-      "channel": "bones.armB1.turn",
+      "channel": "bones.armF2.turn",
+      "value": 8.635,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 26.637,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.spread",
       "value": 0,
-      "duration": 0.1,
-      "ease": "easeOut"
+      "duration": 0.075,
+      "ease": "linear"
     },
     {
-      "at": 25.55,
+      "at": 26.712,
       "actor": "eli",
       "action": "set",
-      "channel": "bones.armB2.rotation",
-      "value": -99.76,
-      "duration": 0.1,
-      "ease": "easeOut"
+      "channel": "bones.armF1.rotation",
+      "value": -3.107,
+      "duration": 0.075,
+      "ease": "linear"
     },
     {
-      "at": 25.55,
+      "at": 26.712,
       "actor": "eli",
       "action": "set",
-      "channel": "bones.armB2.turn",
-      "value": -16,
-      "duration": 0.1,
-      "ease": "easeOut"
-    },
-    {
-      "at": 25.55,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armB2.spread",
+      "channel": "bones.armF1.turn",
       "value": 0,
-      "duration": 0.1,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 26.712,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 4.11,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 26.712,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -25.075,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 26.712,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 4.317,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 26.712,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 26.787,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 0,
+      "duration": 0.075,
       "ease": "easeOut"
     },
     {
-      "at": 26.031,
+      "at": 26.787,
       "actor": "eli",
       "action": "set",
-      "channel": "bones.pupils.x",
-      "value": 2,
-      "duration": 0.03,
-      "ease": "sineOut"
-    },
-    {
-      "at": 26.151,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.pupils.x",
+      "channel": "bones.armF1.spread",
       "value": 0,
-      "duration": 0.03,
-      "ease": "sineIn"
+      "duration": 0.075,
+      "ease": "easeOut"
     },
     {
-      "at": 27.963,
+      "at": 26.787,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 26.787,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 26.787,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 26.787,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 27.162,
+      "actor": "eli",
+      "action": "reach",
+      "chain": "handF",
+      "target": null,
+      "duration": 0.4
+    },
+    {
+      "at": 27.162,
+      "actor": "dog",
+      "action": "reach",
+      "chain": "handF",
+      "target": null,
+      "duration": 0.4
+    },
+    {
+      "at": 27.813,
+      "actor": "dog",
+      "action": "set",
+      "channel": "behaviors.blinkHalf.mix",
+      "value": 0,
+      "duration": 0
+    },
+    {
+      "at": 28.036,
+      "actor": "dog",
+      "action": "set",
+      "channel": "behaviors.blinkHalf.mix",
+      "value": 1,
+      "duration": 0
+    },
+    {
+      "at": 28.06,
+      "actor": "dog",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": "closed",
+      "duration": 0
+    },
+    {
+      "at": 28.102,
+      "actor": "dog",
+      "action": "pose",
+      "control": "view",
+      "value": "back",
+      "duration": 0
+    },
+    {
+      "at": 28.185,
+      "actor": "dog",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 28.185,
       "actor": "dog",
       "action": "set",
       "channel": "rotation",
@@ -2098,7 +3123,23 @@
       "ease": "sineInOut"
     },
     {
-      "at": 28.113,
+      "at": 28.185,
+      "actor": "dog",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 28.269,
+      "actor": "dog",
+      "action": "pose",
+      "control": "view",
+      "value": "profile",
+      "duration": 0
+    },
+    {
+      "at": 28.335,
       "actor": "dog",
       "action": "set",
       "channel": "rotation",
@@ -2125,296 +3166,11 @@
       "ease": "sineIn"
     },
     {
-      "at": 29.15,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.ground.y",
-      "value": 0,
-      "duration": 0.5,
-      "ease": "easeOut"
-    },
-    {
-      "at": 29.15,
-      "actor": "eli",
-      "action": "set",
-      "channel": "parts.shadow.opacity",
-      "value": 1,
-      "duration": 0.3
-    },
-    {
-      "at": 29.15,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armF1.rotation",
-      "value": 0,
-      "duration": 0.45,
-      "ease": "easeOut"
-    },
-    {
-      "at": 29.15,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armF2.rotation",
-      "value": 0,
-      "duration": 0.45,
-      "ease": "easeOut"
-    },
-    {
-      "at": 29.15,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.legF1.rotation",
-      "value": 0,
-      "duration": 0.45,
-      "ease": "easeOut"
-    },
-    {
-      "at": 29.15,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.legF2.rotation",
-      "value": 0,
-      "duration": 0.45,
-      "ease": "easeOut"
-    },
-    {
-      "at": 29.15,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.legF1.turn",
-      "value": 0,
-      "duration": 0.45,
-      "ease": "easeOut"
-    },
-    {
-      "at": 29.15,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.legF1.spread",
-      "value": 0,
-      "duration": 0.45,
-      "ease": "easeOut"
-    },
-    {
-      "at": 29.15,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.legF2.turn",
-      "value": 0,
-      "duration": 0.45,
-      "ease": "easeOut"
-    },
-    {
-      "at": 29.15,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.legF2.spread",
-      "value": 0,
-      "duration": 0.45,
-      "ease": "easeOut"
-    },
-    {
-      "at": 29.15,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armF1.spread",
-      "value": 0,
-      "duration": 0.45,
-      "ease": "easeOut"
-    },
-    {
-      "at": 29.15,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armF2.turn",
-      "value": 0,
-      "duration": 0.45,
-      "ease": "easeOut"
-    },
-    {
-      "at": 29.15,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armF1.turn",
-      "value": 0,
-      "duration": 0.45,
-      "ease": "easeOut"
-    },
-    {
-      "at": 29.15,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armF2.spread",
-      "value": 0,
-      "duration": 0.45,
-      "ease": "easeOut"
-    },
-    {
-      "at": 29.15,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.footF.rotation",
-      "value": 0,
-      "duration": 0.45,
-      "ease": "easeOut"
-    },
-    {
-      "at": 29.15,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armB1.rotation",
-      "value": 0,
-      "duration": 0.45,
-      "ease": "easeOut"
-    },
-    {
-      "at": 29.15,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armB2.rotation",
-      "value": 0,
-      "duration": 0.45,
-      "ease": "easeOut"
-    },
-    {
-      "at": 29.15,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.legB1.rotation",
-      "value": 0,
-      "duration": 0.45,
-      "ease": "easeOut"
-    },
-    {
-      "at": 29.15,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.legB2.rotation",
-      "value": 0,
-      "duration": 0.45,
-      "ease": "easeOut"
-    },
-    {
-      "at": 29.15,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.legB1.turn",
-      "value": 0,
-      "duration": 0.45,
-      "ease": "easeOut"
-    },
-    {
-      "at": 29.15,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.legB1.spread",
-      "value": 0,
-      "duration": 0.45,
-      "ease": "easeOut"
-    },
-    {
-      "at": 29.15,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.legB2.turn",
-      "value": 0,
-      "duration": 0.45,
-      "ease": "easeOut"
-    },
-    {
-      "at": 29.15,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.legB2.spread",
-      "value": 0,
-      "duration": 0.45,
-      "ease": "easeOut"
-    },
-    {
-      "at": 29.15,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armB1.spread",
-      "value": 0,
-      "duration": 0.45,
-      "ease": "easeOut"
-    },
-    {
-      "at": 29.15,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armB2.turn",
-      "value": 0,
-      "duration": 0.45,
-      "ease": "easeOut"
-    },
-    {
-      "at": 29.15,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armB1.turn",
-      "value": 0,
-      "duration": 0.45,
-      "ease": "easeOut"
-    },
-    {
-      "at": 29.15,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armB2.spread",
-      "value": 0,
-      "duration": 0.45,
-      "ease": "easeOut"
-    },
-    {
-      "at": 29.15,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.footB.rotation",
-      "value": 0,
-      "duration": 0.45,
-      "ease": "easeOut"
-    },
-    {
-      "at": 29.15,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.body.rotation",
-      "value": 0,
-      "duration": 0.45,
-      "ease": "easeOut"
-    },
-    {
-      "at": 29.15,
-      "actor": "eli",
-      "action": "reach",
-      "chain": "footF",
-      "target": null,
-      "duration": 0.45
-    },
-    {
-      "at": 29.15,
-      "actor": "eli",
-      "action": "reach",
-      "chain": "footB",
-      "target": null,
-      "duration": 0.45
-    },
-    {
-      "at": 29.15,
-      "actor": "eli",
-      "action": "set",
-      "channel": "y",
-      "value": 580,
-      "duration": 0.5,
-      "ease": "backOut"
-    },
-    {
       "at": 29.25,
       "actor": "eli",
       "action": "set",
       "channel": "bones.armF1.rotation",
-      "value": -12.96,
+      "value": -12.19,
       "duration": 0.125,
       "ease": "easeIn"
     },
@@ -2423,7 +3179,7 @@
       "actor": "eli",
       "action": "set",
       "channel": "bones.armF1.spread",
-      "value": 5.06,
+      "value": 2.04,
       "duration": 0.125,
       "ease": "easeIn"
     },
@@ -2441,7 +3197,7 @@
       "actor": "eli",
       "action": "set",
       "channel": "bones.armF2.rotation",
-      "value": -50.32,
+      "value": -4.96,
       "duration": 0.125,
       "ease": "easeIn"
     },
@@ -2450,7 +3206,7 @@
       "actor": "eli",
       "action": "set",
       "channel": "bones.armF2.turn",
-      "value": 40.32,
+      "value": 38.68,
       "duration": 0.125,
       "ease": "easeIn"
     },
@@ -2468,7 +3224,7 @@
       "actor": "eli",
       "action": "set",
       "channel": "bones.armB1.rotation",
-      "value": -23.62,
+      "value": -9.96,
       "duration": 0.125,
       "ease": "easeIn"
     },
@@ -2477,7 +3233,7 @@
       "actor": "eli",
       "action": "set",
       "channel": "bones.armB1.spread",
-      "value": -11.38,
+      "value": -3.19,
       "duration": 0.125,
       "ease": "easeIn"
     },
@@ -2495,7 +3251,7 @@
       "actor": "eli",
       "action": "set",
       "channel": "bones.armB2.rotation",
-      "value": -75.42,
+      "value": -10.69,
       "duration": 0.125,
       "ease": "easeIn"
     },
@@ -2504,7 +3260,7 @@
       "actor": "eli",
       "action": "set",
       "channel": "bones.armB2.turn",
-      "value": -21.61,
+      "value": -40.38,
       "duration": 0.125,
       "ease": "easeIn"
     },
@@ -2522,7 +3278,7 @@
       "actor": "eli",
       "action": "set",
       "channel": "bones.armF1.rotation",
-      "value": -21.33,
+      "value": -29.42,
       "duration": 0.125,
       "ease": "linear"
     },
@@ -2531,7 +3287,7 @@
       "actor": "eli",
       "action": "set",
       "channel": "bones.armF1.spread",
-      "value": 0.33,
+      "value": -7.84,
       "duration": 0.125,
       "ease": "linear"
     },
@@ -2549,7 +3305,7 @@
       "actor": "eli",
       "action": "set",
       "channel": "bones.armF2.rotation",
-      "value": -34.1,
+      "value": 14.35,
       "duration": 0.125,
       "ease": "linear"
     },
@@ -2558,7 +3314,7 @@
       "actor": "eli",
       "action": "set",
       "channel": "bones.armF2.turn",
-      "value": 38.82,
+      "value": 50.05,
       "duration": 0.125,
       "ease": "linear"
     },
@@ -2576,7 +3332,7 @@
       "actor": "eli",
       "action": "set",
       "channel": "bones.armB1.rotation",
-      "value": -28.66,
+      "value": -22.03,
       "duration": 0.125,
       "ease": "linear"
     },
@@ -2585,7 +3341,7 @@
       "actor": "eli",
       "action": "set",
       "channel": "bones.armB1.spread",
-      "value": -5.2,
+      "value": 3.26,
       "duration": 0.125,
       "ease": "linear"
     },
@@ -2603,7 +3359,7 @@
       "actor": "eli",
       "action": "set",
       "channel": "bones.armB2.rotation",
-      "value": -53.04,
+      "value": -4.87,
       "duration": 0.125,
       "ease": "linear"
     },
@@ -2612,7 +3368,7 @@
       "actor": "eli",
       "action": "set",
       "channel": "bones.armB2.turn",
-      "value": -27.8,
+      "value": -37.47,
       "duration": 0.125,
       "ease": "linear"
     },
@@ -2676,22 +3432,6 @@
       "channel": "ik.footB.mix",
       "value": 0,
       "duration": 0.2
-    },
-    {
-      "at": 29.45,
-      "actor": "eli",
-      "action": "set",
-      "channel": "ik.footF.mix",
-      "value": 1,
-      "duration": 0.3
-    },
-    {
-      "at": 29.45,
-      "actor": "eli",
-      "action": "set",
-      "channel": "ik.footB.mix",
-      "value": 1,
-      "duration": 0.3
     },
     {
       "at": 29.458,
@@ -2706,7 +3446,7 @@
       "actor": "eli",
       "action": "set",
       "channel": "bones.armF1.rotation",
-      "value": -27.82,
+      "value": -35,
       "duration": 0.125,
       "ease": "linear"
     },
@@ -2715,7 +3455,7 @@
       "actor": "eli",
       "action": "set",
       "channel": "bones.armF1.spread",
-      "value": -4.22,
+      "value": -11.73,
       "duration": 0.125,
       "ease": "linear"
     },
@@ -2733,7 +3473,7 @@
       "actor": "eli",
       "action": "set",
       "channel": "bones.armF2.rotation",
-      "value": -18.39,
+      "value": 14.34,
       "duration": 0.125,
       "ease": "linear"
     },
@@ -2742,7 +3482,7 @@
       "actor": "eli",
       "action": "set",
       "channel": "bones.armF2.turn",
-      "value": 39.42,
+      "value": 49.94,
       "duration": 0.125,
       "ease": "linear"
     },
@@ -2760,7 +3500,7 @@
       "actor": "eli",
       "action": "set",
       "channel": "bones.armB1.rotation",
-      "value": -28.67,
+      "value": -26.01,
       "duration": 0.125,
       "ease": "linear"
     },
@@ -2769,7 +3509,7 @@
       "actor": "eli",
       "action": "set",
       "channel": "bones.armB1.spread",
-      "value": 0.54,
+      "value": 6.3,
       "duration": 0.125,
       "ease": "linear"
     },
@@ -2787,7 +3527,7 @@
       "actor": "eli",
       "action": "set",
       "channel": "bones.armB2.rotation",
-      "value": -36.25,
+      "value": -8.92,
       "duration": 0.125,
       "ease": "linear"
     },
@@ -2796,7 +3536,7 @@
       "actor": "eli",
       "action": "set",
       "channel": "bones.armB2.turn",
-      "value": -35.02,
+      "value": -39.57,
       "duration": 0.125,
       "ease": "linear"
     },
@@ -2816,6 +3556,15 @@
       "control": "view",
       "value": "q24",
       "duration": 0
+    },
+    {
+      "at": 29.57,
+      "actor": "eli",
+      "action": "set",
+      "channel": "rotation",
+      "value": -3,
+      "duration": 0.18,
+      "ease": "sineInOut"
     },
     {
       "at": 29.57,
@@ -2847,7 +3596,7 @@
       "actor": "eli",
       "action": "set",
       "channel": "bones.armF1.rotation",
-      "value": -33.98,
+      "value": -29.95,
       "duration": 0.125,
       "ease": "easeOut"
     },
@@ -2856,7 +3605,7 @@
       "actor": "eli",
       "action": "set",
       "channel": "bones.armF1.spread",
-      "value": -10.14,
+      "value": -7.84,
       "duration": 0.125,
       "ease": "easeOut"
     },
@@ -2874,7 +3623,7 @@
       "actor": "eli",
       "action": "set",
       "channel": "bones.armF2.rotation",
-      "value": -0.18,
+      "value": -6.6,
       "duration": 0.125,
       "ease": "easeOut"
     },
@@ -2883,7 +3632,7 @@
       "actor": "eli",
       "action": "set",
       "channel": "bones.armF2.turn",
-      "value": 41.18,
+      "value": 38.88,
       "duration": 0.125,
       "ease": "easeOut"
     },
@@ -2901,7 +3650,7 @@
       "actor": "eli",
       "action": "set",
       "channel": "bones.armB1.rotation",
-      "value": -26.72,
+      "value": -23.83,
       "duration": 0.125,
       "ease": "easeOut"
     },
@@ -2910,7 +3659,7 @@
       "actor": "eli",
       "action": "set",
       "channel": "bones.armB1.spread",
-      "value": 7,
+      "value": 6.16,
       "duration": 0.125,
       "ease": "easeOut"
     },
@@ -2928,7 +3677,7 @@
       "actor": "eli",
       "action": "set",
       "channel": "bones.armB2.rotation",
-      "value": -18.72,
+      "value": -22.13,
       "duration": 0.125,
       "ease": "easeOut"
     },
@@ -2937,7 +3686,7 @@
       "actor": "eli",
       "action": "set",
       "channel": "bones.armB2.turn",
-      "value": -43.91,
+      "value": -41.96,
       "duration": 0.125,
       "ease": "easeOut"
     },
@@ -2952,14 +3701,6 @@
     },
     {
       "at": 29.667,
-      "actor": "eli",
-      "action": "pose",
-      "control": "view",
-      "value": "front",
-      "duration": 0
-    },
-    {
-      "at": 29.667,
       "actor": "dog",
       "action": "pose",
       "control": "view",
@@ -2967,10 +3708,26 @@
       "duration": 0
     },
     {
+      "at": 29.667,
+      "actor": "eli",
+      "action": "pose",
+      "control": "view",
+      "value": "front",
+      "duration": 0
+    },
+    {
       "at": 29.75,
       "actor": "dog",
       "action": "face",
       "direction": "left"
+    },
+    {
+      "at": 29.75,
+      "actor": "dog",
+      "action": "pose",
+      "control": "view",
+      "value": "profile",
+      "duration": 0
     },
     {
       "at": 29.75,
@@ -3016,180 +3773,6 @@
       "control": "emotion",
       "value": "happy",
       "duration": 0.35
-    },
-    {
-      "at": 29.75,
-      "action": "release",
-      "actor": "eli",
-      "prop": "scarf"
-    },
-    {
-      "at": 29.75,
-      "action": "grab",
-      "actor": "eli",
-      "prop": "scarf",
-      "anchor": "hand",
-      "fit": [
-        {
-          "point": [
-            0,
-            -2
-          ],
-          "anchor": "palm"
-        },
-        {
-          "point": [
-            0,
-            -52
-          ],
-          "angle": -90,
-          "fixed": true
-        }
-      ]
-    },
-    {
-      "at": 29.75,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armB1.rotation",
-      "value": 0,
-      "duration": 0,
-      "ease": "easeInOut"
-    },
-    {
-      "at": 29.75,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armB1.spread",
-      "value": 0,
-      "duration": 0,
-      "ease": "easeInOut"
-    },
-    {
-      "at": 29.75,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armB1.turn",
-      "value": 0,
-      "duration": 0,
-      "ease": "easeInOut"
-    },
-    {
-      "at": 29.75,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armB2.rotation",
-      "value": 0,
-      "duration": 0,
-      "ease": "easeInOut"
-    },
-    {
-      "at": 29.75,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armB2.spread",
-      "value": 0,
-      "duration": 0,
-      "ease": "easeInOut"
-    },
-    {
-      "at": 29.75,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armB2.turn",
-      "value": 0,
-      "duration": 0,
-      "ease": "easeInOut"
-    },
-    {
-      "at": 29.75,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armB1.clipMix",
-      "value": 1,
-      "duration": 0.2,
-      "ease": "sineInOut"
-    },
-    {
-      "at": 29.75,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armB2.clipMix",
-      "value": 1,
-      "duration": 0.2,
-      "ease": "sineInOut"
-    },
-    {
-      "at": 29.75,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armF1.rotation",
-      "value": -12.43,
-      "duration": 0,
-      "ease": "easeInOut"
-    },
-    {
-      "at": 29.75,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armF1.spread",
-      "value": 16.44,
-      "duration": 0,
-      "ease": "easeInOut"
-    },
-    {
-      "at": 29.75,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armF1.turn",
-      "value": 0,
-      "duration": 0,
-      "ease": "easeInOut"
-    },
-    {
-      "at": 29.75,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armF2.rotation",
-      "value": -100.32,
-      "duration": 0,
-      "ease": "easeInOut"
-    },
-    {
-      "at": 29.75,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armF2.turn",
-      "value": 17.27,
-      "duration": 0,
-      "ease": "easeInOut"
-    },
-    {
-      "at": 29.75,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armF2.spread",
-      "value": 0,
-      "duration": 0,
-      "ease": "easeInOut"
-    },
-    {
-      "at": 29.75,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armF1.clipMix",
-      "value": 0,
-      "duration": 0,
-      "ease": "sineInOut"
-    },
-    {
-      "at": 29.75,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armF2.clipMix",
-      "value": 0,
-      "duration": 0,
-      "ease": "sineInOut"
     },
     {
       "at": 29.75,
@@ -3240,22 +3823,8 @@
       "actor": "eli",
       "action": "walkTo",
       "x": 1886,
-      "duration": 11.657,
+      "duration": 11.024,
       "clip": "walk"
-    },
-    {
-      "at": 29.75,
-      "actor": "dog",
-      "action": "face",
-      "direction": "right"
-    },
-    {
-      "at": 29.75,
-      "actor": "dog",
-      "action": "pose",
-      "control": "view",
-      "value": "profile",
-      "duration": 0
     },
     {
       "at": 29.75,
@@ -3268,7 +3837,7 @@
       "actor": "dog",
       "action": "walkTo",
       "x": 1876,
-      "duration": 31.838,
+      "duration": 32.283,
       "clip": "walk"
     },
     {

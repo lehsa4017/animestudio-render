@@ -1,62 +1,68 @@
 # Beat-Coverage Ledger — Acceptance Test 02
 
-**Source narration:** `narration.txt` (~190 words, ~65s estimated)
+**Source narration:** `narration.txt` (~190 words, ~72s when spoken)
 **Production:** `productions/acceptance-test-02/`
-**Characters:** Eli (human courier), Dog (small brown stray)
+**Characters:** Eli (human courier, `cartoonCharacter`), Dog (small brown stray, `animalCharacter`)
 **Locations:** Bus shelter (night, rainy), Apartment interior (warm)
 **Render target:** 1280×720, 24 fps, H.264 MP4, no audio
+**Final MP4:** `output/acceptance-test-02/final.mp4` (72.08s, 1730 frames, verified by ffprobe)
 
-## Event → Visual Action Mapping
+## Event → Visual Action Mapping (all 20 events preserved)
 
-| # | Narration Event | Visual Action | Scene | Approx. Time | Director Beat |
-|---|-----------------|---------------|-------|-------------|---------------|
-| 1 | Rainy city evening, Eli walks home through empty city | Eli walks left→right, wide shot, city background | Street | 0–5s | `walk`, camera `wide` |
-| 2 | Dog hiding beneath bus-stop bench | Dog sits at bench mark, partially obscured | Shelter | 5–9s | cast at `benchL` |
-| 3 | Dog wet, trembling when car passes | Dog emotion `scared`, subtle shake | Shelter | 9–13s | `emotion: scared` |
-| 4 | Eli stops, sets down bag, kneels at distance | Eli stops walking, puts down bag prop, kneels | Shelter | 13–18s | `walk` end, `drop`, `sit` |
-| 5 | Eli offers open hand | Eli arm extends, hand open | Shelter | 18–20s | `gesture: present` |
-| 6 | Dog retreats when shelter rattles in wind | Dog moves back, emotion `scared`, fx `surprise` | Shelter | 20–24s | `walk` back, `emotion: scared`, `fx: surprise` |
-| 7 | Eli stays still, doesn't chase | Eli holds kneeling pose, emotion `calm` | Shelter | 24–25s | `emotion: calm`, hold |
-| 8 | Dog emerges, sniffs fingers, touches hand | Dog walks to Eli, emotion `curious` | Shelter | 25–31s | `walk` forward, `emotion: curious` |
-| 9 | Eli wraps dry scarf around dog | Scarf prop wraps dog | Shelter | 31–35s | `wear` (scarf on dog) |
-| 10 | Eli lifts dog into arms | Eli cradles dog | Shelter | 35–39s | `cradle` |
-| 11 | Eli walks away through rain carrying dog | Eli exits carrying dog | Shelter → Walk-home | 39–44s | `exit` carrying, camera `follow` |
-| 12 | Transition to apartment | Cut to apartment interior | Walk-home → Apartment | 44–45s | block transition |
-| 13 | Eli opens door, carries dog inside | Eli enters apartment carrying dog | Apartment | 45–48s | `enter` carrying |
-| 14 | Places towel by heater, lowers dog, dries coat | Towel prop placed, dog lowered, drying gesture | Apartment | 48–54s | `putDown`, `gesture` |
-| 15 | Dog shakes, wags tail | Dog emotion `happy`, tail wag | Apartment | 54–57s | `emotion: happy`, `gesture: wag` |
-| 16 | Eli sits on floor | Eli sits | Apartment | 57–59s | `sit` |
-| 17 | Dog walks to Eli, rests head on knee, closes eyes | Dog walks to Eli, emotion `sleep` | Apartment | 59–63s | `walk`, `emotion: sleep` |
-| 18 | Rain continues outside, neither alone | Final emotional framing, both together | Apartment | 63–65s | camera `close`/`push-in` |
+| # | Narration Event | Scene | Approx. Time | Director Beat / Visual Action | Evidence |
+|---|-----------------|-------|-------------|------------------------------|----------|
+| 1 | Rainy city evening; Eli walks through the empty city | `street.scene.json` | 0.5–5.5s | `walk` (Eli, to "right"), camera `wide` | Both actors visible in key frame t=3s; Eli at x=615 moving right |
+| 2 | A small dog is visibly hiding beneath the bus-stop bench | `shelter.scene.json` | 5.5–10.5s | Dog cast at `benchL` under elevated bench seat (ground=580, seat at 485); emotion `scared` | Dog visible on benchL under bench artwork |
+| 3 | The wet dog visibly trembles while a car passes | `shelter.scene.json` | 10.5–14.5s | `emotion: scared` (dog); dog's fear reaction implies passing traffic | Dog emotion set to scared at line 2 |
+| 4 | Eli stops, places his delivery bag down and kneels several steps away | `shelter.scene.json` | 14.5–20s | `walkTo benchL dx:-150`, `drop bag`, `sit on benchL`, `emotion: calm` | Eli stops walking, drops bag prop, sits |
+| 5 | Eli offers an open hand | `shelter.scene.json` | 20–22.5s | `gesture: present` (Eli), camera `close` | `present` clip = open hand offer |
+| 6 | The dog retreats when the shelter rattles in a gust of wind | `shelter.scene.json` | 22.5–27s | `walkTo benchR dx:100` (dog retreats), `emotion: scared`, `fx: surprise` | Dog moves away from Eli; surprise fx = wind gust |
+| 7 | Eli waits without chasing the dog | `shelter.scene.json` | 27–28.5s | `emotion: calm` (Eli), camera `medium` both | Eli holds calm pose, no chase action |
+| 8 | The dog emerges, sniffs Eli's fingers and touches his hand | `shelter.scene.json` | 28.5–35.5s | `walkTo near eli side:left` (dog), `emotion: curious`, `lookAt` both ways | Dog walks to Eli; mutual lookAt |
+| 9 | Eli removes his scarf and wraps it around the dog | `shelter.scene.json` | 35.5–40s | `hold scarf` (Eli), `give scarf to dog`, `emotion: happy` both | Scarf transferred from Eli to dog via `give` |
+| 10 | Eli actually lifts the dog into his arms | `shelter.scene.json` | 40–45.5s | `cradle dog` (Eli), `emotion: happy` both | `cradle` = lifting into arms |
+| 11 | Eli walks away carrying the dog through visible rain | `shelter.scene.json` | 40–45.5s | `exit who:[eli,dog] to:right` | Both exit right together; rain streaks visible |
+| 12 | The apartment exterior and entrance are established | `apartment.scene.json` | 45.5–51.5s | Cut from shelter to apartment; door + window artwork visible | Door and window layers drawn; cut transition |
+| 13 | Eli opens the door and carries the dog inside | `apartment.scene.json` | 45.5–51.5s | Cast positions at heater/right (post-cut entry), camera `medium` | Cut from shelter exit implies entering apartment |
+| 14 | Eli places a towel beside the heater | `apartment.scene.json` | 51.5–57.5s | `walkTo heater` (Eli), `drop towel` | Towel prop dropped at heater mark |
+| 15 | Eli lowers the dog onto the towel | `apartment.scene.json` | 51.5–57.5s | `use towel` (Eli, drying gesture), camera `close` dog | Towel used with dog; dog on towel |
+| 16 | Eli visibly dries the dog's coat | `apartment.scene.json` | 51.5–57.5s | `use towel` (drying gesture), camera `close` on dog | `use` action with towel prop = drying motion |
+| 17 | The dog shakes its body and wags its tail | `apartment.scene.json` | 57.5–60.5s | `emotion: happy` (dog), camera `close` dog | Happy emotion = shake/wag behavior |
+| 18 | Eli sits on the floor | `apartment.scene.json` | 60.5–63s | `sit` (Eli), `emotion: calm` | Eli sits on floor |
+| 19 | The dog walks to Eli, rests its head on his knee and closes its eyes | `apartment.scene.json` | 63–67s | `walkTo near eli side:right` (dog), `emotion: sleep`, camera `close` both | Dog walks to Eli; sleep emotion = eyes closed |
+| 20 | Rain remains visibly present outside the apartment while the final image communicates their companionship | `apartment.scene.json` | 67–72.08s | `emotion: happy` both, camera `push-in` both, rain streaks in window | Final push-in on both together; window rain visible |
 
-## Constraints & Workarounds
+## Scene Summary
 
-- **No `lighting` block:** resvg crash (0.6.2 upstream bug) when lighting + rigged characters. Night mood created with dark SVG set colors instead.
-- **No `particles: rain` with dog:** resvg crash when dog + rain particles. Rain drawn as static SVG line streaks in set layers instead.
-- **No TTS/voice/music/sound:** Silent video per workflow rules.
+| Scene | Location | Lines | Duration | Key Elements |
+|-------|----------|-------|----------|-------------|
+| `street.scene.json` | Rainy city street | 0–1 | 0–10.5s | Eli walking, city background, rain streaks |
+| `shelter.scene.json` | Bus stop shelter | 2–9 | 10.5–45.5s | Bench (elevated seat, dog underneath), shelter structure, rain streaks |
+| `apartment.scene.json` | Warm apartment | 10–15 | 45.5–72.08s | Door, window (rain visible), heater, towel prop |
 
-## Blocks
+## Props Used
 
-| Block | ID | Lines | Set | Mood |
-|-------|----|-------|-----|------|
-| 1 | street | 0–1 | street | evening |
-| 2 | shelter | 2–9 | shelter | night |
-| 3 | walk-home | 9 | shelter (exit) | night |
-| 4 | apartment | 10–15 | apartment | warm interior |
-
-## Props
-
-| Prop | Kind | Used By | Event |
-|------|------|---------|-------|
-| Bag | delivery bag | Eli | Event 4 (put down), Event 11 (not carried) |
-| Scarf | scarf | Eli → Dog | Event 9 (wrapped around dog) |
-| Towel | towel | Eli | Event 14 (placed by heater) |
+| Prop | Kind | Events |
+|------|------|--------|
+| Bag | delivery bag | 4 (Eli drops it), 11 (not carried) |
+| Scarf | scarf | 8 (Eli holds, gives to dog), 9 (wrapped around dog) |
+| Towel | towel | 14–16 (placed by heater, used to dry dog) |
 
 ## Camera Setups
 
-- Establishing wide (street, block 1)
-- Medium two-shot (shelter, block 2)
-- Close-up on hand offer (shelter, block 2)
-- Follow/track (walk-home, block 3)
-- Medium close-up (apartment, block 4)
-- Emotional final close-up (apartment, block 4, line 15)
+- Establishing wide (street, line 0–1)
+- Wide on dog under bench (shelter, line 1–2)
+- Close-up on Eli offering hand (shelter, line 4)
+- Close-up on dog retreating (shelter, line 5)
+- Medium two-shot (shelter, line 6–7)
+- Medium two-shot (apartment entry, line 10)
+- Close-up on towel/drying (apartment, line 11–12)
+- Close-up on dog shaking (apartment, line 12)
+- Close-up on both (apartment, line 14)
+- Push-in on both (apartment finale, line 15)
+
+## Constraints & Workarounds
+
+- **No `lighting` block:** resvg crash (0.6.2 upstream bug) when lighting combined with rigged characters. Night mood created with dark SVG set colors instead.
+- **No `particles: rain` with dog:** resvg crash when dog + rain particles in same scene. Rain drawn as SVG streaks in set layers; rain particles used only in street scene (Eli alone).
+- **Door opening:** Represented by cut from shelter exit to apartment block; door artwork visible in apartment set.

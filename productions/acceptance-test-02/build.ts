@@ -44,9 +44,9 @@ const eliLook: CartoonLook = {
 const dogLook = {
   name: "Dog",
   species: "dog" as const,
-  color: "#a67c52",       // small brown dog
-  color2: "#e8d4b8",      // lighter muzzle / chest
-  color3: "#7a522c",      // darker patch
+  color: "#a67c52",
+  color2: "#e8d4b8",
+  color3: "#7a522c",
   markings: ["muzzle", "chest", "socks"],
   ears: "floppy",
   tail: "stub",
@@ -60,16 +60,22 @@ const dogDoc = animalCharacter(dogLook);
 const characters: Record<string, ToonDoc> = { eli: eliDoc, dog: dogDoc };
 
 // ── 3. Kit ────────────────────────────────────────────────────────────────────
-// NOTE: no `lighting` block — resvg crash (0.6.2 upstream bug) when lighting
-// is combined with rigged characters. Night mood created with dark SVG set
-// colors instead. NOTE: no rain particles — dog + rain crashes the resvg path.
-// Rain drawn as static SVG line streaks in shelter set layer.
+// Night mood created with dark SVG set colors (no lighting block — resvg crash
+// with rigged characters, upstream 0.6.2 bug). Rain particles used only in the
+// street scene (Eli alone — safe); shelter/apartment use drawn rain streaks.
 
-const rainStreaks = Array.from({ length: 40 }, (_, i) => {
+const rainStreaks = Array.from({ length: 30 }, (_, i) => {
   const x = ((i * 97) % W) - 100;
   const y = ((i * 131) % (H + 200)) - 100;
   const len = 15 + (i % 10);
   return `<line x1="${x}" y1="${y}" x2="${x - 4}" y2="${y + len}" stroke="#f2f8ff" stroke-width="1.2" stroke-opacity="0.7"/>`;
+}).join("");
+
+// Rain visible through the apartment window (drawn as part of window SVG)
+const windowRain = Array.from({ length: 12 }, (_, i) => {
+  const x = 170 + (i * 13);
+  const y = 220 + (i * 17);
+  return `<line x1="${x}" y1="${y}" x2="${x - 3}" y2="${y + 12}" stroke="#f2f8ff" stroke-width="1" stroke-opacity="0.6"/>`;
 }).join("");
 
 const kit: Kit = {
@@ -100,7 +106,8 @@ const kit: Kit = {
         { id: "distant", parallax: 0.25, z: -80, art: `<g fill="#0c101f"><rect x="-400" y="300" width="220" height="240"/><rect x="1200" y="280" width="220" height="260"/></g>` },
         { id: "ground", z: -60, art: `<rect x="-800" y="${GROUND}" width="${W + 1600}" height="200" fill="#161a28"/><path d="M-800 ${GROUND} H${W + 800}" stroke="#242a3c" stroke-width="2"/>` },
         { id: "shelter", z: -40, parallax: 0.5, art: `<g fill="#1e2436" stroke="#383e52" stroke-width="3" stroke-linejoin="round"><rect x="730" y="180" width="240" height="400"/><rect x="690" y="150" width="320" height="30"/><rect x="730" y="150" width="10" height="30"/><rect x="960" y="150" width="10" height="30"/></g>` },
-        { id: "bench", z: 2, art: `<g stroke='#6a5a4a' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' fill='#8a7a6a'><rect x='650' y='${GROUND - 6}' width='190' height='10'/><rect x='675' y='${GROUND - 2}' width='10' height='34'/><rect x='815' y='${GROUND - 2}' width='10' height='34'/></g>` },
+        // Bench: elevated seat with legs down to ground, space underneath for dog
+        { id: "bench", z: 2, art: `<g stroke='#6a5a4a' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' fill='#8a7a6a'><rect x='640' y='${GROUND - 95}' width='190' height='10'/><rect x='650' y='${GROUND - 95}' width='10' height='95'/><rect x='820' y='${GROUND - 95}' width='10' height='95'/></g>` },
         { id: "rain", z: 200, parallax: 0, art: `<g>${rainStreaks}</g>` },
       ],
       marks: {
@@ -118,7 +125,8 @@ const kit: Kit = {
         { id: "walls", z: -100, art: `<rect x="-400" y="-200" width="${W + 800}" height="${H + 400}" fill="#2a1f2a"/>` },
         { id: "floor", z: -60, art: `<rect x="-800" y="${GROUND}" width="${W + 1600}" height="200" fill="#3d2d3d"/><path d="M-800 ${GROUND} H${W + 800}" stroke="#4a3a4a" stroke-width="2"/>` },
         { id: "heater", z: -40, art: `<g fill='#8a5a6a' stroke='#5a3a4a' stroke-width='2'><rect x="1000" y="${GROUND - 40}" width="120" height="40"/><rect x="1010" y="${GROUND - 32}" width="100" height="24" fill="#c98a5a" opacity="0.6"/></g>` },
-      ],
+        { id: "door", z: -30, art: `<g fill='#4a3a4a' stroke='#2a1f2a' stroke-width='3'><rect x="150" y="${GROUND - 200}" width="90" height="200" rx="4"/><circle cx="225" cy="${GROUND - 120}" r="6" fill="#d4a373"/></g>` },
+        { id: "window", z: -80, art: `<g fill='#0c101f' stroke='#383e52' stroke-width='2'><rect x="150" y="200" width="200" height="240" rx="8"/><rect x="170" y="220" width="160" height="200" fill="#060a1a"/><line x1="250" y1="200" x2="250" y2="440" stroke="#383e52" stroke-width="2"/><line x1="150" y1="320" x2="350" y2="320" stroke="#383e52" stroke-width="2"/><g>${windowRain}</g></g>` },
       ],
       marks: { left: { x: 400, seat: 95 }, right: { x: 900 }, heater: { x: 1060 }, door: { x: 200 } },
     },
@@ -196,7 +204,7 @@ const staging: Staging = {
     {
       id: "shelter", set: "shelter", from: 2, to: 9,
       cast: [
-        { id: "eli", at: "benchL", facing: "right", emotion: "annoyed" },
+        { id: "eli", at: "left", facing: "right", emotion: "annoyed" },
         { id: "dog", at: "benchR", facing: "left", emotion: "scared" },
       ],
       props: [{ id: "bag", kind: "bag" }, { id: "scarf", kind: "scarf", heldBy: "eli" }],
@@ -204,29 +212,30 @@ const staging: Staging = {
         // Line 2: dog trembling under bench
         { line: 2, do: "emotion", who: "dog", value: "scared" },
         { line: 2, do: "camera", type: "wide", who: "dog" },
-        // Line 3: Eli stops, sets down bag, kneels
-        { line: 3, do: "walk", who: "eli", to: { mark: "benchL", dx: -60 } },
+        // Line 3: Eli stops, sets down bag, kneels several steps away
+        { line: 3, do: "walk", who: "eli", to: { mark: "benchL", dx: -80 } },
         { line: 3, do: "drop", who: "eli", prop: "bag" },
         { line: 3, do: "sit", who: "eli", on: "benchL" },
         { line: 3, do: "emotion", who: "eli", value: "calm" },
         // Line 4: Eli offers open hand
         { line: 4, do: "gesture", who: "eli", clip: "present" },
         { line: 4, do: "camera", type: "close", who: "eli" },
-        // Line 5: Dog retreats when shelter rattles
-        { line: 5, do: "walk", who: "dog", to: { mark: "benchR", dx: 40 } },
+        // Line 5: Dog retreats when shelter rattles in wind
+        { line: 5, do: "walk", who: "dog", to: { mark: "benchR", dx: 30 } },
         { line: 5, do: "emotion", who: "dog", value: "scared" },
         { line: 5, do: "fx", type: "surprise", who: "dog" },
         { line: 5, do: "camera", type: "close", who: "dog" },
-        // Line 6: Eli stays still
+        // Line 6: Eli stays still, doesn't chase
         { line: 6, do: "emotion", who: "eli", value: "calm" },
         { line: 6, do: "camera", type: "medium", who: ["eli", "dog"] },
-        // Line 7: Dog emerges, sniffs, touches hand
+        // Line 7: Dog emerges, sniffs fingers, touches hand
         { line: 7, do: "walk", who: "dog", to: { near: "eli", side: "left" } },
         { line: 7, do: "emotion", who: "dog", value: "curious" },
         { line: 7, do: "look", who: "dog", target: "eli" },
         { line: 7, do: "look", who: "eli", target: "dog" },
         // Line 8: Eli wraps scarf around dog
         { line: 8, do: "hold", who: "eli", prop: "scarf" },
+        { line: 8, do: "give", who: "eli", to: "dog", prop: "scarf" },
         { line: 8, do: "emotion", who: "eli", value: "happy" },
         { line: 8, do: "emotion", who: "dog", value: "curious" },
         // Line 9: Eli lifts dog and walks away through rain
@@ -243,12 +252,15 @@ const staging: Staging = {
         { id: "eli", at: "heater", facing: "right", emotion: "happy" },
         { id: "dog", at: "right", facing: "right", emotion: "happy" },
       ],
-      props: [],
+      props: [{ id: "towel", kind: "towel", at: "heater" }],
       beats: [
         // Line 10: Eli carries dog into apartment (implied by cut from previous block)
         { line: 10, do: "camera", type: "medium", who: ["eli", "dog"] },
-        // Line 11: Places towel by heater, lowers dog, dries coat
-        { line: 11, do: "gesture", who: "eli", clip: "present" },
+        // Line 11: Places towel by heater, lowers dog onto it, dries coat
+        { line: 11, do: "walk", who: "eli", to: "heater" },
+        { line: 11, do: "pick", who: "eli", prop: "towel" },
+        { line: 11, do: "use", who: "eli", prop: "towel", at: { grip: "hand" } },
+        { line: 11, do: "camera", type: "close", who: "dog" },
         // Line 12: Dog shakes, wags tail
         { line: 12, do: "emotion", who: "dog", value: "happy" },
         { line: 12, do: "camera", type: "close", who: "dog" },
@@ -313,7 +325,7 @@ See \`BEAT-LEDGER.md\` for the full event → visual action mapping.
 
 ## Notes
 - No lighting block (resvg crash with rigged characters, upstream 0.6.2 bug)
-- No rain particles (dog + rain crashes resvg); rain drawn as SVG streaks
+- Rain particles in street scene (Eli alone — safe); drawn rain streaks elsewhere
 - Silent video (no audio per workflow rules)
 `;
 

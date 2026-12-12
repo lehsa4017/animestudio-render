@@ -42,10 +42,16 @@
       "z": -40
     },
     {
-      "id": "rain-window",
-      "art": "<g><line x1=\"-100\" y1=\"</g>",
-      "parallax": 0,
-      "z": 200
+      "id": "door",
+      "art": "<g fill='#4a3a4a' stroke='#2a1f2a' stroke-width='3'><rect x=\"150\" y=\"380\" width=\"90\" height=\"200\" rx=\"4\"/><circle cx=\"225\" cy=\"460\" r=\"6\" fill=\"#d4a373\"/></g>",
+      "parallax": 1,
+      "z": -30
+    },
+    {
+      "id": "window",
+      "art": "<g fill='#0c101f' stroke='#383e52' stroke-width='2'><rect x=\"150\" y=\"200\" width=\"200\" height=\"240\" rx=\"8\"/><rect x=\"170\" y=\"220\" width=\"160\" height=\"200\" fill=\"#060a1a\"/><line x1=\"250\" y1=\"200\" x2=\"250\" y2=\"440\" stroke=\"#383e52\" stroke-width=\"2\"/><line x1=\"150\" y1=\"320\" x2=\"350\" y2=\"320\" stroke=\"#383e52\" stroke-width=\"2\"/><g><line x1=\"170\" y1=\"220\" x2=\"167\" y2=\"232\" stroke=\"#f2f8ff\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"183\" y1=\"237\" x2=\"180\" y2=\"249\" stroke=\"#f2f8ff\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"196\" y1=\"254\" x2=\"193\" y2=\"266\" stroke=\"#f2f8ff\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"209\" y1=\"271\" x2=\"206\" y2=\"283\" stroke=\"#f2f8ff\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"222\" y1=\"288\" x2=\"219\" y2=\"300\" stroke=\"#f2f8ff\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"235\" y1=\"305\" x2=\"232\" y2=\"317\" stroke=\"#f2f8ff\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"248\" y1=\"322\" x2=\"245\" y2=\"334\" stroke=\"#f2f8ff\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"261\" y1=\"339\" x2=\"258\" y2=\"351\" stroke=\"#f2f8ff\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"274\" y1=\"356\" x2=\"271\" y2=\"368\" stroke=\"#f2f8ff\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"287\" y1=\"373\" x2=\"284\" y2=\"385\" stroke=\"#f2f8ff\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"300\" y1=\"390\" x2=\"297\" y2=\"402\" stroke=\"#f2f8ff\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"313\" y1=\"407\" x2=\"310\" y2=\"419\" stroke=\"#f2f8ff\" stroke-width=\"1\" stroke-opacity=\"0.6\"/></g></g>",
+      "parallax": 1,
+      "z": -80
     }
   ],
   "actors": [
@@ -68,7 +74,15 @@
       "z": 2
     }
   ],
-  "props": [],
+  "props": [
+    {
+      "id": "towel",
+      "art": "<rect x=\"-24\" y=\"-14\" width=\"48\" height=\"28\" fill=\"#e8d4b8\" rx=\"3\"/>",
+      "x": 1060,
+      "y": 566,
+      "z": 3
+    }
+  ],
   "tracks": {},
   "script": [
     {
@@ -262,67 +276,341 @@
       "ease": "sineIn"
     },
     {
-      "at": 6.15,
+      "at": 6.25,
+      "actor": "eli",
+      "action": "lookAt",
+      "target": null
+    },
+    {
+      "at": 6.25,
+      "actor": "eli",
+      "action": "pose",
+      "control": "head",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 6.25,
+      "actor": "eli",
+      "action": "walkTo",
+      "x": 1060,
+      "duration": 0.4,
+      "clip": "walk"
+    },
+    {
+      "at": 6.25,
+      "action": "grab",
+      "actor": "eli",
+      "prop": "towel",
+      "anchor": "hand",
+      "fit": [
+        {
+          "point": [
+            0,
+            -10
+          ],
+          "anchor": "palm"
+        },
+        {
+          "point": [
+            0,
+            -60
+          ],
+          "angle": -90,
+          "fixed": true
+        }
+      ]
+    },
+    {
+      "at": 6.25,
       "actor": "eli",
       "action": "set",
       "channel": "bones.armF1.rotation",
-      "value": 0,
-      "duration": 0.2,
-      "ease": "easeInOut"
+      "value": -0.77,
+      "duration": 0.063,
+      "ease": "easeIn"
     },
     {
-      "at": 6.15,
+      "at": 6.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 11.4,
+      "duration": 0.063,
+      "ease": "easeIn"
+    },
+    {
+      "at": 6.25,
       "actor": "eli",
       "action": "set",
       "channel": "bones.armF1.turn",
       "value": 0,
-      "duration": 0.2,
-      "ease": "easeInOut"
+      "duration": 0.063,
+      "ease": "easeIn"
     },
     {
-      "at": 6.15,
-      "actor": "eli",
-      "action": "set",
-      "channel": "bones.armF1.spread",
-      "value": 0,
-      "duration": 0.2,
-      "ease": "easeInOut"
-    },
-    {
-      "at": 6.15,
+      "at": 6.25,
       "actor": "eli",
       "action": "set",
       "channel": "bones.armF2.rotation",
-      "value": 0,
-      "duration": 0.2,
-      "ease": "easeInOut"
+      "value": -28.34,
+      "duration": 0.063,
+      "ease": "easeIn"
     },
     {
-      "at": 6.15,
+      "at": 6.25,
       "actor": "eli",
       "action": "set",
       "channel": "bones.armF2.turn",
-      "value": 0,
-      "duration": 0.2,
-      "ease": "easeInOut"
+      "value": 38.94,
+      "duration": 0.063,
+      "ease": "easeIn"
     },
     {
-      "at": 6.15,
+      "at": 6.25,
       "actor": "eli",
       "action": "set",
       "channel": "bones.armF2.spread",
       "value": 0,
-      "duration": 0.2,
-      "ease": "easeInOut"
+      "duration": 0.063,
+      "ease": "easeIn"
     },
     {
-      "at": 6.15,
+      "at": 6.25,
       "actor": "eli",
-      "action": "play",
-      "clip": "present",
-      "loop": false,
-      "fadeIn": 0.25,
-      "fadeOut": 0.3
+      "action": "set",
+      "channel": "bones.armF1.clipMix",
+      "value": 0,
+      "duration": 0.25,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 6.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.clipMix",
+      "value": 0,
+      "duration": 0.25,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 6.25,
+      "action": "release",
+      "actor": "eli",
+      "prop": "towel"
+    },
+    {
+      "at": 6.25,
+      "action": "grab",
+      "actor": "eli",
+      "prop": "towel",
+      "anchor": "hand",
+      "fit": [
+        {
+          "point": [
+            0,
+            -10
+          ],
+          "anchor": "hand"
+        }
+      ]
+    },
+    {
+      "at": 6.25,
+      "actor": "eli",
+      "action": "reach",
+      "chain": "handF",
+      "target": {
+        "prop": "towel",
+        "point": [
+          0,
+          -10
+        ],
+        "from": 70
+      },
+      "duration": 0.3
+    },
+    {
+      "at": 6.25,
+      "actor": "eli",
+      "action": "set",
+      "channel": "parts.handF.variant",
+      "value": "grip",
+      "duration": 0
+    },
+    {
+      "at": 6.25,
+      "action": "camera",
+      "frame": [
+        "dog"
+      ],
+      "on": "face",
+      "padding": 110,
+      "minZoom": 1.6,
+      "maxZoom": 2.8,
+      "blend": 0.8
+    },
+    {
+      "at": 6.313,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -3.41,
+      "duration": 0.063,
+      "ease": "linear"
+    },
+    {
+      "at": 6.313,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 12.3,
+      "duration": 0.063,
+      "ease": "linear"
+    },
+    {
+      "at": 6.313,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.063,
+      "ease": "linear"
+    },
+    {
+      "at": 6.313,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -41.55,
+      "duration": 0.063,
+      "ease": "linear"
+    },
+    {
+      "at": 6.313,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 31.9,
+      "duration": 0.063,
+      "ease": "linear"
+    },
+    {
+      "at": 6.313,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.063,
+      "ease": "linear"
+    },
+    {
+      "at": 6.375,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -2.79,
+      "duration": 0.063,
+      "ease": "linear"
+    },
+    {
+      "at": 6.375,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 13.79,
+      "duration": 0.063,
+      "ease": "linear"
+    },
+    {
+      "at": 6.375,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.063,
+      "ease": "linear"
+    },
+    {
+      "at": 6.375,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -55.3,
+      "duration": 0.063,
+      "ease": "linear"
+    },
+    {
+      "at": 6.375,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 29.26,
+      "duration": 0.063,
+      "ease": "linear"
+    },
+    {
+      "at": 6.375,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.063,
+      "ease": "linear"
+    },
+    {
+      "at": 6.438,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 0.53,
+      "duration": 0.063,
+      "ease": "easeOut"
+    },
+    {
+      "at": 6.438,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 15.82,
+      "duration": 0.063,
+      "ease": "easeOut"
+    },
+    {
+      "at": 6.438,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.063,
+      "ease": "easeOut"
+    },
+    {
+      "at": 6.438,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -70.53,
+      "duration": 0.063,
+      "ease": "easeOut"
+    },
+    {
+      "at": 6.438,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 28.79,
+      "duration": 0.063,
+      "ease": "easeOut"
+    },
+    {
+      "at": 6.438,
+      "actor": "eli",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.063,
+      "ease": "easeOut"
     },
     {
       "at": 6.677,
@@ -359,6 +647,44 @@
       "value": 0,
       "duration": 0.03,
       "ease": "sineIn"
+    },
+    {
+      "at": 8.25,
+      "actor": "eli",
+      "action": "reach",
+      "chain": "handF",
+      "target": null,
+      "duration": 0.3
+    },
+    {
+      "at": 8.25,
+      "action": "release",
+      "actor": "eli",
+      "prop": "towel"
+    },
+    {
+      "at": 8.25,
+      "action": "grab",
+      "actor": "eli",
+      "prop": "towel",
+      "anchor": "hand",
+      "fit": [
+        {
+          "point": [
+            0,
+            -10
+          ],
+          "anchor": "palm"
+        },
+        {
+          "point": [
+            0,
+            -60
+          ],
+          "angle": -90,
+          "fixed": true
+        }
+      ]
     },
     {
       "at": 8.71,
