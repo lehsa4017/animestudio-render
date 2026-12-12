@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build / render outputs (never commit rendered media)
+output/
+*.mp4
+*.webm
+*.mov
+*.gif
+
+# Generated preview frames (not production source)
+productions/*/frames/
+
+# Environment and logs
+.env
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db

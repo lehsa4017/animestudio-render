@@ -1,0 +1,27 @@
+{
+  "name": "animestudio-render",
+  "version": "1.0.0",
+  "description": "Clean animeStudio production workspace: English narration → agent-authored staging/documents → @anime-studio/director scenes and sequence → toon CLI validation → MP4 render.",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lehsa4017/animestudio-render.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "skills:list": "toon skills list",
+    "skills:install": "toon skills install --dir .kilo/skills"
+  },
+  "dependencies": {
+    "@anime-studio/cli": "0.6.2",
+    "@anime-studio/core": "0.6.2",
+    "@anime-studio/director": "0.6.2",
+    "@anime-studio/kit": "0.6.2"
+  },
+  "devDependencies": {
+    "tsx": "4.23.15"
+  }
+}
