@@ -150,6 +150,10 @@ Exact pinned versions (all `0.6.2`, a coherent stable release):
 - No Remotion (not a documented production requirement yet)
 - No rendered media (no MP4, PNG frames, contact sheets)
 
+## Persistent operating instructions
+
+`AGENTS.md` is the root operating instruction for this repository. It defines the narration-to-MP4 workflow that the AI agent follows whenever the user supplies plain English narration. Read it first.
+
 ## Setup
 
 ```bash
