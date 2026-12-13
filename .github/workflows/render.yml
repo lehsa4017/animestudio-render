@@ -75,41 +75,41 @@ jobs:
       - name: Upload MP4 artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: animeStudio-renders
-          path: output/**/*.mp4
+          name: ${{ steps.discover.outputs.slug }}-render
+          path: ${{ steps.discover.outputs.output_path }}
           retention-days: 30
 
       - name: Upload FFprobe JSON reports
         uses: actions/upload-artifact@v4
         with:
-          name: animeStudio-ffprobe-json
-          path: output/**/ffprobe-report.json
+          name: ${{ steps.discover.outputs.slug }}-ffprobe
+          path: ${{ steps.discover.outputs.output_path_dir }}/ffprobe-report.json
           retention-days: 30
 
       - name: Upload FFprobe text reports
         uses: actions/upload-artifact@v4
         with:
-          name: animeStudio-ffprobe-txt
-          path: output/**/ffprobe-report.txt
+          name: ${{ steps.discover.outputs.slug }}-ffprobe-txt
+          path: ${{ steps.discover.outputs.output_path_dir }}/ffprobe-report.txt
           retention-days: 30
 
       - name: Upload validation reports
         uses: actions/upload-artifact@v4
         with:
-          name: animeStudio-validation
-          path: output/*/validation-report.txt
+          name: ${{ steps.discover.outputs.slug }}-validation
+          path: ${{ steps.discover.outputs.output_path_dir }}/validation-report.txt
           retention-days: 30
 
       - name: Upload beat ledger
         uses: actions/upload-artifact@v4
         with:
-          name: animeStudio-ledger
-          path: productions/*/BEAT-LEDGER.md
+          name: ${{ steps.discover.outputs.slug }}-ledger
+          path: productions/${{ steps.discover.outputs.slug }}/BEAT-LEDGER.md
           retention-days: 30
 
       - name: Upload QA frames
         uses: actions/upload-artifact@v4
         with:
-          name: animeStudio-frames
-          path: productions/*/frames/
+          name: ${{ steps.discover.outputs.slug }}-frames
+          path: productions/${{ steps.discover.outputs.slug }}/frames/
           retention-days: 30
