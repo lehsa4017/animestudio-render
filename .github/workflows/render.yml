@@ -76,21 +76,21 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: animeStudio-renders
-          path: acceptance-test-02-final.mp4
+          path: output/**/*.mp4
           retention-days: 30
 
       - name: Upload FFprobe JSON reports
         uses: actions/upload-artifact@v4
         with:
           name: animeStudio-ffprobe-json
-          path: output/acceptance-test-02/ffprobe-report.json
+          path: output/**/ffprobe-report.json
           retention-days: 30
 
       - name: Upload FFprobe text reports
         uses: actions/upload-artifact@v4
         with:
           name: animeStudio-ffprobe-txt
-          path: output/acceptance-test-02/ffprobe-report.txt
+          path: output/**/ffprobe-report.txt
           retention-days: 30
 
       - name: Upload validation reports
