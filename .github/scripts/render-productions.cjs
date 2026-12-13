@@ -171,10 +171,6 @@ for (const { slug, sequence } of productions) {
   console.error(`    audio streams: ${audioStreams.length}`);
   console.error(`    file size: ${fileSize} bytes`);
 
-  // Copy MP4 to repository root for easy artifact upload
-  const rootCopy = `${slug}-final.mp4`;
-  fs.copyFileSync(output, rootCopy);
-
   // ── Write FFprobe JSON report ───────────────────────────────────────
   const ffprobeJsonPath = path.join(reportDir, "ffprobe-report.json");
   fs.writeFileSync(ffprobeJsonPath, ffprobeJson);
