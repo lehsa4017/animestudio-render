@@ -158,6 +158,11 @@ for (const { slug, sequence } of productions) {
     fail(`[${slug}] invalid duration '${duration}'`);
   }
 
+  // Copy MP4 to repository root for easy artifact upload
+  const rootCopy = `${slug}-final.mp4`;
+  fs.copyFileSync(output, rootCopy);
+  console.error(`  Copied MP4 to: ${rootCopy}`);
+
   console.error(`  FFprobe verification passed:`);
   console.error(`    codec: ${codec}`);
   console.error(`    resolution: ${width}x${height}`);
