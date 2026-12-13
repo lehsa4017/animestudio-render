@@ -1,6 +1,12 @@
 name: Render animeStudio sequence
 
 on:
+  push:
+    branches:
+      - kilo/animestudio-foundation
+    paths:
+      - 'productions/acceptance-test-02/**'
+      - '.github/workflows/render.yml'
   workflow_dispatch:
     inputs:
       sequence:
@@ -36,7 +42,12 @@ jobs:
         env:
           SEQUENCE: ${{ github.event.inputs.sequence }}
         run: |
-          SEQ="$SEQUENCE"
+          # For push events, use the default sequence path
+          if [ -z "$SEQUENCE" ]; then
+            SEQ="productions/acceptance-test-02/sequence.sequence.json"
+          else
+            SEQ="$SEQUENCE"
+          fi
           if [ ! -f "$SEQ" ]; then
             echo "error: sequence file not found: $SEQ" >&2
             exit 1
@@ -48,7 +59,12 @@ jobs:
         env:
           OUTPUT: ${{ github.event.inputs.output }}
         run: |
-          OUT="${OUTPUT:-output/render.mp4}"
+          # For push events, use the default output path
+          if [ -z "$OUTPUT" ]; then
+            OUT="output/acceptance-test-02/final.mp4"
+          else
+            OUT="$OUTPUT"
+          fi
 
           # Reject absolute paths
           case "$OUT" in
