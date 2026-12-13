@@ -46,13 +46,12 @@
 
 ## Rendered Key Frames
 
-- `street-t3.svg` — Event 1 (Eli walking)
-- `street-t8.svg` — Events 1–2 (street→shelter transition)
-- `shelter-t12.svg` — Events 2–5 (dog trembling, Eli kneeling, hand offer)
-- `shelter-t25.svg` — Events 6–8 (dog retreats, Eli stays, dog approaches)
-- `shelter-t34.svg` — Events 9–10 (scarf wrap, cradle, exit)
-- `apartment-t47.svg` — Event 11 (entry into apartment)
-- `apartment-t55.svg` — Events 12–16 (towel, drying, shake, wag)
-- `apartment-t65.svg` — Events 17–20 (Eli sits, dog head-on-knee, sleep, rain)
+All frames are committed under `productions/acceptance-test-02/frames/`:
 
-Frames saved to `/tmp/kilo2/frames/`.
+- `frames/street-t3.svg` — Event 1 (Eli walking)
+- `frames/shelter-t12.svg` — Events 2–5 (dog trembling, Eli kneeling, hand offer)
+- `frames/shelter-t25.svg` — Events 6–8 (dog retreats, Eli stays, dog approaches)
+- `frames/shelter-t34.svg` — Events 9–10 (scarf wrap, cradle, exit)
+- `frames/apartment-t47.svg` — Event 11 (entry into apartment)
+- `frames/apartment-t55.svg` — Events 12–16 (towel, drying, shake, wag)
+- `frames/apartment-t65.svg` — Events 17–20 (Eli sits, dog head-on-knee, sleep, rain)
