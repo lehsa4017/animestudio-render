@@ -63,3 +63,4 @@ All frames are committed under `productions/acceptance-test-02/frames/`:
 Additional frames rendered during QA: `shelter-t36.svg`, `apartment-t6.svg`, `apartment-t18.svg` (in `/tmp/kilo2/frames2/`).# Minor update
 # Test
 # Final test
+# Final render test
