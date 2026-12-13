@@ -44,6 +44,8 @@ jobs:
         id: discover
         env:
           SEQUENCE_INPUT: ${{ github.event.inputs.sequence }}
+          GITHUB_EVENT_BEFORE: ${{ github.event.before }}
+          GITHUB_SHA: ${{ github.sha }}
         run: |
           mkdir -p .github/outputs
           node .github/scripts/discover-productions.cjs > .github/outputs/discovery.json
