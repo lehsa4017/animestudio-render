@@ -99,6 +99,7 @@ jobs:
           exit 0
 
       - name: Resolve and validate output path
+        if: steps.discover.outputs.count == '1'
         id: resolve-output
         env:
           SEQUENCE: ${{ steps.discover.outputs.sequence }}
@@ -158,11 +159,13 @@ jobs:
           echo "artifact=$ARTIFACT_NAME" >> "$GITHUB_OUTPUT"
 
       - name: Validate sequence with toon CLI
+        if: steps.discover.outputs.count == '1'
         env:
           SEQUENCE: ${{ steps.resolve-output.outputs.sequence }}
         run: ./node_modules/.bin/toon validate "$SEQUENCE"
 
       - name: Render video with toon CLI
+        if: steps.discover.outputs.count == '1'
         env:
           SEQUENCE: ${{ steps.resolve-output.outputs.sequence }}
           OUTPUT: ${{ steps.resolve-output.outputs.output }}
@@ -173,6 +176,7 @@ jobs:
           ./node_modules/.bin/toon video "$SEQ" -o "$OUT"
 
       - name: Verify rendered MP4 with ffprobe
+        if: steps.discover.outputs.count == '1'
         id: verify
         env:
           OUTPUT: ${{ steps.resolve-output.outputs.output }}
@@ -241,6 +245,7 @@ jobs:
           echo "  audio streams: $AUDIO_COUNT"
 
       - name: Write FFprobe report
+        if: steps.discover.outputs.count == '1'
         id: ffprobe-report
         env:
           OUTPUT: ${{ steps.verify.outputs.output }}
@@ -268,6 +273,7 @@ jobs:
           echo "report=$REPORT" >> "$GITHUB_OUTPUT"
 
       - name: Upload MP4 as artifact
+        if: steps.discover.outputs.count == '1'
         uses: actions/upload-artifact@v4
         with:
           name: ${{ steps.resolve-output.outputs.artifact }}-render
@@ -275,6 +281,7 @@ jobs:
           retention-days: 30
 
       - name: Upload FFprobe report as artifact
+        if: steps.discover.outputs.count == '1'
         uses: actions/upload-artifact@v4
         with:
           name: ${{ steps.resolve-output.outputs.artifact }}-ffprobe
