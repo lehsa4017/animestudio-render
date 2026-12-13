@@ -1,24 +1,56 @@
-# AGENTS.md — animeStudio narration-to-animation workflow
+# AGENTS.md — animeStudio narration-to-animation production system
 
 ## Purpose
 
-This repository turns plain English narration into a complete animated MP4 using the official animeStudio engine (`@anime-studio/core`, `@anime-studio/kit`, `@anime-studio/director`, `@anime-studio/cli`) and the five official Agent Skills.
+This repository turns plain English narration into a complete animated MP4 using the official animeStudio engine (`@anime-studio/core`, `@anime-studio/kit`, `@anime-studio/director`, `@anime-studio/cli`) and the five official animeStudio Skills.
 
-When the user supplies narration, **you** perform the entire creative production. You do not ask the user to write scripts, TypeScript, JSON, staging, character definitions, coordinates, camera instructions, or animation commands. The user supplies plain English story text. Kilo performs the work.
+When the user supplies narration, **the coding agent** performs the entire creative production. The agent does not ask the user to write scripts, TypeScript, JSON, staging, character definitions, coordinates, camera instructions, or animation commands. The user supplies plain English story text. The agent performs the work using animeStudio's established production methodology.
 
-## The five official Skills (required)
+## Core Principle
 
-All five are installed in `.kilo/skills/`. You must read and use them — do not merely mention them:
+**animeStudio is the animation engine and production foundation.** The agent must apply animeStudio's established Skills, documented APIs, implemented capabilities, conventions, examples, and supported workflows. The agent must not invent an independent animation-production methodology, replace animeStudio's workflow with a custom framework, or pretend unsupported actions or capabilities exist.
 
-- `.kilo/skills/animestudio/SKILL.md` — pipeline: character → scene → frame → video, `toon validate`/`describe`/`debug`/`render`/`video`
-- `.kilo/skills/animestudio-characters/SKILL.md` — `cartoonCharacter()`, `humanCharacter()`, `animalCharacter()`, `birdCharacter()`, `blobCharacter()`, `livingPropCharacter()`; rig controls, clips, emotions, views, anchors
-- `.kilo/skills/animestudio-sets/SKILL.md` — SVG layers, parallax, ground, props, lighting, camera, FX
-- `.kilo/skills/animestudio-script/SKILL.md` — narration → visual plan → scenes/shots → Director staging
-- `.kilo/skills/animestudio-animation/SKILL.md` — clips, walks/runs (`walkTo`), gestures, emotions, prop handling, timing
+## Repository Structure
+
+| Path | Purpose |
+|---|---|
+| `productions/<slug>/` | Production source (tracked, committed, pushed) |
+| `output/<slug>/` | Rendered output (gitignored) |
+| `.kilo/skills/` | Official animeStudio Skills (KiloCode location) |
+| `.agents/skills/` | Same official Skills, accessible via symlinks (agent-neutral location) |
+| `.github/workflows/render.yml` | GitHub Actions rendering workflow |
+| `package.json` | Project dependencies (@anime-studio/* at 0.6.2) |
+| `AGENTS.md` | This file — canonical project instructions |
+
+## Production Directory Contents
+
+Each production under `productions/<slug>/` must contain:
+
+- `narration.txt` — original English narration text
+- `characters/*.toon.json` — character rigs (built with `@anime-studio/kit`)
+- `*.scene.json` — scene documents (`format: "toon-scene"`)
+- `sequence.sequence.json` — sequence document (`format: "toon-sequence"`)
+- `build.ts` (optional) — TypeScript build script using `@anime-studio/director`
+- `BEAT-LEDGER.md` — honest event → visual action mapping
+- `PRODUCTION-README.md` — production notes and structure explanation
+
+Generated output (MP4s, preview frames, temporary files) goes under `output/<slug>/` and is gitignored.
+
+## The Five Official Skills (Required)
+
+All five are installed in `.kilo/skills/` and accessible via `.agents/skills/`:
+
+| Skill | Location | Covers |
+|---|---|---|
+| `animestudio` | `.agents/skills/animestudio/` | Pipeline: character → scene → frame → video; `toon validate`/`describe`/`debug`/`render`/`video` |
+| `animestudio-characters` | `.agents/skills/animestudio-characters/` | `cartoonCharacter()`, `animalCharacter()`, `humanCharacter()`; rig controls, clips, emotions, views, anchors |
+| `animestudio-sets` | `.agents/skills/animestudio-sets/` | SVG layers, parallax, ground, props, lighting, camera, FX |
+| `animestudio-script` | `.agents/skills/animestudio-script/` | Narration → visual plan → scenes/shots → Director staging |
+| `animestudio-animation` | `.agents/skills/animestudio-animation/` | Clips, walks/runs (`walkTo`), gestures, emotions, prop holding, timing |
 
 Before authoring any character, set, or staging, read the relevant Skill's `references/` files (`writing-for-animation.md`, `director.md`, `shots-and-editing.md`, `clips.md`, `locomotion.md`, `scene-fields.md`, `lighting-camera.md`, `fx.md`).
 
-## Permanent production workflow
+## Permanent Production Workflow
 
 Execute every stage yourself, in order:
 
@@ -32,41 +64,14 @@ Execute every stage yourself, in order:
 8. **Generate** — `direct(staging, lines, kit)` → `sequence` + `scenes`.
 9. **Validate documents** — `toon validate` on every scene and the sequence.
 10. **Debug** — `toon debug` on the sequence and scenes.
-11. **Preview key frames** — `toon render` on 2–3 representative beats; fix staging/composition problems.
+11. **Preview key frames** — `toon render` on representative beats; fix staging/composition problems.
 12. **Render** — `toon video <sequence-file> -o <output>.mp4` only (official renderer; no custom pipeline, no Remotion, no SVG→PNG→FFmpeg workaround).
 13. **Verify** — `ffprobe` on the MP4 (H.264, 1280×720, 24 fps, duration, no audio stream).
-14. **Deliver** — push production source and deliver MP4 through GitHub Actions artifact or Release asset.
+14. **Deliver** — push production source and deliver MP4 through GitHub Actions artifact.
 
-## Where files go
+## Prohibitions
 
-Use two distinct directories:
-
-### `productions/<story-slug>/` — tracked and pushed to GitHub
-
-Reproducible production source:
-
-- Original narration text
-- Beat-coverage document (story events → visual actions → timings)
-- Character `.toon.json` documents
-- Scene `.scene.json` documents
-- Sequence `.sequence.json`
-- One-off build script when needed
-- Short production README explaining the output and structure
-
-These files are part of the production project and **must be committed and pushed**.
-
-### `output/<story-slug>/` — generated output, ignored by Git
-
-- Final MP4
-- Individual scene/clip MP4s where produced
-- Preview frames
-- Temporary rendering files
-
-Do not put the only copy of the user's work in an ignored directory.
-
-## Permanent Kilo behavior (explicit prohibitions)
-
-Whenever the user submits story text, the entire production workflow runs automatically. The following are prohibited:
+The following are prohibited whenever story text is supplied:
 
 - **Silently omitting story beats.** Every meaningful event must have a visual action.
 - **Shortening a story without permission.** The narration must be preserved in full.
@@ -78,10 +83,60 @@ Whenever the user submits story text, the entire production workflow runs automa
 - **Building custom rigs** when the official kit can produce the character.
 - **Creating a custom renderer, framework, or engine.** The official `toon video` command is the only renderer.
 
-## Delivery
+## GitHub Actions Rendering
 
-The final MP4 must be delivered through GitHub Actions artifacts or a GitHub Release asset, not merely by reporting a local filesystem path. Reproducible production source lives under `productions/` and is committed and pushed.
+The workflow at `.github/workflows/render.yml` supports:
 
-## On this branch
+1. **Push-based rendering** — when production files under `productions/<slug>/` change, the workflow detects which production sequence changed and renders it. If exactly one eligible sequence changed, it renders it. If zero or multiple sequences are eligible, it fails clearly.
+2. **Manual dispatch** — `workflow_dispatch` with a required `sequence` input path.
 
-Commit permanent repository changes (this `AGENTS.md`, README corrections, production source under `productions/`). Story-specific generated output under `output/` must not be committed. Do not merge PR #1 until all acceptance criteria pass.
+The workflow:
+1. Checks out the selected commit.
+2. Installs Node.js 22 and npm dependencies.
+3. Installs FFmpeg and ffprobe.
+4. Validates the sequence with `toon validate`.
+5. Renders with `toon video`.
+6. Verifies the MP4 with ffprobe (H.264, 1280×720, 24fps, no audio, valid duration).
+7. Uploads the MP4 as a GitHub Actions artifact (production-specific name, 30-day retention).
+
+## Agent Independence
+
+This repository is agent-independent:
+
+- Root `AGENTS.md` contains the complete production contract.
+- Official Skills are accessible at both `.kilo/skills/` (KiloCode) and `.agents/skills/` (symlinks, agent-neutral).
+- No KiloCode-specific, provider-specific, or model-specific assumptions are hardcoded.
+- A compatible coding agent (KiloCode, OpenCode, Cline, Claude Code, or another) can read `AGENTS.md`, load the official Skills, receive narration, and execute the complete production process.
+
+## Creating a New Production
+
+1. Choose a production slug (short kebab-case name, e.g. `my-story`).
+2. Create `productions/<slug>/` with `narration.txt`.
+3. Write a `build.ts` using `@anime-studio/director` (Kit + Lines + Staging → check → direct).
+4. Run `npx tsx build.ts` to generate characters, scenes, and sequence.
+5. Run `toon validate` on all documents; fix errors.
+6. Render key frames with `toon render` and inspect them visually.
+7. Update `BEAT-LEDGER.md` with honest depiction status for every event.
+8. Commit and push `productions/<slug>/` — GitHub Actions will render automatically.
+
+## Supported Commands
+
+| Command | Purpose |
+|---|---|
+| `npx tsx productions/<slug>/build.ts` | Build production documents (Kit + Lines + Staging → direct) |
+| `npx @anime-studio/cli validate <file>...` | Validate scene/sequence/character documents |
+| `npx @anime-studio/cli describe <file.toon.json>` | List character controls, clips, anchors, channels |
+| `npx @anime-studio/cli debug <file.scene.json\|sequence.json>` | Frame-by-frame diagnostic checks |
+| `npx @anime-studio/cli render <file.scene.json> --time T -o frame.svg` | Render a single frame |
+| `npx @anime-studio/cli video <file.sequence.json> -o out.mp4` | Render full MP4 (official renderer) |
+| `ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,width,height,r_frame_rate -show_entries format=duration <file.mp4>` | Verify MP4 properties |
+
+## Repository Rules
+
+- Work only on `kilo/animestudio-foundation`.
+- Do not create another branch.
+- Do not merge PR #1 until all acceptance criteria pass.
+- Do not force-push or rewrite published history.
+- Commit and push coherent changes to the existing branch.
+- Verify local and remote synchronization after every push.
+- Keep PR #1 open.
