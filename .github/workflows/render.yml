@@ -7,6 +7,7 @@ on:
     paths:
       - 'productions/**'
       - '.github/workflows/render.yml'
+      - '.github/scripts/**'
   workflow_dispatch:
     inputs:
       sequence:
@@ -24,6 +25,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Node.js 22
         uses: actions/setup-node@v4
@@ -37,253 +40,38 @@ jobs:
       - name: Install FFmpeg and ffprobe
         run: sudo apt-get update && sudo apt-get install -y ffmpeg
 
-      - name: Discover changed production sequences
+      - name: Discover affected productions
         id: discover
         env:
           SEQUENCE_INPUT: ${{ github.event.inputs.sequence }}
         run: |
-          # Determine which sequence(s) to render.
-          #
-          # For workflow_dispatch, use the provided sequence path.
-          # For push events, find production sequence files that changed.
-          if [ -n "$SEQUENCE_INPUT" ]; then
-            SEQ="$SEQUENCE_INPUT"
-            echo "Using manually specified sequence: $SEQ"
-            echo "sequence=$SEQ" >> "$GITHUB_OUTPUT"
-            echo "count=1" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
+          mkdir -p .github/outputs
+          node .github/scripts/discover-productions.cjs > .github/outputs/discovery.json
+          echo "Discovery output:"
+          cat .github/outputs/discovery.json
+          echo ""
+          COUNT=$(node -e "console.log(require('./.github/outputs/discovery.json').count)")
+          echo "count=$COUNT" >> "$GITHUB_OUTPUT"
 
-          # Push event: detect changed sequence files under productions/
-          BEFORE="${{ github.event.before }}"
-          AFTER="${{ github.sha }}"
-          if [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then
-            # New branch: diff against the merge base with main
-            CHANGED=$(git diff --name-only main..HEAD 2>/dev/null || echo "")
-          else
-            CHANGED=$(git diff --name-only "$BEFORE" "$AFTER" 2>/dev/null || echo "")
-          fi
-          SEQS=""
-          for f in $CHANGED; do
-            case "$f" in
-              productions/*/sequence.sequence.json) SEQS="$SEQS $f" ;;
-            esac
-          done
-
-          # Count unique sequences
-          COUNT=$(echo "$SEQS" | wc -w)
-
-          if [ "$COUNT" -eq 0 ]; then
-            echo "No production sequence files changed. Nothing to render."
-            echo "sequence=" >> "$GITHUB_OUTPUT"
-            echo "count=0" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
-
-          if [ "$COUNT" -gt 1 ]; then
-            echo "error: Multiple production sequences changed: $SEQS" >&2
-            echo "Push-based rendering supports exactly one changed sequence per push." >&2
-            echo "Use workflow_dispatch with a specific sequence path to render one." >&2
-            echo "count=$COUNT" >> "$GITHUB_OUTPUT"
-            exit 1
-          fi
-
-          echo "Using sequence from push: $SEQS"
-          echo "sequence=$SEQS" >> "$GITHUB_OUTPUT"
-          echo "count=1" >> "$GITHUB_OUTPUT"
-
-      - name: Fail if no sequence to render
+      - name: Fail if no production to render
         if: steps.discover.outputs.count == '0'
         run: |
-          echo "No sequence to render. Skipping."
+          echo "No render-relevant production files changed. Skipping render."
           exit 0
 
-      - name: Resolve and validate output path
-        if: steps.discover.outputs.count == '1'
-        id: resolve-output
-        env:
-          SEQUENCE: ${{ steps.discover.outputs.sequence }}
-          OUTPUT_INPUT: ${{ github.event.inputs.output }}
+      - name: Render all affected productions
+        id: render
         run: |
-          SEQ="$SEQUENCE"
-          OUT="$OUTPUT_INPUT"
+          node .github/scripts/render-productions.cjs > .github/outputs/render-manifest.json
+          echo "Render manifest:"
+          cat .github/outputs/render-manifest.json
+          echo ""
 
-          # Derive output path from sequence path when not provided
-          if [ -z "$OUT" ]; then
-            # productions/<slug>/sequence.sequence.json -> output/<slug>/final.mp4
-            SLUG=$(echo "$SEQ" | sed 's|^productions/\([^/]*\)/sequence\.sequence\.json$|\1|')
-            OUT="output/${SLUG}/final.mp4"
-          fi
-
-          # Validate sequence file exists
-          if [ ! -f "$SEQ" ]; then
-            echo "error: sequence file not found: $SEQ" >&2
-            exit 1
-          fi
-
-          # Reject absolute paths
-          case "$OUT" in
-            /*) echo "error: output path must be relative: $OUT" >&2; exit 1 ;;
-          esac
-
-          # Reject path traversal
-          case "$OUT" in
-            *..*) echo "error: output path must not contain '..': $OUT" >&2; exit 1 ;;
-          esac
-
-          # Reject paths ending in a slash (a directory, not a file)
-          case "$OUT" in
-            */) echo "error: output path must be a file, not a directory: $OUT" >&2; exit 1 ;;
-          esac
-
-          # Require the path to resolve inside output/
-          case "$OUT" in
-            output/*) ;;
-            *) echo "error: output path must be inside output/: $OUT" >&2; exit 1 ;;
-          esac
-
-          # Require the .mp4 extension
-          case "$OUT" in
-            *.mp4) ;;
-            *) echo "error: output path must have a .mp4 extension: $OUT" >&2; exit 1 ;;
-          esac
-
-          # Derive artifact name from the output path
-          ARTIFACT_NAME=$(echo "$OUT" | sed 's|^output/||' | sed 's|/|-|g' | sed 's|\.mp4$||')
-          if [ -z "$ARTIFACT_NAME" ]; then
-            ARTIFACT_NAME="animestudio-render"
-          fi
-
-          echo "sequence=$SEQ" >> "$GITHUB_OUTPUT"
-          echo "output=$OUT" >> "$GITHUB_OUTPUT"
-          echo "artifact=$ARTIFACT_NAME" >> "$GITHUB_OUTPUT"
-
-      - name: Validate sequence with toon CLI
-        if: steps.discover.outputs.count == '1'
+      - name: Upload all artifacts
+        id: upload
         env:
-          SEQUENCE: ${{ steps.resolve-output.outputs.sequence }}
-        run: ./node_modules/.bin/toon validate "$SEQUENCE"
-
-      - name: Render video with toon CLI
-        if: steps.discover.outputs.count == '1'
-        env:
-          SEQUENCE: ${{ steps.resolve-output.outputs.sequence }}
-          OUTPUT: ${{ steps.resolve-output.outputs.output }}
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_RUN_ID: ${{ github.run_id }}
         run: |
-          SEQ="$SEQUENCE"
-          OUT="$OUTPUT"
-          mkdir -p "$(dirname "$OUT")"
-          ./node_modules/.bin/toon video "$SEQ" -o "$OUT"
-
-      - name: Verify rendered MP4 with ffprobe
-        if: steps.discover.outputs.count == '1'
-        id: verify
-        env:
-          OUTPUT: ${{ steps.resolve-output.outputs.output }}
-        run: |
-          OUT="$OUTPUT"
-          if [ ! -f "$OUT" ]; then
-            echo "error: rendered MP4 not found: $OUT" >&2
-            exit 1
-          fi
-
-          # Extract video stream properties
-          CODEC="$(ffprobe -v error -select_streams v:0 -show_entries stream=codec_name -of default=noprint_wrappers=1:nokey=1 "$OUT")"
-          WIDTH="$(ffprobe -v error -select_streams v:0 -show_entries stream=width -of default=noprint_wrappers=1:nokey=1 "$OUT")"
-          HEIGHT="$(ffprobe -v error -select_streams v:0 -show_entries stream=height -of default=noprint_wrappers=1:nokey=1 "$OUT")"
-          FPS="$(ffprobe -v error -select_streams v:0 -show_entries stream=r_frame_rate -of default=noprint_wrappers=1:nokey=1 "$OUT")"
-          DURATION="$(ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 "$OUT")"
-          AUDIO_COUNT="$(ffprobe -v error -select_streams a -show_entries stream=codec_type -of default=noprint_wrappers=1:nokey=1 "$OUT" | grep -c . || true)"
-
-          # Validate codec
-          if [ "$CODEC" != "h264" ]; then
-            echo "error: video codec is '$CODEC', expected 'h264'" >&2
-            exit 1
-          fi
-
-          # Validate resolution
-          if [ "$WIDTH" != "1280" ] || [ "$HEIGHT" != "720" ]; then
-            echo "error: resolution is ${WIDTH}x${HEIGHT}, expected 1280x720" >&2
-            exit 1
-          fi
-
-          # Validate frame rate (24/1 = 24 fps)
-          if [ "$FPS" != "24/1" ]; then
-            echo "error: frame rate is $FPS, expected 24/1" >&2
-            exit 1
-          fi
-
-          # Validate no audio stream
-          if [ "$AUDIO_COUNT" -gt 0 ]; then
-            echo "error: MP4 contains $AUDIO_COUNT audio stream(s), expected 0" >&2
-            exit 1
-          fi
-
-          # Validate duration is a positive number
-          if [ -z "$DURATION" ]; then
-            echo "error: ffprobe could not read duration" >&2
-            exit 1
-          fi
-          # Check duration > 0 using awk (more portable than bc)
-          DURATION_OK="$(awk -v d="$DURATION" 'BEGIN { if (d > 0) print "yes"; else print "no" }')"
-          if [ "$DURATION_OK" != "yes" ]; then
-            echo "error: invalid duration '$DURATION'" >&2
-            exit 1
-          fi
-
-          echo "output=$OUT" >> "$GITHUB_OUTPUT"
-          echo "duration=$DURATION" >> "$GITHUB_OUTPUT"
-          echo "codec=$CODEC" >> "$GITHUB_OUTPUT"
-          echo "resolution=${WIDTH}x${HEIGHT}" >> "$GITHUB_OUTPUT"
-          echo "fps=$FPS" >> "$GITHUB_OUTPUT"
-
-          echo "FFprobe verification passed:"
-          echo "  codec: $CODEC"
-          echo "  resolution: ${WIDTH}x${HEIGHT}"
-          echo "  fps: $FPS"
-          echo "  duration: $DURATION"
-          echo "  audio streams: $AUDIO_COUNT"
-
-      - name: Write FFprobe report
-        if: steps.discover.outputs.count == '1'
-        id: ffprobe-report
-        env:
-          OUTPUT: ${{ steps.verify.outputs.output }}
-          DURATION: ${{ steps.verify.outputs.duration }}
-          CODEC: ${{ steps.verify.outputs.codec }}
-          RESOLUTION: ${{ steps.verify.outputs.resolution }}
-          FPS: ${{ steps.verify.outputs.fps }}
-        run: |
-          OUT="$OUTPUT"
-          SLUG_DIR=$(dirname "$OUT" | sed 's|^output/||')
-          REPORT_DIR="output/$SLUG_DIR"
-          mkdir -p "$REPORT_DIR"
-          REPORT="$REPORT_DIR/ffprobe-report.txt"
-          cat > "$REPORT" <<EOF
-          ffprobe verification report for $OUT
-          ====================================
-          Codec: $CODEC
-          Resolution: $RESOLUTION
-          Frame rate: $FPS
-          Duration: $DURATION seconds
-          Audio streams: 0 (silent)
-          Container: MP4
-          All checks passed.
-          EOF
-          echo "report=$REPORT" >> "$GITHUB_OUTPUT"
-
-      - name: Upload MP4 as artifact
-        if: steps.discover.outputs.count == '1'
-        uses: actions/upload-artifact@v4
-        with:
-          name: ${{ steps.resolve-output.outputs.artifact }}-render
-          path: ${{ steps.verify.outputs.output }}
-          retention-days: 30
-
-      - name: Upload FFprobe report as artifact
-        if: steps.discover.outputs.count == '1'
-        uses: actions/upload-artifact@v4
-        with:
-          name: ${{ steps.resolve-output.outputs.artifact }}-ffprobe
-          path: ${{ steps.ffprobe-report.outputs.report }}
-          retention-days: 30
+          node .github/scripts/upload-artifacts.cjs

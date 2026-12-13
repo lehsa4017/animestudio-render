@@ -1433,6 +1433,15 @@
       "duration": 0
     },
     {
+      "at": 18.15,
+      "actor": "dog",
+      "action": "play",
+      "clip": "sniff",
+      "loop": false,
+      "fadeIn": 0.25,
+      "fadeOut": 0.3
+    },
+    {
       "at": 18.167,
       "actor": "dog",
       "action": "pose",

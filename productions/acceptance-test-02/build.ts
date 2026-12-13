@@ -190,6 +190,7 @@ const staging: Staging = {
         { line: 7, do: "emotion", who: "dog", value: "curious" },
         { line: 7, do: "look", who: "dog", target: "eli" },
         { line: 7, do: "look", who: "eli", target: "dog" },
+        { line: 7, do: "gesture", who: "dog", clip: "sniff" },
         { line: 8, do: "pick", who: "eli", prop: "scarf" },
         { line: 8, do: "give", who: "eli", to: "dog", prop: "scarf" },
         { line: 8, do: "emotion", who: "eli", value: "happy" },
@@ -206,11 +207,14 @@ const staging: Staging = {
       id: "apartment", set: "apartment", from: 10, to: 16,
       cast: [
         { id: "eli", at: "heater", facing: "left", emotion: "happy" },
-        { id: "dog", at: "right", dx: -300, facing: "left", emotion: "happy" },
+        { id: "dog", at: "left", facing: "right", emotion: "happy" },
       ],
       props: [{ id: "towel", kind: "towel", at: "heater" }],
       beats: [
+        { line: 10, do: "enter", who: ["dog"], from: "left" },
         { line: 10, do: "camera", type: "medium", who: ["eli", "dog"] },
+        { line: 11, do: "release", who: "eli" },
+        { line: 11, do: "lie", who: "dog" },
         { line: 11, do: "pick", who: "eli", prop: "towel" },
         { line: 11, do: "camera", type: "close", who: "dog" },
         { line: 12, do: "gesture", who: "dog", clip: "shake" },
