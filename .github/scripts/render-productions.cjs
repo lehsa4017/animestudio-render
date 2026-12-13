@@ -51,30 +51,30 @@ try {
 const { productions } = discovery;
 
 if (!productions || productions.length === 0) {
-  console.log(JSON.stringify({ productions: [] }));
+  console.error(JSON.stringify({ productions: [] }));
   process.exit(0);
 }
 
 const results = [];
 
 for (const { slug, sequence } of productions) {
-  console.log(`\n============================================`);
-  console.log(`Rendering production: ${slug}`);
-  console.log(`Sequence: ${sequence}`);
-  console.log(`============================================\n`);
+  console.error(`\n============================================`);
+  console.error(`Rendering production: ${slug}`);
+  console.error(`Sequence: ${sequence}`);
+  console.error(`============================================\n`);
 
   const output = `output/${slug}/final.mp4`;
   const reportDir = `output/${slug}`;
   fs.mkdirSync(reportDir, { recursive: true });
 
   // ── Validate sequence ───────────────────────────────────────────────
-  console.log(`Validating sequence: ${sequence}`);
+  console.error(`Validating sequence: ${sequence}`);
   try {
     run(`./node_modules/.bin/toon validate "${sequence}"`);
   } catch (e) {
     fail(`[${slug}] toon validate failed: ${e.stdout}\n${e.stderr}`);
   }
-  console.log(`  Validation passed.`);
+  console.error(`  Validation passed.`);
 
   // ── Save validation results ─────────────────────────────────────────
   const validationPath = path.join(reportDir, "validation-report.txt");
@@ -87,7 +87,7 @@ for (const { slug, sequence } of productions) {
   }
 
   // ── Render video ────────────────────────────────────────────────────
-  console.log(`Rendering video: ${output}`);
+  console.error(`Rendering video: ${output}`);
   try {
     run(`./node_modules/.bin/toon video "${sequence}" -o "${output}"`);
   } catch (e) {
@@ -104,7 +104,7 @@ for (const { slug, sequence } of productions) {
   }
 
   // ── Run ffprobe ─────────────────────────────────────────────────────
-  console.log(`Verifying MP4: ${output}`);
+  console.error(`Verifying MP4: ${output}`);
   let ffprobeJson;
   try {
     ffprobeJson = run(
@@ -158,13 +158,13 @@ for (const { slug, sequence } of productions) {
     fail(`[${slug}] invalid duration '${duration}'`);
   }
 
-  console.log(`  FFprobe verification passed:`);
-  console.log(`    codec: ${codec}`);
-  console.log(`    resolution: ${width}x${height}`);
-  console.log(`    fps: ${fps}`);
-  console.log(`    duration: ${duration}`);
-  console.log(`    audio streams: ${audioStreams.length}`);
-  console.log(`    file size: ${fileSize} bytes`);
+  console.error(`  FFprobe verification passed:`);
+  console.error(`    codec: ${codec}`);
+  console.error(`    resolution: ${width}x${height}`);
+  console.error(`    fps: ${fps}`);
+  console.error(`    duration: ${duration}`);
+  console.error(`    audio streams: ${audioStreams.length}`);
+  console.error(`    file size: ${fileSize} bytes`);
 
   // ── Write FFprobe JSON report ───────────────────────────────────────
   const ffprobeJsonPath = path.join(reportDir, "ffprobe-report.json");
@@ -199,7 +199,7 @@ All checks passed.
     fileSize,
   });
 
-  console.log(`Completed production: ${slug}\n`);
+  console.error(`Completed production: ${slug}\n`);
 }
 
 console.log(JSON.stringify({ productions: results }, null, 2));
