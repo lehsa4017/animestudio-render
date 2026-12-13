@@ -60,4 +60,4 @@ All frames are committed under `productions/acceptance-test-02/frames/`:
 - `frames/apartment-t6.svg` — Events 12–16 (towel, dog lies down, shake, wag)
 - `frames/apartment-t18.svg` — Events 17–20 (Eli sits, dog near Eli, sleep, rain)
 
-Additional frames rendered during QA: `shelter-t36.svg`, `apartment-t6.svg`, `apartment-t18.svg` (in `/tmp/kilo2/frames2/`).
+Additional frames rendered during QA: `shelter-t36.svg`, `apartment-t6.svg`, `apartment-t18.svg` (in `/tmp/kilo2/frames2/`).# Minor update
