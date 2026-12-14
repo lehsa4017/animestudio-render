@@ -1,0 +1,17 @@
+{
+  "format": "toon-sequence",
+  "version": 1,
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "scenes": {
+    "forest": "./forest.scene.json"
+  },
+  "shots": [
+    {
+      "scene": "forest",
+      "from": 0,
+      "duration": 7.23
+    }
+  ]
+}

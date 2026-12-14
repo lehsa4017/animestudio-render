@@ -33,6 +33,8 @@ Each production under `productions/<slug>/` must contain:
 - `build.ts` (optional) — TypeScript build script using `@anime-studio/director`
 - `BEAT-LEDGER.md` — honest event → visual action mapping
 - `PRODUCTION-README.md` — production notes and structure explanation
+- `frames/*.svg` (optional) — QA key frame renders
+- `frames/*.png` (optional) — QA key frame renders
 
 Generated output (MP4s, preview frames, temporary files) goes under `output/<slug>/` and is gitignored.
 
@@ -87,17 +89,29 @@ The following are prohibited whenever story text is supplied:
 
 The workflow at `.github/workflows/render.yml` supports:
 
-1. **Push-based rendering** — when production files under `productions/<slug>/` change, the workflow detects which production sequence changed and renders it. If exactly one eligible sequence changed, it renders it. If zero or multiple sequences are eligible, it fails clearly.
-2. **Manual dispatch** — `workflow_dispatch` with a required `sequence` input path.
+1. **Push-based rendering** — when any render-relevant file under `productions/<slug>/` changes (narration, build script, characters, scenes, sequence, props, etc.), the workflow detects which production(s) are affected and renders them. If exactly one eligible production changed, it renders it. If zero changed, the workflow succeeds but skips rendering. If multiple changed, each is rendered independently.
+2. **Manual dispatch** — `workflow_dispatch` with a required `sequence` input path (must be under `productions/<slug>/sequence.sequence.json`).
 
 The workflow:
-1. Checks out the selected commit.
+1. Checks out the selected commit with full git history.
 2. Installs Node.js 22 and npm dependencies.
 3. Installs FFmpeg and ffprobe.
-4. Validates the sequence with `toon validate`.
-5. Renders with `toon video`.
-6. Verifies the MP4 with ffprobe (H.264, 1280×720, 24fps, no audio, valid duration).
-7. Uploads the MP4 as a GitHub Actions artifact (production-specific name, 30-day retention).
+4. Discovers affected productions via `.github/scripts/discover-productions.cjs`.
+5. Validates each sequence with `toon validate`.
+6. Renders each with `toon video`.
+7. Verifies each MP4 with ffprobe (H.264, 1280×720, 24fps, no audio, valid duration, non-empty file).
+8. Uploads artifacts: MP4, FFprobe JSON, FFprobe text, validation report, beat ledger, QA frames — all production-specific names, 30-day retention.
+
+## Known Engine Limitations
+
+The following animeStudio capabilities are NOT available in the current version and are honestly documented in the beat ledger:
+
+- **No "wrap" action:** Scarf wrapping (Eli wrapping scarf around dog) cannot be animated; `give` transfers ownership only.
+- **No door-opening action:** Door is a static prop without `open`/`close` clips; door entry is shown by dog entering from door side.
+- **No "kneel" pose:** Eli uses `sit` instead of a dedicated kneeling pose.
+- **No "dry" action:** Eli holds towel near dog; no dedicated drying/rubbing animation.
+- **No "head on knee" pose:** Dog approaches Eli and sleeps nearby; no head-on-knee contact pose.
+- **No animated rain:** `particles rain` crashes resvg with rigged characters; drawn SVG streaks are used instead (static).
 
 ## Agent Independence
 

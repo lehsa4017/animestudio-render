@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "codec_type": "video",
+      "codec_name": "vp9",
+      "width": 1280,
+      "height": 720,
+      "r_frame_rate": "24/1"
+    }
+  ],
+  "format": {
+    "format_name": "webm",
+    "duration": "72.08"
+  }
+}

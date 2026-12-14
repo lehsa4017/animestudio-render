@@ -58,13 +58,13 @@ jobs:
           COUNT=$(node -e "console.log(require('./.github/outputs/discovery.json').count)")
           echo "count=$COUNT" >> "$GITHUB_OUTPUT"
 
-      - name: Fail if no production to render
+      - name: Report no production changes and skip
         if: steps.discover.outputs.count == '0'
         run: |
           echo "No render-relevant production files changed. Skipping render."
-          exit 0
 
       - name: Render all affected productions
+        if: steps.discover.outputs.count != '0'
         id: render
         run: |
           node .github/scripts/render-productions.cjs > .github/outputs/render-manifest.json
@@ -73,6 +73,7 @@ jobs:
           echo ""
 
       - name: Upload MP4 artifacts
+        if: steps.discover.outputs.count != '0'
         uses: actions/upload-artifact@v4
         with:
           name: animeStudio-renders
@@ -80,6 +81,7 @@ jobs:
           retention-days: 30
 
       - name: Upload FFprobe JSON reports
+        if: steps.discover.outputs.count != '0'
         uses: actions/upload-artifact@v4
         with:
           name: animeStudio-ffprobe-json
@@ -87,6 +89,7 @@ jobs:
           retention-days: 30
 
       - name: Upload FFprobe text reports
+        if: steps.discover.outputs.count != '0'
         uses: actions/upload-artifact@v4
         with:
           name: animeStudio-ffprobe-txt
@@ -94,6 +97,7 @@ jobs:
           retention-days: 30
 
       - name: Upload validation reports
+        if: steps.discover.outputs.count != '0'
         uses: actions/upload-artifact@v4
         with:
           name: animeStudio-validation
@@ -101,6 +105,7 @@ jobs:
           retention-days: 30
 
       - name: Upload beat ledger
+        if: steps.discover.outputs.count != '0'
         uses: actions/upload-artifact@v4
         with:
           name: animeStudio-ledger
@@ -108,6 +113,7 @@ jobs:
           retention-days: 30
 
       - name: Upload QA frames
+        if: steps.discover.outputs.count != '0'
         uses: actions/upload-artifact@v4
         with:
           name: animeStudio-frames
