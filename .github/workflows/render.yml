@@ -50,7 +50,7 @@ jobs:
           # For workflow_dispatch, use the specified sequence path
           if [ -n "$SEQUENCE_INPUT" ]; then
             echo "sequence=$SEQUENCE_INPUT" >> "$GITHUB_OUTPUT"
-            echo "discovered=$(echo "$SEQUENCE_INPUT" | sed 's|productions/||; s|/sequence.sequence.json||')" >> "$GITHUB_OUTPUT"
+            echo "slug=$(echo "$SEQUENCE_INPUT" | sed 's|productions/||; s|/sequence.sequence.json||')" >> "$GITHUB_OUTPUT"
             exit 0
           fi
 
@@ -65,6 +65,7 @@ jobs:
 
           if [ -z "$FOUND" ]; then
             echo "count=0" >> "$GITHUB_OUTPUT"
+            echo "skipping=true" >> "$GITHUB_OUTPUT"
             exit 0
           fi
 
@@ -94,16 +95,22 @@ jobs:
         if: steps.discover.outputs.count != '0'
         run: |
           OUT="output/$(echo '${{ steps.discover.outputs.sequence }}' | sed 's|productions/||; s|/sequence.sequence.json||')/final.mp4"
+          if [ ! -f "$OUT" ]; then
+            echo "error: rendered MP4 not found: $OUT" >&2
+            exit 1
+          fi
           ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,width,height,r_frame_rate -show_entries format=duration -of default=noprint_wrappers=1 "$OUT"
 
       - name: Upload artifacts
         if: steps.discover.outputs.count != '0'
         uses: actions/upload-artifact@v4
         with:
-          name: animeStudio-render
+          name: animeStudio-renders
           path: |
-            output/**/final.mp4
+            output/**/*.mp4
             output/**/ffprobe-report.json
             output/**/ffprobe-report.txt
             output/**/validation-report.txt
+            productions/*/BEAT-LEDGER.md
+            productions/*/frames/
           retention-days: 30

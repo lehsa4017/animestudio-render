@@ -29,7 +29,7 @@ sequences). Characters, sets, scripts and motion have their own sibling skills.
   "world":   { "gravity": [0, 1800], "ground": 900 },        // rigid bodies, surfaces
   "lighting": { … }, "animation": { … },        // optional looks (sets skill / animation skill)
   "layers":  [ { "id": "sky", "art": "<rect …/>", "parallax": 0, "z": -100 } ],
-  "actors":  [ { "id": "hero", "character": "hero", "x": 700, "y": 900, "scale": 1 } ],
+  "actors":  [ { "id": "hero", "character": "hero", "x": 700, "y": 580, "scale": 1 } ],
   "props":   [ { "id": "ball", "art": "<circle r='30'/>", "x": 1200, "y": 860,
                  "body": { "type": "dynamic", "shape": { "circle": 30 } } } ],
   "tracks":  { "camera.zoom": [[0, 1], [8, 1.2, "sineInOut"]] },
@@ -38,7 +38,7 @@ sequences). Characters, sets, scripts and motion have their own sibling skills.
 ```
 
 - Layers, actors and props share placement fields: `x`, `y`, `rotation`, `scale` (number or
-  `[sx, sy]`), `z` (draw order), `parallax` (1 normal, 0 fixed to the screen, < 1 far away),
+  `[sx, sy]`), `z` (draw order), `parallax` (1 normal, 0 fixed to the screen, `< 1` far away),
   `opacity`. Art is an SVG fragment string.
 - Actors also take `flip`, `palette` (recolour), `seed` (vary blinks), `shading`, `ground`.
 - Unknown fields are errors. Several actors may share one character (recoloured by `palette`).
@@ -83,19 +83,25 @@ actions for characters.
 ## Sequences (FORMAT §4)
 
 ```json
-{ "format": "toon-sequence", "version": 1, "width": 1280, "height": 720, "fps": 30,
-  "scenes": { "hello": "hello.scene.json" },
-  "shots": [ { "scene": "hello", "duration": 1.8 },
-             { "scene": "hello", "from": 1.8, "transition": { "type": "crossfade", "duration": 0.4 } } ] }
+{
+  "format": "toon-sequence", "version": 1,
+  "width": 1280, "height": 720, "fps": 24,
+  "scenes": {
+    "street": "./street.scene.json"
+  },
+  "shots": [
+    { "scene": "street", "from": 0, "duration": 10.5 }
+  ]
+}
 ```
 
-Shots take `scene`, `from`, `duration`, `transition` (`cut`, `crossfade`, `fade`, `iris`,
-`wipe`, `flash`; `target` for an iris), `muteSpeech`, `speed`. Prefer one continuous scene per
-location with camera cuts inside it over one scene per shot: characters then keep their places.
+- `shots` take `scene`, `from`, `duration`, `transition` (`cut`, `crossfade`, `fade`, `iris`,
+  `wipe`, `flash`), `muteSpeech`, `speed`. Prefer one continuous scene per location with camera
+  cuts inside it over one scene per shot: characters then keep their places.
 
 ## Writing scenes in TypeScript
 
 Scene documents are plain objects, so generate them with code when it helps (loops over a cast,
-helper functions for repeated beats) — the repo's promo does this (`examples/promo/shots.ts`).
+helper functions for repeated beats) — the repo's promo does this (`productions/acceptance-test-02/build.ts`).
 Type them as `SceneDoc` / `ActionDef` from `@anime-studio/core`, pass parsed characters as assets,
 and still validate with `validateScene(doc, assets)` before rendering.

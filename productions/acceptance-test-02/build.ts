@@ -241,6 +241,22 @@ console.log(`check: ${issues.length} issue(s), no errors.`);
 
 const { sequence, scenes } = direct(staging, lines, kit);
 
+// Rebuild sequence shots so they tile sequentially in episode time.
+// `direct()` sets `from` to the internal scene time offset (near 0 for each block),
+// which makes shots overlap. Override with explicit sequential shots that play
+// each scene from its start for its full duration.
+const shotList = Object.keys(scenes).map((id, i) => {
+  const sceneDoc = scenes[id];
+  const dur = sceneDoc.duration;
+  const from = i === 0 ? 0 : 0;
+  return { scene: id, from: 0, duration: dur };
+});
+
+const fixedSequence = {
+  ...sequence,
+  shots: shotList,
+};
+
 for (const [id, doc] of Object.entries(characters)) {
   writeFileSync(join(dir, "characters", `${id}.toon.json`), JSON.stringify(doc, null, 2));
 }
@@ -254,7 +270,8 @@ for (const [id, scene] of Object.entries(scenes)) {
   writeFileSync(join(dir, `${id}.scene.json`), JSON.stringify(doc, null, 2));
   files[id] = doc;
 }
-writeFileSync(join(dir, "sequence.sequence.json"), JSON.stringify({ ...sequence, scenes: Object.fromEntries(Object.keys(sequence.scenes).map((id) => [id, `./${id}.scene.json`])) }, null, 2));
+writeFileSync(join(dir, "sequence.sequence.json"), JSON.stringify({ ...fixedSequence, scenes: Object.fromEntries(Object.keys(fixedSequence.scenes).map((id) => [id, `./${id}.scene.json`])) }, null, 2));
 
 console.log(`Written: ${Object.keys(characters).length} characters, ${Object.keys(scenes).length} scenes, 1 sequence`);
-console.log(`Total duration: ${sequence.duration}s`);
+console.log(`Total duration: ${shotList.reduce((acc, s) => acc + s.duration, 0)}s`);
+fixedSequence.shots.forEach((s: any) => console.log(`  shot: scene=${s.scene} from=${s.from} dur=${s.duration}`));

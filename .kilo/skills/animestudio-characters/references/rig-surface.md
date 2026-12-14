@@ -1,73 +1,164 @@
-# What a kit character can do (controls, views, clips, anchors)
+# Writing a `*.toon.json` character by hand
 
-Read this when you script a character built by `cartoonCharacter` or `humanCharacter`, or when you
-need exact names. The lists below were printed from the built documents (kit 0.2.x); confirm on your
-version with `toon describe <file>.toon.json` — that output is the authority.
+Read this when the kit builders cannot make the character (animals, creatures, objects, a style of
+your own). Full spec: [FORMAT.md §2](https://github.com/denerFernandes/animeStudio/blob/master/docs/FORMAT.md#2-character-document-toonjson);
+authoring rules: [AI_GUIDE.md, "Writing characters"](https://github.com/denerFernandes/animeStudio/blob/master/docs/AI_GUIDE.md#writing-characters).
+Worked example: `examples/sprout.toon.json` (in this skill) and the repo's `examples/characters/pip.ts`.
 
-## `cartoonCharacter` controls
+## Conventions that cause most mistakes
 
-| Control | Type | Values |
+- Units px, **y down**, angles in degrees **clockwise**, time in seconds.
+- **Setup space**: origin `(0, 0)` on the ground between the feet, character **facing right**. Draw all
+  art where it sits in the rest pose (`space: "setup"`, the default).
+- Every animated character channel is an **offset from the rest pose** (rotation 30 = 30° more).
+- The format rejects unknown fields: a typo (`rotaton`) is a validation error, not ignored.
+
+## Document skeleton
+
+```jsonc
+{
+  "format": "toon", "version": 1, "name": "sprout",
+  "meta": { "description": "…" },              // shown by `toon describe`
+  "palette": { "body": "#8fcf6a", "ink": "#2b2633" },
+  "art": { "head": "<circle cx='4' cy='-160' r='34' fill='palette(body)'/>" },
+  "skeleton": [], "parts": [], "anchors": {}, "ik": [], "physics": [],
+  "controls": {}, "behaviors": [], "clips": {}
+}
+```
+
+Optional: `defs` (raw SVG defs, ids namespaced per actor), `colliders` (capsules on bones for scene
+rigid bodies), `rig3d` (2.5D rigs — use the kit instead of writing one by hand).
+
+## `palette`
+
+Use `palette(name)` for **every** colour in art and part styles: scenes recolour actors through it.
+
+## `skeleton`
+
+Parents before children. Prefer the **setup form**: `{ "id", "parent", "from": [x, y], "to": [x, y] }`
+(joint and tip in setup space). A zero-length bone (no `to`) is a pivot (pupils). Fields: `mass`
+(physics inertia), `limits.rotation: [min, max]`, `inheritRotation`, `inheritScale`, `scaleX/Y`.
+
+- Give legs a slight knee bend at rest so IK never reaches full extension.
+- A foot that must stay flat: a toe bone with `inheritRotation: false`.
+- Conventional names: a top-level `ground` bone carries the shadow; a `neck` bone is what `fall` bends.
+
+## `parts` (draw order = array order; `z` overrides)
+
+| type | Use | Key fields |
 |---|---|---|
-| `view` | pose | `front` `half` `q24` `profile` `q50` `q64` `q77` `side` `q112` `away` `q158` `back` |
-| `head` | pose | any drawn angle, or a mirrored one: `~half` `~q24` `~profile` `~q50` `~q64` `~q77` `~side` `~q112` `~away` `~q158` (looks the other way); `null` follows the body's `view` |
-| `emotion` | pose | `neutral` `sleep` `happy` `joy` `surprised` `sad` `smug` `scared` `angry` `dead` `determined` `calm` (eyes open) `serene` (eyes shut) `excited` `annoyed` `gape`, the anime emotions `dizzy` `teary` `crying` `flustered` `embarrassed` `starry` `blank` `wince` `fuming` `nervous` — or a weight blend `{ "happy": 0.5, "surprised": 0.5 }` |
-| `jaw` | pose | `shut`, `gape`; weighted `{ "gape": 1 }` (big) to `{ "gape": 2 }` (unhinged, `GAPE_FULL`) |
-| `mouth` | viseme | `A` `B` `C` `D` `E` `F` `G` `H` `X`, plus `gape` / `{ "gape": w }` and `shock` (the shocked O of the `gape` emotion; cartoon faces) (morphs only) — driven by `say` |
-| `faceFx` | pose | `none` `blush` `sweat` `vein` `teary` (tears welling) `tears` (streaming) `crying` (both): a face detail over any emotion |
-| `proportions` | pose | `normal`, `chibi` (about 2.6 heads tall: half the body, a bigger head, feet on the ground; anime faces also get chibi eyes, about a quarter of the head); swap with a pose `duration` of 0.2–0.3 s |
-| `look` | aim | `[x, y]`, an actor or prop id, or `null` — driven by `lookAt` |
-| `side` | pose | `right` / `left`, set by the scene from the actor's facing (only on rigs with asymmetric details) |
+| `rigid` | cut-out art on one bone | `bone`, `art` |
+| `switch` | swappable drawings: eyes, hands, mouths, views | `bone`, `variants: { name: art }`, `default`, `alt?` |
+| `morph` | blend shapes: lip sync mouths, brows | `bone`, `base`, `shapes`, `clip?`, style |
+| `hose` | rubber-hose limb through a bone chain | `bones`, `width` (`n`, `[start, end]` or per joint), `cap`, `smooth`, style |
+| `skinned` | one path bent by several bones | `path`, `bones`, `weights?`, `falloff` |
+| `hull` | soft shape over skeleton points (skirt, cape) | `points: [{ bone, at, r }]` |
+| `solid` | 3D volumes on a `rig3d` (2.5D only) | `bodies` |
 
-Views, in turning order. `profile` (36°, a three-quarter view facing right) is the main view; a
-`view` change with a duration steps through the in-betweens, and the director plays the kit's
-`turn` clip (a quick squeeze) on every view change.
+Style fields: `fill`, `stroke`, `strokeWidth`, `attrs`. Common: `opacity`, `visible`,
+`visibleWhen: { part, variant, and? }` (pupils only while eyes are `open`; view-specific parts).
 
-| `front` | `half` | `q24` | `profile` | `q50` | `q64` | `q77` | `side` | `q112` | `away` | `q158` | `back` |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| 0° | 12° | 24° | 36° | 50° | 64° | 77° | 90° | 112° | 135° | 158° | 180° |
+- **Morph shapes must be the same figure**: the same number and kind of path commands in the same
+  order (write them from one function, or keep `M + n×C + Z` everywhere). Name mouth shapes `A`–`H`
+  (`X` falls back to `A`), plus `smile` / `frown` for emotions.
+- `switch` `alt: [{ when: { part, variant }, variants }]` draws other art for some variants while
+  another switch shows a variant (a mirrored hand in a front view). The variant name does not change.
+- Hands: a switch with variants `open`, `fist`, `point`, `grip` (kit `handShapes` / `cartoonHands`
+  draw them). A held prop switches the holding bone's switch to `grip` automatically.
 
-Use `front` for talking to the audience (clear the gaze with `lookAt: null`), `profile` for two
-people talking, `side` / `q64` for runs (`q64` is the rig's `travel` view), `back` / `away` for
-walking off. Facing left is the actor's `flip`, not a view.
+## `anchors`
 
-## Clips (`cartoonCharacter`)
+`{ "name": { "bone", "at": [x, y] } }` in setup space. Name them `head` (lookAt targets aim there; a
+fall lays the spine to it), `hand` / `handB` (grab), `mouth`, `ear`, `top`. Add `turn: 0..1` for props
+that should turn with the hand.
 
-- Locomotion (loop, with `stride`): `walk` `run` `sneak` `strut` `tired` `march` `scaredRun`
-- Base: `idle` (loop it on `layer: -1`), `turn`
-- Talk and gesture: `talk` `wave` `point` `pointUp` `present` `shrug` `think` `facepalm` `laugh`
-  `cry` `scared` `clap` `cheer` `dance` `groove` `sing`
-- Props in the hands: `drink` `smoke` `phone` `texting` `textingTwo` `read` `carry` `hold`
-  `gamepad` `cue` `dribble` `toss`
-- Body: `jump` `teeter` `flap` `roll` `ride`
-- Fighting and falls: `stance` `power` `punch` `knocked` `down` `rise` (the last three are timed for
-  the scene's `fall` / `getUp` — use those actions, not the clips)
+## `ik`
 
-`humanCharacter` is a `cartoonCharacter` in the anime style: the same controls, views and clips.
-`humanClassic` (the old flat drawing) lacks `texting`, `carry`, `textingTwo`, `gamepad`, `cue`,
-`groove`; its `view` has only `profile` and `front`; its emotions lack `annoyed`, `gape` and the anime set.
+`{ "id", "bones": [upper, lower], "bend": 1 | -1, "mix": 1 }`. Two bones: analytic; 3+: FABRIK. The
+target is the rest tip plus `ik.<id>.x/y`. Leg chains also tell `fall` where the hip is.
 
-Anime looks (`style: "anime"`) also draw the `mouth` letters as Japanese vowels (D a, B i, C e, E o,
-F/G u, H n, A closed); drive them with `cuesFromJapanese` or any cues.
+## `physics`
 
-## Anchors (`cartoonCharacter`)
+- `spring` on chains: tails, ears, hair, antennae (`stiffness` 0..1, `damping` 0..1, `gravity`).
+- `jiggle` on one bone: bellies, cheeks (`translate`, `squash`).
+Baked, deterministic; restarts at rest when the actor flips.
 
-`head`, `face`, `top` (top of the head: hats, halos), `eye`, `ear`, `earB`, `mouth` (move with each
-drawn angle and with the `head` control), `hand`, `handB`, `fist` (the hand anchors have `turn: 1`:
-held props turn with the hand). `hip` defaults to the leg chains' joints.
+## `controls` — expose meaning, not bones
 
-## Measuring for the director: `cartoonInfo(doc, look, opts?)`
+| type | Shape | Notes |
+|---|---|---|
+| `viseme` | `{ part: "mouth" \| ["mouth", "mouthFront"], map? }` | `say` drives it; missing visemes fall back (`H→C`, `G→B`, `X→A`) |
+| `aim` | `{ targets: [{ bone, weight, mode, forward, maxAngle, radius }] }` | head bone drawn pointing up in a right-facing profile → `forward: 90`; pupils `mode: "translate"`, `radius` |
+| `pose` | `{ poses: { name: { channel: value } }, override? }` | numbers add on top of clips; variants override |
 
-Returns `RigInfo`: `height` (as drawn at rest in `profile`, hair and hats included), `extent`
-(`front` / `back` reach from the origin: space neighbours by this, not by their feet), `depth`
-(`front` / `back`, for lying down; `front` grows with `heavy`), `hand`, `shoulder`, `armLength`,
-`backShoulder`, `hip`, `legLength`. Pass the same `style` you built with.
+Name them `mouth` (viseme), `look` (aim), `emotion` (pose) so scenes and the director find them;
+a `view` pose control for multi-view rigs; a `side` pose control (`right`/`left`) is set from facing.
 
-## Gape (swallowing, screaming, yawning big)
+## `behaviors`
 
-`{ "action": "pose", "control": "jaw", "value": { "gape": 2 } }`, then `"shut"` (0.1 s closes
-cleanly). Visemes add on top up to gape ≈ 1; keep `say` off while unhinged. The **emotion**
-`gape` is a shocked face, not a big mouth: eyes wide, brows up, the mouth a tall O inside the face
-(the mouth's `shock` shape: no teeth, no corner turned up) on a jaw dropped a little.
-On an anime face (`style: "anime"`, every register) the gape is the shocked mouth, not the cartoon
-one: a small soft trapezoid inside the face, wider than tall, no teeth, the chin barely dropping
-(the wide eyes carry the shock); `{ "gape": 2 }` opens it twice as far, still inside the face.
+`blink` (`part`, `open`, `closed`, `interval`, `duration`), `breathe` (`bone`, `amount`, `period`),
+`sway` (`bone`, `angle`, `period`). Always add a blink and a breathe: a still character reads dead.
+
+## `clips`
+
+`{ duration, loop?, stride?, clear?, tracks: { channel: [[t, v, ease?], …] } }`.
+
+- Keys without `ease` are smooth monotone splines; use `"linear"` for feet in contact; `backOut` /
+  `easeOut` for snappy accents. **The ease of a key shapes the segment arriving at it.**
+- Loops start and end on the same values. Locomotion sets `stride` (px per cycle) so `walkTo` does
+  not slide the feet.
+- Ship at least `idle` (loop). Add `walk` if the character will move.
+- `clear: true` (2.5D rigs): the engine keeps the arms off the head (not for face-contact clips).
+
+## `deformers` — bend whole drawings
+
+When rigid cut-out art has to bend, squash or turn, add a deformer instead of redrawing it or
+splitting it into pieces. It works on any part (all of its shapes, nested groups included) and is
+the identity at rest. Geometry is in setup space and follows `bone`; list the `parts` it bends.
+Several on one part apply in array order: put the small local ones first (an ear's bend, an eye's
+bulge, in their own bone's frame), then the head's lattice, then a whole-body squash.
+
+| Goal | Deformer | Animate |
+|---|---|---|
+| Head turn / face warp without a new drawing | `lattice` over the head and everything on it, `cols: 4, rows: 3`, `bone: head` | a `look` pose control that moves the inner columns' `points.<i>.x` (keep the outer columns still: the outline stays put, the features slide and the far side compresses) |
+| Whole-body squash and stretch | `squash`, `from` = feet, `to` = above the head, `bone: root` | `deformers.<id>.amount` (−0.2 lands, +0.15 stretches; more turns the head into a pancake) |
+| An ear, a stalk, a sleeve bending | `bend` along it, `bone` = its bone | `deformers.<id>.angle` |
+| A tail or tentacle drawn as one piece following bones | `curve` with one point per joint (`bone` each), the last at the tip | the bones (clips, springs) |
+| Eyes popping, a cheek puffing | `bulge` | `deformers.<id>.amount` (0.5–0.9 pops) |
+
+## `drivers` — correctives and driven keys
+
+`{ driver, target, map: [[input, output], …] }`, added to the target after IK. Use them so the
+animator only moves the bone and the fix comes along: an elbow's `bones.<forearm>.rotation` driving
+a bicep `morph` shape, `controls.look.right` (a pose weight) bending the ears, a deformer channel
+driving another. `map` is a curve held past its ends. Prefer one driver per target channel per
+cause; they add up.
+
+## Channels you can animate
+
+`bones.<id>.rotation | x | y | scaleX | scaleY | squash | rotationMix`, `parts.<id>.variant`,
+`parts.<id>.opacity`, `parts.<id>.morph.<shape>`, `ik.<id>.x | y | mix | bend`, `controls.<id>`,
+`behaviors.<id>.mix`, `physics.<index>.mix`, `deformers.<id>.mix | angle | amount | taper |
+points.<i>.x | points.<i>.y`.
+
+## Multiple views on one skeleton
+
+Add a hidden `switch` part `view` with empty variants, gate view-specific parts with
+`visibleWhen: { part: "view", variant: [...] }`, and a `view` pose control that sets
+`parts.view.variant` and moves bones; hide the face from behind with `parts.<id>.opacity: -1`. The
+kit's `withViews(doc, spec)` does this for you. Draw the front view truly symmetric.
+
+## Validate, describe, look
+
+```bash
+npx tsx packages/cli/src/bin.ts validate my.toon.json   # in a project: npx @anime-studio/cli validate …
+npx tsx packages/cli/src/bin.ts describe my.toon.json
+npx tsx packages/cli/src/bin.ts render my.toon.json --clip wave --time 0.4 -o f.svg && rsvg-convert f.svg -o f.png
+```
+
+| Message | Fix |
+|---|---|
+| `unknown bone "x". Known bones: …` | use a listed id |
+| `parent "x" is not declared before this bone` | reorder `skeleton` |
+| `use either setup form (from/to) or local form …` | one form per bone |
+| `Unrecognized key: "rotaton"` | typo |

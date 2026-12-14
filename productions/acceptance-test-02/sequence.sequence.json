@@ -17,13 +17,13 @@
     },
     {
       "scene": "shelter",
-      "from": 0.25,
-      "duration": 35
+      "from": 0,
+      "duration": 29.75
     },
     {
       "scene": "apartment",
-      "from": 0.25,
-      "duration": 26.57
+      "from": 0,
+      "duration": 26.82
     }
   ]
 }

@@ -113,7 +113,7 @@ import { ToonComposition, toonMetadata } from "@anime-studio/remotion";
 - Options: `raster` (draw each frame to a canvas before capture: no half-painted frames in heavy
   scenes at high concurrency), `paintSettle`, `debug` (an instrumentation strip that
   `toon doctor video.mp4 doc.json` reads), `muted`.
-- Remotion's CLI needs a `tsconfig.json` at the project root. Use PNG frames and CRF 14 in
+- Remotion's CLI needs a `tsconfig.json` at project root. Use PNG frames and CRF 14 in
   `remotion.config.ts` (`Config.setVideoImageFormat("png")`, `Config.setCrf(14)`).
 - On some macOS setups the bundled headless Chrome crashes at GPU init ("browser has
   disconnected"): pass a system Chrome (`--browser-executable=… --chrome-mode=chrome-for-testing`
