@@ -96,11 +96,11 @@ The workflow:
 1. Checks out the selected commit with full git history.
 2. Installs Node.js 22 and npm dependencies.
 3. Installs FFmpeg and ffprobe.
-4. Discovers affected productions via `.github/scripts/discover-productions.cjs`.
+4. Discovers affected productions from changed files.
 5. Validates each sequence with `toon validate`.
 6. Renders each with `toon video`.
 7. Verifies each MP4 with ffprobe (H.264, 1280×720, 24fps, no audio, valid duration, non-empty file).
-8. Uploads artifacts: MP4, FFprobe JSON, FFprobe text, validation report, beat ledger, QA frames — all production-specific names, 30-day retention.
+8. Uploads artifacts: MP4, FFprobe reports, validation report, beat ledger, QA frames — all production-specific names, 30-day retention.
 
 ## Known Engine Limitations
 

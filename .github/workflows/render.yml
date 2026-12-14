@@ -7,7 +7,6 @@ on:
     paths:
       - 'productions/**'
       - '.github/workflows/render.yml'
-      - '.github/scripts/**'
   workflow_dispatch:
     inputs:
       sequence:
@@ -47,75 +46,64 @@ jobs:
         id: discover
         env:
           SEQUENCE_INPUT: ${{ github.event.inputs.sequence }}
-          GITHUB_EVENT_BEFORE: ${{ github.event.before }}
-          GITHUB_SHA: ${{ github.sha }}
         run: |
-          mkdir -p .github/outputs
-          node .github/scripts/discover-productions.cjs > .github/outputs/discovery.json
-          echo "Discovery output:"
-          cat .github/outputs/discovery.json
-          echo ""
-          COUNT=$(node -e "console.log(require('./.github/outputs/discovery.json').count)")
-          echo "count=$COUNT" >> "$GITHUB_OUTPUT"
+          # For workflow_dispatch, use the specified sequence path
+          if [ -n "$SEQUENCE_INPUT" ]; then
+            echo "sequence=$SEQUENCE_INPUT" >> "$GITHUB_OUTPUT"
+            echo "discovered=$(echo "$SEQUENCE_INPUT" | sed 's|productions/||; s|/sequence.sequence.json||')" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
 
-      - name: Report no production changes and skip
+          # For push events, find changed production sequence files
+          CHANGED=$(git diff --name-only ${{ github.event.before }} ${{ github.sha }} 2>/dev/null || echo "")
+          FOUND=""
+          for f in $CHANGED; do
+            case "$f" in
+              productions/*/sequence.sequence.json) FOUND="$FOUND $f" ;;
+            esac
+          done
+
+          if [ -z "$FOUND" ]; then
+            echo "count=0" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          # Use the first changed sequence
+          FIRST=$(echo "$FOUND" | head -1 | xargs)
+          SLUG=$(echo "$FIRST" | sed 's|productions/||; s|/sequence.sequence.json||')
+          echo "sequence=$FIRST" >> "$GITHUB_OUTPUT"
+          echo "slug=$SLUG" >> "$GITHUB_OUTPUT"
+
+      - name: Skip if no production changed
         if: steps.discover.outputs.count == '0'
+        run: echo "No render-relevant production files changed. Skipping render."
+
+      - name: Validate sequence with toon CLI
+        if: steps.discover.outputs.count != '0'
+        run: ./node_modules/.bin/toon validate ${{ steps.discover.outputs.sequence }}
+
+      - name: Render video with toon CLI
+        if: steps.discover.outputs.count != '0'
         run: |
-          echo "No render-relevant production files changed. Skipping render."
+          SEQ="${{ steps.discover.outputs.sequence }}"
+          OUT="output/$(echo "$SEQ" | sed 's|productions/||; s|/sequence.sequence.json||')/final.mp4"
+          mkdir -p "$(dirname "$OUT")"
+          ./node_modules/.bin/toon video "$SEQ" -o "$OUT"
 
-      - name: Render all affected productions
+      - name: Verify MP4 with ffprobe
         if: steps.discover.outputs.count != '0'
-        id: render
         run: |
-          node .github/scripts/render-productions.cjs > .github/outputs/render-manifest.json
-          echo "Render manifest:"
-          cat .github/outputs/render-manifest.json
-          echo ""
+          OUT="output/$(echo '${{ steps.discover.outputs.sequence }}' | sed 's|productions/||; s|/sequence.sequence.json||')/final.mp4"
+          ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,width,height,r_frame_rate -show_entries format=duration -of default=noprint_wrappers=1 "$OUT"
 
-      - name: Upload MP4 artifacts
+      - name: Upload artifacts
         if: steps.discover.outputs.count != '0'
         uses: actions/upload-artifact@v4
         with:
-          name: animeStudio-renders
-          path: output/**/*.mp4
-          retention-days: 30
-
-      - name: Upload FFprobe JSON reports
-        if: steps.discover.outputs.count != '0'
-        uses: actions/upload-artifact@v4
-        with:
-          name: animeStudio-ffprobe-json
-          path: output/**/ffprobe-report.json
-          retention-days: 30
-
-      - name: Upload FFprobe text reports
-        if: steps.discover.outputs.count != '0'
-        uses: actions/upload-artifact@v4
-        with:
-          name: animeStudio-ffprobe-txt
-          path: output/**/ffprobe-report.txt
-          retention-days: 30
-
-      - name: Upload validation reports
-        if: steps.discover.outputs.count != '0'
-        uses: actions/upload-artifact@v4
-        with:
-          name: animeStudio-validation
-          path: output/**/validation-report.txt
-          retention-days: 30
-
-      - name: Upload beat ledger
-        if: steps.discover.outputs.count != '0'
-        uses: actions/upload-artifact@v4
-        with:
-          name: animeStudio-ledger
-          path: productions/*/BEAT-LEDGER.md
-          retention-days: 30
-
-      - name: Upload QA frames
-        if: steps.discover.outputs.count != '0'
-        uses: actions/upload-artifact@v4
-        with:
-          name: animeStudio-frames
-          path: productions/*/frames/
+          name: animeStudio-render
+          path: |
+            output/**/final.mp4
+            output/**/ffprobe-report.json
+            output/**/ffprobe-report.txt
+            output/**/validation-report.txt
           retention-days: 30
