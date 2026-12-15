@@ -142,3 +142,29 @@ jobs:
             productions/*/BEAT-LEDGER.md
             productions/*/frames/
           retention-days: 30
+
+      - name: Report artifact download info
+        if: steps.discover.outputs.count != '0'
+        run: |
+          RUN_URL="https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          echo ""
+          echo "=========================================="
+          echo "Render complete — artifact download info"
+          echo "=========================================="
+          echo ""
+          echo "Workflow run page: $RUN_URL"
+          echo "Artifact name: animeStudio-renders"
+          echo "Artifact expiration: 30 days from upload"
+          echo ""
+          echo "To download the MP4:"
+          echo "1. Open the workflow run page above"
+          echo "2. Scroll to the 'Artifacts' section"
+          echo "3. Click 'animeStudio-renders' to download the ZIP"
+          echo ""
+          echo "Important: You must be logged into GitHub and have access to this"
+          echo "repository to download workflow artifacts."
+          echo ""
+          echo "The REST API artifact ZIP endpoint"
+          echo "(https://api.github.com/repos/.../actions/artifacts/{id}/zip)"
+          echo "requires authentication and is NOT a public direct-download URL."
+          echo "=========================================="
