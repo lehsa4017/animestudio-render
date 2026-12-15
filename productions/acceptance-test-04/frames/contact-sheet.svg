@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720">
+  <title>Contact sheet — Acceptance Test 04 "The Last Delivery"</title>
+  <rect width="1280" height="720" fill="#1a1a1a"/>
+  <text x="20" y="40" fill="#fff" font-family="sans-serif" font-size="24" font-weight="bold">Contact sheet — Acceptance Test 04 "The Last Delivery"</text>
+  <text x="20" y="70" fill="#aaa" font-family="sans-serif" font-size="16">1280×720 · 24 fps · H.264 · 170.17s · 4084 frames · Silent</text>
+
+  <!-- Grid: 4 columns × 4 rows = 16 cells, each ~300×160 -->
+  <g transform="translate(20, 100)">
+    <!-- Row 1 -->
+    <g transform="translate(0, 0)">
+      <rect width="300" height="160" fill="#2a2a2a" stroke="#444"/>
+      <image href="street-establish-t4.svg" x="0" y="0" width="300" height="160" preserveAspectRatio="xMidYMid slice"/>
+      <text x="5" y="150" fill="#fff" font-family="sans-serif" font-size="12">street-establish · t=4s · Establishing shot — city street at evening</text>
+    </g>
+    <g transform="translate(310, 0)">
+      <rect width="300" height="160" fill="#2a2a2a" stroke="#444"/>
+      <image href="street-ride-t16.svg" x="0" y="0" width="300" height="160" preserveAspectRatio="xMidYMid slice"/>
+      <text x="5" y="150" fill="#fff" font-family="sans-serif" font-size="12">street-ride · t=16s · Courier riding bicycle</text>
+    </g>
+    <g transform="translate(620, 0)">
+      <rect width="300" height="160" fill="#2a2a2a" stroke="#444"/>
+      <image href="street-ride-t28.svg" x="0" y="0" width="300" height="160" preserveAspectRatio="xMidYMid slice"/>
+      <text x="5" y="150" fill="#fff" font-family="sans-serif" font-size="12">street-ride · t=28s · Hurrying, time pressure</text>
+    </g>
+    <g transform="translate(930, 0)">
+      <rect width="300" height="160" fill="#2a2a2a" stroke="#444"/>
+      <image href="building-exterior-t43.svg" x="0" y="0" width="300" height="160" preserveAspectRatio="xMidYMid slice"/>
+      <text x="5" y="150" fill="#fff" font-family="sans-serif" font-size="12">building-exterior · t=43s · Enters building</text>
+    </g>
+
+    <!-- Row 2 -->
+    <g transform="translate(0, 170)">
+      <rect width="300" height="160" fill="#2a2a2a" stroke="#444"/>
+      <image href="building-lobby-t55.svg" x="0" y="0" width="300" height="160" preserveAspectRatio="xMidYMid slice"/>
+      <text x="5" y="320" fill="#fff" font-family="sans-serif" font-size="12">building-lobby · t=55s · Lobby, elevator broken</text>
+    </g>
+    <g transform="translate(310, 170)">
+      <rect width="300" height="160" fill="#2a2a2a" stroke="#444"/>
+      <image href="building-lobby-t65.svg" x="0" y="0" width="300" height="160" preserveAspectRatio="xMidYMid slice"/>
+      <text x="5" y="320" fill="#fff" font-family="sans-serif" font-size="12">building-lobby · t=65s · Climbs stairs, frustrated</text>
+    </g>
+    <g transform="translate(620, 170)">
+      <rect width="300" height="160" fill="#2a2a2a" stroke="#444"/>
+      <image href="apartment-wait-t85.svg" x="0" y="0" width="300" height="160" preserveAspectRatio="xMidYMid slice"/>
+      <text x="5" y="320" fill="#fff" font-family="sans-serif" font-size="12">apartment-wait · t=85s · Woman waits by window</text>
+    </g>
+    <g transform="translate(930, 170)">
+      <rect width="300" height="160" fill="#2a2a2a" stroke="#444"/>
+      <image href="apartment-wait-t108.svg" x="0" y="0" width="300" height="160" preserveAspectRatio="xMidYMid slice"/>
+      <text x="5" y="320" fill="#fff" font-family="sans-serif" font-size="12">apartment-wait · t=108s · Checks clock, anxious</text>
+    </g>
+
+    <!-- Row 3 -->
+    <g transform="translate(0, 340)">
+      <rect width="300" height="160" fill="#2a2a2a" stroke="#444"/>
+      <image href="apartment-approach-t118.svg" x="0" y="0" width="300" height="160" preserveAspectRatio="xMidYMid slice"/>
+      <text x="5" y="490" fill="#fff" font-family="sans-serif" font-size="12">apartment-approach · t=118s · Courier reaches door, knocks</text>
+    </g>
+    <g transform="translate(310, 340)">
+      <rect width="300" height="160" fill="#2a2a2a" stroke="#444"/>
+      <image href="apartment-open-t130.svg" x="0" y="0" width="300" height="160" preserveAspectRatio="xMidYMid slice"/>
+      <text x="5" y="490" fill="#fff" font-family="sans-serif" font-size="12">apartment-open · t=130s · Woman opens door, package handover</text>
+    </g>
+    <g transform="translate(620, 340)">
+      <rect width="300" height="160" fill="#2a2a2a" stroke="#444"/>
+      <image href="apartment-emotion-t145.svg" x="0" y="0" width="300" height="160" preserveAspectRatio="xMidYMid slice"/>
+      <text x="5" y="490" fill="#fff" font-family="sans-serif" font-size="12">apartment-emotion · t=145s · Opens package, emotional</text>
+    </g>
+    <g transform="translate(930, 340)">
+      <rect width="300" height="160" fill="#2a2a2a" stroke="#444"/>
+      <image href="apartment-moment-t161.svg" x="0" y="0" width="300" height="160" preserveAspectRatio="xMidYMid slice"/>
+      <text x="5" y="490" fill="#fff" font-family="sans-serif" font-size="12">apartment-moment · t=161s · Quiet human moment together</text>
+    </g>
+
+    <!-- Row 4 -->
+    <g transform="translate(0, 510)">
+      <rect width="300" height="160" fill="#2a2a2a" stroke="#444"/>
+      <image href="apartment-leave-t168.svg" x="0" y="0" width="300" height="160" preserveAspectRatio="xMidYMid slice"/>
+      <text x="5" y="660" fill="#fff" font-family="sans-serif" font-size="12">apartment-leave · t=168s · Courier turns to leave</text>
+    </g>
+    <g transform="translate(310, 510)">
+      <rect width="300" height="160" fill="#2a2a2a" stroke="#444"/>
+      <image href="street-final-t185.svg" x="0" y="0" width="300" height="160" preserveAspectRatio="xMidYMid slice"/>
+      <text x="5" y="660" fill="#fff" font-family="sans-serif" font-size="12">street-final · t=185s · Mounts bicycle, rides on</text>
+    </g>
+  </g>
+</svg>

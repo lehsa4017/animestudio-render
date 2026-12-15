@@ -1,0 +1,308 @@
+{
+  "format": "toon-scene",
+  "version": 1,
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "duration": 10.25,
+  "clock": 96.75,
+  "background": "#202230",
+  "characters": {
+    "courier": "./characters/courier.toon.json"
+  },
+  "camera": {
+    "x": 500,
+    "y": 360,
+    "zoom": 1,
+    "bounds": [
+      -600,
+      0,
+      1880,
+      720
+    ]
+  },
+  "layers": [
+    {
+      "id": "walls",
+      "art": "<rect x=\"-600\" y=\"-200\" width=\"2480\" height=\"1120\" fill=\"#202230\"/>",
+      "parallax": 1,
+      "z": -120
+    },
+    {
+      "id": "floor",
+      "art": "<rect x=\"-900\" y=\"560\" width=\"3080\" height=\"200\" fill=\"#363848\"/><rect x=\"-900\" y=\"560\" width=\"3080\" height=\"4\" fill=\"#464858\"/>",
+      "parallax": 1,
+      "z": -70
+    },
+    {
+      "id": "door3B",
+      "art": "<g fill=\"#4a3a2e\" stroke=\"#2a1a12\" stroke-width=\"2.5\"><rect x=\"700\" y=\"360\" width=\"90\" height=\"200\" rx=\"5\"/><circle cx=\"775\" cy=\"450\" r=\"6\" fill=\"#d4a373\"/><rect x=\"700\" y=\"360\" width=\"90\" height=\"10\" rx=\"3\" fill=\"#3a3026\"/></g>",
+      "parallax": 1,
+      "z": 2
+    },
+    {
+      "id": "door3A",
+      "art": "<g fill=\"#4a3a2e\" stroke=\"#2a1a12\" stroke-width=\"2.5\"><rect x=\"200\" y=\"360\" width=\"90\" height=\"200\" rx=\"5\"/><circle cx=\"275\" cy=\"450\" r=\"6\" fill=\"#d4a373\"/></g>",
+      "parallax": 1,
+      "z": 2
+    },
+    {
+      "id": "clock",
+      "art": "<g fill=\"#3a3240\" stroke=\"#2a1a12\" stroke-width=\"2\"><circle cx=\"950\" cy=\"220\" r=\"44\" rx=\"44\"/><circle cx=\"950\" cy=\"220\" r=\"38\" fill=\"#2a2430\" stroke=\"#2a1a12\" stroke-width=\"2\"/><line x1=\"950\" y1=\"220\" x2=\"950\" y2=\"180\" stroke=\"#2a1a12\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"950\" y1=\"220\" x2=\"990\" y2=\"220\" stroke=\"#2a1a12\" stroke-width=\"3\" stroke-linecap=\"round\"/></g>",
+      "parallax": 1,
+      "z": -60
+    },
+    {
+      "id": "rug",
+      "art": "<ellipse cx=\"500\" cy=\"580\" rx=\"160\" ry=\"38\" fill=\"#4a3a2e\" opacity=\"0.5\"/>",
+      "parallax": 1,
+      "z": -50
+    }
+  ],
+  "actors": [
+    {
+      "id": "courier",
+      "character": "courier",
+      "x": 1100,
+      "y": 560,
+      "scale": 0.85,
+      "flip": true,
+      "z": 2
+    }
+  ],
+  "props": [
+    {
+      "id": "package",
+      "art": "<rect x=\"-16\" y=\"-30\" width=\"32\" height=\"60\" rx=\"4\" fill=\"#e8d4b8\" stroke=\"#2a1a12\" stroke-width=\"2\"/><rect x=\"-12\" y=\"-26\" width=\"24\" height=\"8\" rx=\"2\" fill=\"#d4a373\"/><line x1=\"-16\" y1=\"-22\" x2=\"16\" y2=\"-22\" stroke=\"#2a1a12\" stroke-width=\"1.5\"/>",
+      "x": 1100,
+      "y": 530,
+      "z": 4
+    }
+  ],
+  "tracks": {},
+  "animation": {
+    "holds": 0.4
+  },
+  "script": [
+    {
+      "at": 0,
+      "actor": "courier",
+      "action": "play",
+      "clip": "idle",
+      "loop": true,
+      "layer": -1,
+      "fadeIn": 0
+    },
+    {
+      "at": 0,
+      "actor": "courier",
+      "action": "pose",
+      "control": "emotion",
+      "value": "sleep",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "actor": "courier",
+      "action": "pose",
+      "control": "view",
+      "value": "profile",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "action": "grab",
+      "actor": "courier",
+      "prop": "package",
+      "anchor": "hand",
+      "fit": [
+        {
+          "point": [
+            0,
+            -28
+          ],
+          "anchor": "palm"
+        },
+        {
+          "point": [
+            0,
+            -78
+          ],
+          "angle": 70,
+          "fixed": true
+        }
+      ]
+    },
+    {
+      "at": 0,
+      "action": "camera",
+      "frame": [
+        "courier"
+      ],
+      "padding": 260,
+      "minZoom": 1,
+      "maxZoom": 1.15,
+      "blend": 1.2,
+      "band": [
+        125,
+        590
+      ]
+    },
+    {
+      "at": 0.07,
+      "actor": "courier",
+      "action": "set",
+      "channel": "rotation",
+      "value": 3,
+      "duration": 0.18,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 0.25,
+      "action": "camera",
+      "frame": [
+        "courier"
+      ],
+      "padding": 140,
+      "minZoom": 1,
+      "maxZoom": 2.4,
+      "blend": 1.2,
+      "band": [
+        99,
+        476
+      ]
+    },
+    {
+      "at": 0.25,
+      "actor": "courier",
+      "action": "lookAt",
+      "target": null
+    },
+    {
+      "at": 0.25,
+      "actor": "courier",
+      "action": "pose",
+      "control": "head",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 0.25,
+      "actor": "courier",
+      "action": "walkTo",
+      "x": 745,
+      "duration": 2.61,
+      "clip": "walk"
+    },
+    {
+      "at": 0.25,
+      "actor": "courier",
+      "action": "set",
+      "channel": "rotation",
+      "value": -5,
+      "duration": 0.25,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 2.86,
+      "actor": "courier",
+      "action": "set",
+      "channel": "rotation",
+      "value": 2.5,
+      "duration": 0.15,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 3.01,
+      "actor": "courier",
+      "action": "set",
+      "channel": "rotation",
+      "value": 0,
+      "duration": 0.3,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.15,
+      "actor": "courier",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 5.15,
+      "actor": "courier",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 5.15,
+      "actor": "courier",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 5.15,
+      "actor": "courier",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 5.15,
+      "actor": "courier",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 5.15,
+      "actor": "courier",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 5.15,
+      "actor": "courier",
+      "action": "play",
+      "clip": "present",
+      "loop": false,
+      "fadeIn": 0.25,
+      "fadeOut": 0.3
+    },
+    {
+      "at": 5.25,
+      "action": "camera",
+      "frame": [
+        "courier"
+      ],
+      "on": "face",
+      "padding": 110,
+      "minZoom": 1.6,
+      "maxZoom": 2.8,
+      "blend": 0.8
+    },
+    {
+      "at": 5.25,
+      "actor": "courier",
+      "action": "pose",
+      "control": "emotion",
+      "value": "sleep",
+      "duration": 0.35
+    }
+  ]
+}

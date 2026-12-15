@@ -1,0 +1,77 @@
+{
+  "format": "toon-sequence",
+  "version": 1,
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "scenes": {
+    "street-establish": "./street-establish.scene.json",
+    "street-ride": "./street-ride.scene.json",
+    "building-exterior": "./building-exterior.scene.json",
+    "building-lobby": "./building-lobby.scene.json",
+    "apartment-wait": "./apartment-wait.scene.json",
+    "apartment-approach": "./apartment-approach.scene.json",
+    "apartment-open": "./apartment-open.scene.json",
+    "apartment-emotion": "./apartment-emotion.scene.json",
+    "apartment-moment": "./apartment-moment.scene.json",
+    "apartment-leave": "./apartment-leave.scene.json",
+    "street-final": "./street-final.scene.json"
+  },
+  "shots": [
+    {
+      "scene": "street-establish",
+      "from": 0,
+      "duration": 8
+    },
+    {
+      "scene": "street-ride",
+      "from": 0.25,
+      "duration": 32
+    },
+    {
+      "scene": "building-exterior",
+      "from": 0.25,
+      "duration": 7
+    },
+    {
+      "scene": "building-lobby",
+      "from": 0.25,
+      "duration": 22
+    },
+    {
+      "scene": "apartment-wait",
+      "from": 0.25,
+      "duration": 28
+    },
+    {
+      "scene": "apartment-approach",
+      "from": 0.25,
+      "duration": 10
+    },
+    {
+      "scene": "apartment-open",
+      "from": 0.25,
+      "duration": 7
+    },
+    {
+      "scene": "apartment-emotion",
+      "from": 0.25,
+      "duration": 15
+    },
+    {
+      "scene": "apartment-moment",
+      "from": 0.25,
+      "duration": 8
+    },
+    {
+      "scene": "apartment-leave",
+      "from": 0.25,
+      "duration": 10
+    },
+    {
+      "scene": "street-final",
+      "from": 0.25,
+      "duration": 23.15
+    }
+  ]
+}

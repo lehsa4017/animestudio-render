@@ -1,0 +1,501 @@
+{
+  "format": "toon-scene",
+  "version": 1,
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "duration": 15.25,
+  "clock": 113.75,
+  "background": "#242230",
+  "characters": {
+    "woman": "./characters/woman.toon.json",
+    "courier": "./characters/courier.toon.json"
+  },
+  "camera": {
+    "x": 500,
+    "y": 360,
+    "zoom": 1,
+    "bounds": [
+      -600,
+      0,
+      1880,
+      720
+    ]
+  },
+  "layers": [
+    {
+      "id": "walls",
+      "art": "<rect x=\"-600\" y=\"-200\" width=\"2480\" height=\"1120\" fill=\"#242230\"/>",
+      "parallax": 1,
+      "z": -120
+    },
+    {
+      "id": "floor",
+      "art": "<rect x=\"-900\" y=\"560\" width=\"3080\" height=\"200\" fill=\"#3d364a\"/><rect x=\"-900\" y=\"560\" width=\"3080\" height=\"4\" fill=\"#4a4258\"/>",
+      "parallax": 1,
+      "z": -70
+    },
+    {
+      "id": "window",
+      "art": "<g fill=\"#0a0c14\" stroke=\"#3a4052\" stroke-width=\"3\"><rect x=\"720\" y=\"180\" width=\"260\" height=\"340\" rx=\"10\"/><rect x=\"740\" y=\"200\" width=\"220\" height=\"300\" fill=\"#06080e\"/><line x1=\"850\" y1=\"180\" x2=\"850\" y2=\"520\" stroke=\"#3a4052\" stroke-width=\"2\"/><line x1=\"720\" y1=\"340\" x2=\"980\" y2=\"340\" stroke=\"#3a4052\" stroke-width=\"2\"/></g>",
+      "parallax": 1,
+      "z": -80
+    },
+    {
+      "id": "clock",
+      "art": "<g fill=\"#3a3240\" stroke=\"#2a1a12\" stroke-width=\"2\"><circle cx=\"200\" cy=\"220\" r=\"50\" rx=\"50\"/><circle cx=\"200\" cy=\"220\" r=\"44\" fill=\"#2a2430\" stroke=\"#2a1a12\" stroke-width=\"2\"/><line x1=\"200\" y1=\"220\" x2=\"200\" y2=\"170\" stroke=\"#2a1a12\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"220\" x2=\"240\" y2=\"220\" stroke=\"#2a1a12\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"200\" cy=\"220\" r=\"5\" fill=\"#2a1a12\"/></g>",
+      "parallax": 1,
+      "z": -40
+    },
+    {
+      "id": "chair",
+      "art": "<g fill=\"#4a3a2e\" stroke=\"#2a1a12\" stroke-width=\"2\"><rect x=\"120\" y=\"450\" width=\"70\" height=\"100\" rx=\"4\"/><rect x=\"120\" y=\"370\" width=\"70\" height=\"10\" rx=\"3\"/><line x1=\"120\" y1=\"450\" x2=\"120\" y2=\"550\" stroke=\"#2a1a12\" stroke-width=\"2\"/><line x1=\"190\" y1=\"450\" x2=\"190\" y2=\"550\" stroke=\"#2a1a12\" stroke-width=\"2\"/></g>",
+      "parallax": 1,
+      "z": 2
+    },
+    {
+      "id": "rug",
+      "art": "<ellipse cx=\"400\" cy=\"580\" rx=\"180\" ry=\"40\" fill=\"#4a3a2e\" opacity=\"0.5\"/>",
+      "parallax": 1,
+      "z": -50
+    }
+  ],
+  "actors": [
+    {
+      "id": "woman",
+      "character": "woman",
+      "x": 500,
+      "y": 560,
+      "scale": 0.8,
+      "flip": false,
+      "z": 2
+    },
+    {
+      "id": "courier",
+      "character": "courier",
+      "x": 1100,
+      "y": 560,
+      "scale": 0.85,
+      "flip": true,
+      "z": 2
+    }
+  ],
+  "props": [
+    {
+      "id": "package",
+      "art": "<rect x=\"-16\" y=\"-30\" width=\"32\" height=\"60\" rx=\"4\" fill=\"#e8d4b8\" stroke=\"#2a1a12\" stroke-width=\"2\"/><rect x=\"-12\" y=\"-26\" width=\"24\" height=\"8\" rx=\"2\" fill=\"#d4a373\"/><line x1=\"-16\" y1=\"-22\" x2=\"16\" y2=\"-22\" stroke=\"#2a1a12\" stroke-width=\"1.5\"/>",
+      "x": 500,
+      "y": 530,
+      "z": 4
+    }
+  ],
+  "tracks": {},
+  "animation": {
+    "holds": 0.4
+  },
+  "script": [
+    {
+      "at": 0,
+      "actor": "woman",
+      "action": "play",
+      "clip": "idle",
+      "loop": true,
+      "layer": -1,
+      "fadeIn": 0
+    },
+    {
+      "at": 0,
+      "actor": "woman",
+      "action": "pose",
+      "control": "emotion",
+      "value": "surprised",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "actor": "woman",
+      "action": "pose",
+      "control": "view",
+      "value": "profile",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "actor": "courier",
+      "action": "play",
+      "clip": "idle",
+      "loop": true,
+      "layer": -1,
+      "fadeIn": 0
+    },
+    {
+      "at": 0,
+      "actor": "courier",
+      "action": "pose",
+      "control": "emotion",
+      "value": "sleep",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "actor": "courier",
+      "action": "pose",
+      "control": "view",
+      "value": "profile",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "action": "grab",
+      "actor": "woman",
+      "prop": "package",
+      "anchor": "hand",
+      "fit": [
+        {
+          "point": [
+            0,
+            -28
+          ],
+          "anchor": "palm"
+        },
+        {
+          "point": [
+            0,
+            -78
+          ],
+          "angle": 70,
+          "fixed": true
+        }
+      ]
+    },
+    {
+      "at": 0,
+      "action": "camera",
+      "frame": [
+        "woman",
+        "courier"
+      ],
+      "padding": 260,
+      "minZoom": 1,
+      "maxZoom": 1.15,
+      "blend": 1.2,
+      "band": [
+        125,
+        590
+      ]
+    },
+    {
+      "at": 1.491,
+      "actor": "woman",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 1.611,
+      "actor": "woman",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 3.119,
+      "actor": "woman",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 3.239,
+      "actor": "woman",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 4.743,
+      "actor": "woman",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 4.863,
+      "actor": "woman",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 5.15,
+      "actor": "woman",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 5.15,
+      "actor": "woman",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 5.15,
+      "actor": "woman",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 5.15,
+      "actor": "woman",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 5.15,
+      "actor": "woman",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 5.15,
+      "actor": "woman",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 5.15,
+      "actor": "woman",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 5.15,
+      "actor": "woman",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 5.15,
+      "actor": "woman",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 5.15,
+      "actor": "woman",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 5.15,
+      "actor": "woman",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 5.15,
+      "actor": "woman",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 5.15,
+      "actor": "woman",
+      "action": "play",
+      "clip": "cry",
+      "loop": false,
+      "fadeIn": 0.25,
+      "fadeOut": 0.3
+    },
+    {
+      "at": 5.2,
+      "action": "fx",
+      "type": "sparkle",
+      "actor": "woman"
+    },
+    {
+      "at": 5.25,
+      "action": "camera",
+      "frame": [
+        "woman"
+      ],
+      "on": "face",
+      "padding": 110,
+      "minZoom": 1.6,
+      "maxZoom": 2.8,
+      "blend": 0.8
+    },
+    {
+      "at": 5.25,
+      "actor": "woman",
+      "action": "pose",
+      "control": "emotion",
+      "value": "sad",
+      "duration": 0.35
+    },
+    {
+      "at": 6.437,
+      "actor": "woman",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 6.557,
+      "actor": "woman",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 8.126,
+      "actor": "woman",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 8.246,
+      "actor": "woman",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 10.354,
+      "actor": "woman",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 10.474,
+      "actor": "woman",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 12.587,
+      "actor": "woman",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 12.707,
+      "actor": "woman",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 14.825,
+      "actor": "woman",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 14.945,
+      "actor": "woman",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 15.25,
+      "actor": "courier",
+      "action": "lookAt",
+      "target": "woman"
+    },
+    {
+      "at": 15.25,
+      "actor": "courier",
+      "action": "pose",
+      "control": "emotion",
+      "value": "calm",
+      "duration": 0.35
+    },
+    {
+      "at": 15.25,
+      "action": "camera",
+      "frame": [
+        "courier"
+      ],
+      "on": "face",
+      "padding": 110,
+      "minZoom": 1.6,
+      "maxZoom": 2.8,
+      "blend": 0.8
+    }
+  ]
+}

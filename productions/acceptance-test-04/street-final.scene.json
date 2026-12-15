@@ -1,0 +1,469 @@
+{
+  "format": "toon-scene",
+  "version": 1,
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "duration": 16.25,
+  "clock": 146.75,
+  "background": "#141828",
+  "characters": {
+    "courier": "./characters/courier.toon.json",
+    "bicycle": "./characters/bicycle.toon.json"
+  },
+  "camera": {
+    "x": 600,
+    "y": 360,
+    "zoom": 1,
+    "bounds": [
+      -600,
+      0,
+      1880,
+      720
+    ]
+  },
+  "layers": [
+    {
+      "id": "sky",
+      "art": "<rect x=\"-600\" y=\"-200\" width=\"2480\" height=\"1120\" fill=\"#141828\"/>",
+      "parallax": 0,
+      "z": -120
+    },
+    {
+      "id": "distant",
+      "art": "<g fill=\"#0e111d\"><rect x=\"-300\" y=\"320\" width=\"200\" height=\"240\" rx=\"8\"/><rect x=\"900\" y=\"300\" width=\"220\" height=\"260\" rx=\"8\"/><rect x=\"1400\" y=\"340\" width=\"180\" height=\"220\" rx=\"8\"/></g>",
+      "parallax": 0.2,
+      "z": -90
+    },
+    {
+      "id": "buildings",
+      "art": "<g fill=\"#1a2030\" stroke=\"#2a3248\" stroke-width=\"2\"><rect x=\"-100\" y=\"260\" width=\"160\" height=\"300\" rx=\"6\"/><rect x=\"420\" y=\"240\" width=\"200\" height=\"320\" rx=\"6\"/><rect x=\"760\" y=\"280\" width=\"140\" height=\"280\" rx=\"6\"/></g>",
+      "parallax": 0.5,
+      "z": -70
+    },
+    {
+      "id": "streetlights",
+      "art": "<g stroke=\"#5a6070\" stroke-width=\"4\"><line x1=\"200\" y1=\"120\" x2=\"200\" y2=\"560\" stroke-linecap=\"round\"/><circle cx=\"200\" cy=\"100\" r=\"22\" fill=\"#2a2e3a\"/><line x1=\"900\" y1=\"140\" x2=\"900\" y2=\"560\" stroke-linecap=\"round\"/><circle cx=\"900\" cy=\"120\" r=\"22\" fill=\"#2a2e3a\"/></g>",
+      "parallax": 0.7,
+      "z": -50
+    },
+    {
+      "id": "street",
+      "art": "<rect x=\"-900\" y=\"560\" width=\"3080\" height=\"200\" fill=\"#242a38\"/><rect x=\"-900\" y=\"532\" width=\"3080\" height=\"8\" fill=\"#3a4052\"/><line x1=\"-900\" y1=\"540\" x2=\"2180\" y2=\"540\" stroke=\"#1a202c\" stroke-width=\"2\"/>",
+      "parallax": 1,
+      "z": -30
+    },
+    {
+      "id": "streak",
+      "art": "<g><line x1=\"-100\" y1=\"-100\" x2=\"-103\" y2=\"-88\" stroke=\"#eef4fb\" stroke-width=\"1\" stroke-opacity=\"0.55\"/><line x1=\"-3\" y1=\"31\" x2=\"-6\" y2=\"44\" stroke=\"#eef4fb\" stroke-width=\"1\" stroke-opacity=\"0.55\"/><line x1=\"94\" y1=\"162\" x2=\"91\" y2=\"176\" stroke=\"#eef4fb\" stroke-width=\"1\" stroke-opacity=\"0.55\"/><line x1=\"191\" y1=\"293\" x2=\"188\" y2=\"308\" stroke=\"#eef4fb\" stroke-width=\"1\" stroke-opacity=\"0.55\"/><line x1=\"288\" y1=\"424\" x2=\"285\" y2=\"440\" stroke=\"#eef4fb\" stroke-width=\"1\" stroke-opacity=\"0.55\"/><line x1=\"385\" y1=\"555\" x2=\"382\" y2=\"572\" stroke=\"#eef4fb\" stroke-width=\"1\" stroke-opacity=\"0.55\"/><line x1=\"482\" y1=\"686\" x2=\"479\" y2=\"704\" stroke=\"#eef4fb\" stroke-width=\"1\" stroke-opacity=\"0.55\"/><line x1=\"579\" y1=\"817\" x2=\"576\" y2=\"836\" stroke=\"#eef4fb\" stroke-width=\"1\" stroke-opacity=\"0.55\"/><line x1=\"676\" y1=\"28\" x2=\"673\" y2=\"40\" stroke=\"#eef4fb\" stroke-width=\"1\" stroke-opacity=\"0.55\"/><line x1=\"773\" y1=\"159\" x2=\"770\" y2=\"172\" stroke=\"#eef4fb\" stroke-width=\"1\" stroke-opacity=\"0.55\"/><line x1=\"870\" y1=\"290\" x2=\"867\" y2=\"304\" stroke=\"#eef4fb\" stroke-width=\"1\" stroke-opacity=\"0.55\"/><line x1=\"967\" y1=\"421\" x2=\"964\" y2=\"436\" stroke=\"#eef4fb\" stroke-width=\"1\" stroke-opacity=\"0.55\"/><line x1=\"1064\" y1=\"552\" x2=\"1061\" y2=\"568\" stroke=\"#eef4fb\" stroke-width=\"1\" stroke-opacity=\"0.55\"/><line x1=\"1161\" y1=\"683\" x2=\"1158\" y2=\"700\" stroke=\"#eef4fb\" stroke-width=\"1\" stroke-opacity=\"0.55\"/><line x1=\"1258\" y1=\"814\" x2=\"1255\" y2=\"832\" stroke=\"#eef4fb\" stroke-width=\"1\" stroke-opacity=\"0.55\"/><line x1=\"1355\" y1=\"25\" x2=\"1352\" y2=\"44\" stroke=\"#eef4fb\" stroke-width=\"1\" stroke-opacity=\"0.55\"/><line x1=\"-28\" y1=\"156\" x2=\"-31\" y2=\"168\" stroke=\"#eef4fb\" stroke-width=\"1\" stroke-opacity=\"0.55\"/><line x1=\"69\" y1=\"287\" x2=\"66\" y2=\"300\" stroke=\"#eef4fb\" stroke-width=\"1\" stroke-opacity=\"0.55\"/><line x1=\"166\" y1=\"418\" x2=\"163\" y2=\"432\" stroke=\"#eef4fb\" stroke-width=\"1\" stroke-opacity=\"0.55\"/><line x1=\"263\" y1=\"549\" x2=\"260\" y2=\"564\" stroke=\"#eef4fb\" stroke-width=\"1\" stroke-opacity=\"0.55\"/><line x1=\"360\" y1=\"680\" x2=\"357\" y2=\"696\" stroke=\"#eef4fb\" stroke-width=\"1\" stroke-opacity=\"0.55\"/><line x1=\"457\" y1=\"811\" x2=\"454\" y2=\"828\" stroke=\"#eef4fb\" stroke-width=\"1\" stroke-opacity=\"0.55\"/><line x1=\"554\" y1=\"22\" x2=\"551\" y2=\"40\" stroke=\"#eef4fb\" stroke-width=\"1\" stroke-opacity=\"0.55\"/><line x1=\"651\" y1=\"153\" x2=\"648\" y2=\"172\" stroke=\"#eef4fb\" stroke-width=\"1\" stroke-opacity=\"0.55\"/><line x1=\"748\" y1=\"284\" x2=\"745\" y2=\"296\" stroke=\"#eef4fb\" stroke-width=\"1\" stroke-opacity=\"0.55\"/><line x1=\"845\" y1=\"415\" x2=\"842\" y2=\"428\" stroke=\"#eef4fb\" stroke-width=\"1\" stroke-opacity=\"0.55\"/><line x1=\"942\" y1=\"546\" x2=\"939\" y2=\"560\" stroke=\"#eef4fb\" stroke-width=\"1\" stroke-opacity=\"0.55\"/><line x1=\"1039\" y1=\"677\" x2=\"1036\" y2=\"692\" stroke=\"#eef4fb\" stroke-width=\"1\" stroke-opacity=\"0.55\"/><line x1=\"1136\" y1=\"808\" x2=\"1133\" y2=\"824\" stroke=\"#eef4fb\" stroke-width=\"1\" stroke-opacity=\"0.55\"/><line x1=\"1233\" y1=\"19\" x2=\"1230\" y2=\"36\" stroke=\"#eef4fb\" stroke-width=\"1\" stroke-opacity=\"0.55\"/></g>",
+      "parallax": 0,
+      "z": 210
+    }
+  ],
+  "actors": [
+    {
+      "id": "courier",
+      "character": "courier",
+      "x": 100,
+      "y": 560,
+      "scale": 0.85,
+      "flip": false,
+      "z": 2
+    },
+    {
+      "id": "bicycle",
+      "character": "bicycle",
+      "x": 100,
+      "y": 560,
+      "scale": 0.85,
+      "flip": false,
+      "z": 1.9,
+      "holds": 0
+    }
+  ],
+  "props": [],
+  "tracks": {},
+  "animation": {
+    "holds": 0.4
+  },
+  "script": [
+    {
+      "at": 0,
+      "actor": "courier",
+      "action": "play",
+      "clip": "idle",
+      "loop": true,
+      "layer": -1,
+      "fadeIn": 0
+    },
+    {
+      "at": 0,
+      "actor": "courier",
+      "action": "pose",
+      "control": "emotion",
+      "value": "serene",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "actor": "courier",
+      "action": "pose",
+      "control": "view",
+      "value": "profile",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "action": "camera",
+      "frame": [
+        "courier"
+      ],
+      "padding": 260,
+      "minZoom": 1,
+      "maxZoom": 1.15,
+      "blend": 1.2,
+      "band": [
+        125,
+        590
+      ]
+    },
+    {
+      "at": 1.341,
+      "actor": "courier",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 1.461,
+      "actor": "courier",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 2.75,
+      "actor": "courier",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 2.87,
+      "actor": "courier",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 4.164,
+      "actor": "courier",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 4.284,
+      "actor": "courier",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 5.582,
+      "actor": "courier",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 5.702,
+      "actor": "courier",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 7.005,
+      "actor": "courier",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 7.125,
+      "actor": "courier",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 8.25,
+      "action": "camera",
+      "frame": [
+        "courier"
+      ],
+      "padding": 260,
+      "minZoom": 1,
+      "maxZoom": 1.15,
+      "blend": 1.2,
+      "band": [
+        125,
+        590
+      ]
+    },
+    {
+      "at": 8.25,
+      "actor": "courier",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 8.25,
+      "actor": "courier",
+      "action": "mount",
+      "on": "bicycle",
+      "anchor": "seat",
+      "point": [
+        0,
+        -236
+      ],
+      "duration": 0.4
+    },
+    {
+      "at": 8.25,
+      "actor": "courier",
+      "action": "reach",
+      "chain": "footF",
+      "target": {
+        "actor": "bicycle",
+        "anchor": "pedalF"
+      },
+      "duration": 0.4
+    },
+    {
+      "at": 8.25,
+      "actor": "courier",
+      "action": "reach",
+      "chain": "footB",
+      "target": {
+        "actor": "bicycle",
+        "anchor": "pedalB"
+      },
+      "duration": 0.4
+    },
+    {
+      "at": 8.25,
+      "actor": "courier",
+      "action": "reach",
+      "chain": "handF",
+      "target": {
+        "actor": "bicycle",
+        "anchor": "handlebar"
+      },
+      "duration": 0.4
+    },
+    {
+      "at": 8.25,
+      "actor": "courier",
+      "action": "reach",
+      "chain": "handB",
+      "target": {
+        "actor": "bicycle",
+        "anchor": "handlebar"
+      },
+      "duration": 0.4
+    },
+    {
+      "at": 8.25,
+      "action": "camera",
+      "follow": "courier",
+      "offset": [
+        120,
+        -40
+      ],
+      "lag": 0.6,
+      "axes": "x",
+      "blend": 0.8
+    },
+    {
+      "at": 8.25,
+      "actor": "courier",
+      "action": "pose",
+      "control": "emotion",
+      "value": "serene",
+      "duration": 0.35
+    },
+    {
+      "at": 8.25,
+      "actor": "courier",
+      "action": "play",
+      "clip": "ride",
+      "loop": true,
+      "duration": 8,
+      "fadeIn": 0.3,
+      "fadeOut": 0.3
+    },
+    {
+      "at": 8.7,
+      "actor": "bicycle",
+      "action": "walkTo",
+      "x": 1100,
+      "duration": 3.46,
+      "clip": "drive"
+    },
+    {
+      "at": 8.7,
+      "actor": "courier",
+      "action": "lookAt",
+      "target": null
+    },
+    {
+      "at": 8.7,
+      "actor": "courier",
+      "action": "pose",
+      "control": "head",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 8.7,
+      "actor": "courier",
+      "action": "walkTo",
+      "x": 1100,
+      "duration": 3.46,
+      "clip": "ride"
+    },
+    {
+      "at": 12.743,
+      "actor": "courier",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 12.863,
+      "actor": "courier",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 14.189,
+      "actor": "courier",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 14.309,
+      "actor": "courier",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 15.622,
+      "actor": "courier",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 15.742,
+      "actor": "courier",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 16.25,
+      "action": "camera",
+      "frame": [
+        "courier"
+      ],
+      "padding": 260,
+      "minZoom": 1,
+      "maxZoom": 1.15,
+      "blend": 1.2,
+      "band": [
+        125,
+        590
+      ]
+    },
+    {
+      "at": 16.25,
+      "actor": "bicycle",
+      "action": "walkTo",
+      "x": 1100,
+      "duration": 0.6,
+      "clip": "drive"
+    },
+    {
+      "at": 16.25,
+      "actor": "courier",
+      "action": "lookAt",
+      "target": null
+    },
+    {
+      "at": 16.25,
+      "actor": "courier",
+      "action": "pose",
+      "control": "head",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 16.25,
+      "actor": "courier",
+      "action": "walkTo",
+      "x": 1100,
+      "duration": 0.6,
+      "clip": "ride"
+    },
+    {
+      "at": 16.25,
+      "action": "camera",
+      "follow": "courier",
+      "offset": [
+        120,
+        -40
+      ],
+      "lag": 0.6,
+      "axes": "x",
+      "blend": 0.8
+    }
+  ]
+}
