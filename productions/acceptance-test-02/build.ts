@@ -3,7 +3,7 @@
  */
 import { join } from "node:path";
 import { writeFileSync, mkdirSync } from "node:fs";
-import type { SceneDoc, ToonDoc } from "@anime-studio/core";
+import type { ToonDoc } from "@anime-studio/core";
 import { type CartoonLook, cartoonCharacter, cartoonInfo, animalCharacter, animalInfo } from "@anime-studio/kit";
 import { type Kit, type Line, type Staging, check, describeKit, direct } from "@anime-studio/director";
 
@@ -246,11 +246,9 @@ const { sequence, scenes } = direct(staging, lines, kit);
 for (const [id, doc] of Object.entries(characters)) {
   writeFileSync(join(dir, "characters", `${id}.toon.json`), JSON.stringify(doc, null, 2));
 }
-const files: Record<string, SceneDoc> = {};
 for (const [id, scene] of Object.entries(scenes)) {
   const doc = { ...scene, characters: Object.fromEntries(Object.keys(scene.characters).map((c) => [c, `./characters/${c}.toon.json`])) };
   writeFileSync(join(dir, `${id}.scene.json`), JSON.stringify(doc, null, 2));
-  files[id] = doc;
 }
 writeFileSync(join(dir, "sequence.sequence.json"), JSON.stringify({ ...sequence, scenes: Object.fromEntries(Object.keys(sequence.scenes).map((id) => [id, `./${id}.scene.json`])) }, null, 2));
 
