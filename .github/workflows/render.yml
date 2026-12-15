@@ -39,7 +39,7 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Install FFmpeg and ffprobe
+      - name: Install FFmpeg
         run: sudo apt-get update && sudo apt-get install -y ffmpeg
 
       - name: Discover affected productions
@@ -47,54 +47,81 @@ jobs:
         env:
           SEQUENCE_INPUT: ${{ github.event.inputs.sequence }}
         run: |
-          # For workflow_dispatch, use the specified sequence path
+          SEQUENCE=""
+          SLUG=""
           if [ -n "$SEQUENCE_INPUT" ]; then
-            echo "sequence=$SEQUENCE_INPUT" >> "$GITHUB_OUTPUT"
-            echo "slug=$(echo "$SEQUENCE_INPUT" | sed 's|productions/||; s|/sequence.sequence.json||')" >> "$GITHUB_OUTPUT"
-            exit 0
+            SEQUENCE="$SEQUENCE_INPUT"
+          else
+            CHANGED=$(git diff --name-only "${{ github.event.before }}" "${{ github.sha }}" 2>/dev/null || echo "")
+            for f in $CHANGED; do
+              case "$f" in
+                productions/*/narration.txt|productions/*/build.ts|productions/*/characters/*.toon.json|productions/*/*.scene.json|productions/*/sequence.sequence.json)
+                  SLUG=$(echo "$f" | sed 's|productions/||; s|/.*||')
+                  SEQUENCE="productions/${SLUG}/sequence.sequence.json"
+                  break
+                  ;;
+              esac
+            done
           fi
-
-          # For push events, find changed production sequence files
-          CHANGED=$(git diff --name-only ${{ github.event.before }} ${{ github.sha }} 2>/dev/null || echo "")
-          FOUND=""
-          for f in $CHANGED; do
-            case "$f" in
-              productions/*/sequence.sequence.json) FOUND="$FOUND $f" ;;
-            esac
-          done
-
-          if [ -z "$FOUND" ]; then
+          if [ -z "$SEQUENCE" ]; then
             echo "count=0" >> "$GITHUB_OUTPUT"
             echo "skipping=true" >> "$GITHUB_OUTPUT"
             exit 0
           fi
-
-          # Use the first changed sequence
-          FIRST=$(echo "$FOUND" | head -1 | xargs)
-          SLUG=$(echo "$FIRST" | sed 's|productions/||; s|/sequence.sequence.json||')
-          echo "sequence=$FIRST" >> "$GITHUB_OUTPUT"
+          echo "sequence=$SEQUENCE" >> "$GITHUB_OUTPUT"
           echo "slug=$SLUG" >> "$GITHUB_OUTPUT"
 
       - name: Skip if no production changed
         if: steps.discover.outputs.count == '0'
         run: echo "No render-relevant production files changed. Skipping render."
 
-      - name: Validate sequence with toon CLI
+      - name: Generate production documents
         if: steps.discover.outputs.count != '0'
-        run: ./node_modules/.bin/toon validate ${{ steps.discover.outputs.sequence }}
-
-      - name: Render video with toon CLI
-        if: steps.discover.outputs.count != '0'
+        env:
+          SEQUENCE_PATH: ${{ steps.discover.outputs.sequence }}
         run: |
-          SEQ="${{ steps.discover.outputs.sequence }}"
-          OUT="output/$(echo "$SEQ" | sed 's|productions/||; s|/sequence.sequence.json||')/final.mp4"
+          SLUG=$(echo "$SEQUENCE_PATH" | sed 's|productions/||; s|/sequence.sequence.json||')
+          BUILD="productions/${SLUG}/build.ts"
+          if [ -f "$BUILD" ]; then
+            npx tsx "$BUILD"
+          else
+            echo "No build.ts found for $SLUG, skipping generation."
+          fi
+
+      - name: Validate production documents
+        if: steps.discover.outputs.count != '0'
+        env:
+          SEQUENCE_PATH: ${{ steps.discover.outputs.sequence }}
+        run: |
+          SLUG=$(echo "$SEQUENCE_PATH" | sed 's|productions/||; s|/sequence.sequence.json||')
+          DIR="productions/${SLUG}"
+          npx toon validate "$DIR"/characters/*.toon.json "$DIR"/*.scene.json "$DIR"/sequence.sequence.json
+
+      - name: Render video
+        if: steps.discover.outputs.count != '0'
+        env:
+          SEQUENCE_PATH: ${{ steps.discover.outputs.sequence }}
+          OUTPUT_PATH: ${{ github.event.inputs.output }}
+        run: |
+          SLUG=$(echo "$SEQUENCE_PATH" | sed 's|productions/||; s|/sequence.sequence.json||')
+          OUT="output/${SLUG}/final.mp4"
+          if [ -n "$OUTPUT_PATH" ]; then
+            OUT="output/${OUTPUT_PATH}"
+          fi
           mkdir -p "$(dirname "$OUT")"
-          ./node_modules/.bin/toon video "$SEQ" -o "$OUT"
+          npx toon video "$SEQUENCE_PATH" -o "$OUT"
 
       - name: Verify MP4 with ffprobe
         if: steps.discover.outputs.count != '0'
+        env:
+          SEQUENCE_PATH: ${{ steps.discover.outputs.sequence }}
+          OUTPUT_PATH: ${{ github.event.inputs.output }}
         run: |
-          OUT="output/$(echo '${{ steps.discover.outputs.sequence }}' | sed 's|productions/||; s|/sequence.sequence.json||')/final.mp4"
+          SLUG=$(echo "$SEQUENCE_PATH" | sed 's|productions/||; s|/sequence.sequence.json||')
+          OUT="output/${SLUG}/final.mp4"
+          if [ -n "$OUTPUT_PATH" ]; then
+            OUT="output/${OUTPUT_PATH}"
+          fi
           if [ ! -f "$OUT" ]; then
             echo "error: rendered MP4 not found: $OUT" >&2
             exit 1
@@ -108,9 +135,6 @@ jobs:
           name: animeStudio-renders
           path: |
             output/**/*.mp4
-            output/**/ffprobe-report.json
-            output/**/ffprobe-report.txt
-            output/**/validation-report.txt
             productions/*/BEAT-LEDGER.md
             productions/*/frames/
           retention-days: 30

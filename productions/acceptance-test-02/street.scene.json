@@ -222,13 +222,6 @@
       "value": 0,
       "duration": 0.03,
       "ease": "sineIn"
-    },
-    {
-      "at": 0,
-      "action": "particles",
-      "preset": "rain",
-      "space": "screen",
-      "layer": "over"
     }
   ]
 }
