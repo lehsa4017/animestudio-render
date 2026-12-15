@@ -56,6 +56,8 @@
 - Full sequence renders via `toon video` at 72.08s, H.264, 1280×720, 24 fps, no audio.
 - `toon debug` shows info-only cut-boundary findings at block transitions (expected for cuts).
 - The apartment scene renders correctly as part of the full sequence.
+- GitHub Actions uploads the MP4 as artifact `animeStudio-renders` (30-day retention).
+- Artifact is downloadable from the workflow run page's Artifacts section.
 
 ## Rendered Key Frames
 
