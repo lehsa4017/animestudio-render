@@ -10,6 +10,8 @@ import { type Kit, type Line, type Staging, check, describeKit, direct } from "@
 const dir = join(process.cwd(), "productions/acceptance-test-02");
 const W = 1280, H = 720, GROUND = 580;
 
+// Production: acceptance test 02 — Eli and the dog (rainy evening rescue).
+
 const NARRATION = `On a rainy evening, courier Eli walks home through the empty city. At a bus shelter, a small brown dog is hiding beneath the bench. Its fur is wet and it trembles whenever a car passes. Eli stops, sets down his delivery bag, and kneels several steps away. He offers an open hand. The dog retreats when the shelter rattles in a gust of wind. Eli stays still. After a long moment, the dog crawls out, sniffs his fingers, and gently touches his hand. Eli takes off his dry scarf and wraps it around the dog. He carefully lifts the dog into his arms and walks away through the rain. At his apartment, he opens the door and carries the dog into a warm room. He places a towel by the heater, lowers the dog onto it, and dries its coat. The dog shakes, then begins to wag its tail. Eli sits on the floor. The dog walks over, rests its head on his knee, and closes its eyes. Outside, the rain continues; inside, neither of them is alone.`;
 
 mkdirSync(dir, { recursive: true });
