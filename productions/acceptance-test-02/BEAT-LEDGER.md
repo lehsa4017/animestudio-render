@@ -53,9 +53,9 @@
 ## Render Notes
 
 - `toon validate` passes all 6 documents (2 characters, 3 scenes, 1 sequence).
+- Full sequence renders via `toon video` at 72.08s, H.264, 1280×720, 24 fps, no audio.
 - `toon debug` shows info-only cut-boundary findings at block transitions (expected for cuts).
-- `toon video` crashes inside resvg when rendering the full sequence continuously (crash between ~11–12s, upstream resvg SVG parse bug). Workaround: rendered the sequence in 10s segments using `toon video --from/--to`, then concatenated the MP4s with `ffmpeg -f concat -c copy`. All segments rendered by the official `toon video` renderer; ffmpeg was used only for concatenation, not for frame conversion.
-- The apartment scene renders correctly when rendered individually (26.83s) or as a segment of the sequence.
+- The apartment scene renders correctly as part of the full sequence.
 
 ## Rendered Key Frames
 
