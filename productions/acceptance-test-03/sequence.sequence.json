@@ -5,49 +5,13 @@
   "height": 720,
   "fps": 24,
   "scenes": {
-    "arrive": "./arrive.scene.json",
-    "notice": "./notice.scene.json",
-    "display": "./display.scene.json",
-    "run": "./run.scene.json",
-    "miss": "./miss.scene.json",
-    "recover": "./recover.scene.json",
-    "leave": "./leave.scene.json"
+    "platform": "./platform.scene.json"
   },
   "shots": [
     {
-      "scene": "arrive",
+      "scene": "platform",
       "from": 0,
-      "duration": 14
-    },
-    {
-      "scene": "notice",
-      "from": 0.25,
-      "duration": 14
-    },
-    {
-      "scene": "display",
-      "from": 0.25,
-      "duration": 10
-    },
-    {
-      "scene": "run",
-      "from": 0.25,
-      "duration": 10
-    },
-    {
-      "scene": "miss",
-      "from": 0.25,
-      "duration": 10
-    },
-    {
-      "scene": "recover",
-      "from": 0.25,
-      "duration": 8
-    },
-    {
-      "scene": "leave",
-      "from": 0.25,
-      "duration": 4.32
+      "duration": 57.41
     }
   ]
 }

@@ -1,0 +1,1318 @@
+{
+  "format": "toon-scene",
+  "version": 1,
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "duration": 57.41,
+  "background": "#0c1020",
+  "characters": {
+    "traveler": "./characters/traveler.toon.json",
+    "train": "./characters/train.toon.json"
+  },
+  "camera": {
+    "x": 640,
+    "y": 360,
+    "zoom": 1,
+    "bounds": [
+      -500,
+      0,
+      1780,
+      720
+    ]
+  },
+  "layers": [
+    {
+      "id": "sky",
+      "art": "<rect x=\"-600\" y=\"-250\" width=\"2580\" height=\"1220\" fill=\"#0c1020\"/>",
+      "parallax": 0,
+      "z": -100
+    },
+    {
+      "id": "skyline",
+      "art": "<g fill=\"#141a2c\"><rect x=\"-480\" y=\"370\" width=\"90\" height=\"220\" opacity=\"0.6\"/><rect x=\"-277\" y=\"417\" width=\"119\" height=\"220\" opacity=\"0.73\"/><rect x=\"-134\" y=\"374\" width=\"148\" height=\"220\" opacity=\"0.86\"/><rect x=\"9\" y=\"421\" width=\"107\" height=\"220\" opacity=\"0.69\"/><rect x=\"152\" y=\"378\" width=\"136\" height=\"220\" opacity=\"0.82\"/><rect x=\"295\" y=\"425\" width=\"95\" height=\"220\" opacity=\"0.65\"/><rect x=\"438\" y=\"382\" width=\"124\" height=\"220\" opacity=\"0.78\"/><rect x=\"581\" y=\"429\" width=\"153\" height=\"220\" opacity=\"0.61\"/><rect x=\"724\" y=\"386\" width=\"112\" height=\"220\" opacity=\"0.74\"/><rect x=\"927\" y=\"433\" width=\"141\" height=\"220\" opacity=\"0.87\"/><rect x=\"1070\" y=\"390\" width=\"100\" height=\"220\" opacity=\"0.7\"/><rect x=\"1213\" y=\"437\" width=\"129\" height=\"220\" opacity=\"0.83\"/><rect x=\"1356\" y=\"394\" width=\"158\" height=\"220\" opacity=\"0.6599999999999999\"/><rect x=\"1499\" y=\"441\" width=\"117\" height=\"220\" opacity=\"0.79\"/><rect x=\"-460\" y=\"400\" width=\"9\" height=\"12\" fill=\"#d8b13a\" opacity=\"0.25\"/><rect x=\"-287\" y=\"461\" width=\"9\" height=\"12\" fill=\"#d8b13a\" opacity=\"0.62\"/><rect x=\"-114\" y=\"522\" width=\"9\" height=\"12\" fill=\"#d8b13a\" opacity=\"0.5900000000000001\"/><rect x=\"59\" y=\"453\" width=\"9\" height=\"12\" fill=\"#d8b13a\" opacity=\"0.56\"/><rect x=\"232\" y=\"514\" width=\"9\" height=\"12\" fill=\"#d8b13a\" opacity=\"0.53\"/><rect x=\"405\" y=\"445\" width=\"9\" height=\"12\" fill=\"#d8b13a\" opacity=\"0.5\"/><rect x=\"578\" y=\"506\" width=\"9\" height=\"12\" fill=\"#d8b13a\" opacity=\"0.47\"/><rect x=\"751\" y=\"437\" width=\"9\" height=\"12\" fill=\"#d8b13a\" opacity=\"0.44\"/><rect x=\"924\" y=\"498\" width=\"9\" height=\"12\" fill=\"#d8b13a\" opacity=\"0.41000000000000003\"/><rect x=\"1097\" y=\"429\" width=\"9\" height=\"12\" fill=\"#d8b13a\" opacity=\"0.38\"/><rect x=\"1270\" y=\"490\" width=\"9\" height=\"12\" fill=\"#d8b13a\" opacity=\"0.35\"/><rect x=\"1443\" y=\"421\" width=\"9\" height=\"12\" fill=\"#d8b13a\" opacity=\"0.32\"/><rect x=\"1616\" y=\"482\" width=\"9\" height=\"12\" fill=\"#d8b13a\" opacity=\"0.29\"/><rect x=\"-311\" y=\"413\" width=\"9\" height=\"12\" fill=\"#d8b13a\" opacity=\"0.26\"/><rect x=\"-138\" y=\"474\" width=\"9\" height=\"12\" fill=\"#d8b13a\" opacity=\"0.63\"/><rect x=\"35\" y=\"405\" width=\"9\" height=\"12\" fill=\"#d8b13a\" opacity=\"0.6\"/><rect x=\"208\" y=\"466\" width=\"9\" height=\"12\" fill=\"#d8b13a\" opacity=\"0.5700000000000001\"/><rect x=\"381\" y=\"527\" width=\"9\" height=\"12\" fill=\"#d8b13a\" opacity=\"0.54\"/><rect x=\"554\" y=\"458\" width=\"9\" height=\"12\" fill=\"#d8b13a\" opacity=\"0.51\"/><rect x=\"727\" y=\"519\" width=\"9\" height=\"12\" fill=\"#d8b13a\" opacity=\"0.48\"/><rect x=\"900\" y=\"450\" width=\"9\" height=\"12\" fill=\"#d8b13a\" opacity=\"0.45\"/><rect x=\"1073\" y=\"511\" width=\"9\" height=\"12\" fill=\"#d8b13a\" opacity=\"0.42000000000000004\"/><rect x=\"1246\" y=\"442\" width=\"9\" height=\"12\" fill=\"#d8b13a\" opacity=\"0.39\"/><rect x=\"1419\" y=\"503\" width=\"9\" height=\"12\" fill=\"#d8b13a\" opacity=\"0.36\"/><rect x=\"1592\" y=\"434\" width=\"9\" height=\"12\" fill=\"#d8b13a\" opacity=\"0.33\"/><rect x=\"-335\" y=\"495\" width=\"9\" height=\"12\" fill=\"#d8b13a\" opacity=\"0.3\"/></g>",
+      "parallax": 0.15,
+      "z": -85
+    },
+    {
+      "id": "trackbed",
+      "art": "<rect x=\"-900\" y=\"522\" width=\"3480\" height=\"60\" fill=\"#191d2e\"/><line x1=\"-900\" y1=\"565\" x2=\"2580\" y2=\"565\" stroke=\"#3a4358\" stroke-width=\"4\"/><line x1=\"-900\" y1=\"574\" x2=\"2580\" y2=\"574\" stroke=\"#2a3145\" stroke-width=\"2\"/>",
+      "parallax": 1,
+      "z": 0.2
+    },
+    {
+      "id": "floor",
+      "art": "<rect x=\"-900\" y=\"580\" width=\"3480\" height=\"180\" fill=\"#232838\"/><rect x=\"-900\" y=\"576\" width=\"3480\" height=\"7\" fill=\"#d8a93a\"/><rect x=\"-900\" y=\"583\" width=\"3480\" height=\"3\" fill=\"#8a6b1e\"/>",
+      "parallax": 1,
+      "z": -60
+    },
+    {
+      "id": "canopy",
+      "art": "<g stroke=\"#2e3550\" stroke-width=\"3\"><rect x=\"-350\" y=\"118\" width=\"1900\" height=\"40\" rx=\"8\" fill=\"#1a2233\"/><rect x=\"240\" y=\"158\" width=\"16\" height=\"422\" fill=\"#20293c\"/><rect x=\"720\" y=\"158\" width=\"16\" height=\"422\" fill=\"#20293c\"/><rect x=\"1200\" y=\"158\" width=\"16\" height=\"422\" fill=\"#20293c\"/><line x1=\"-330\" y1=\"124\" x2=\"1530\" y2=\"124\" stroke=\"#39424f\" stroke-width=\"3\"/></g>",
+      "parallax": 1,
+      "z": -30
+    },
+    {
+      "id": "display",
+      "art": "<g><line x1=\"285\" y1=\"158\" x2=\"285\" y2=\"176\" stroke=\"#2e3550\" stroke-width=\"4\"/><rect x=\"230\" y=\"176\" width=\"110\" height=\"86\" rx=\"8\" fill=\"#10151f\" stroke=\"#2e3550\" stroke-width=\"3\"/><rect x=\"242\" y=\"188\" width=\"60\" height=\"9\" rx=\"3\" fill=\"#3fd97a\"/><rect x=\"242\" y=\"205\" width=\"78\" height=\"8\" rx=\"3\" fill=\"#3fd97a\"/><rect x=\"242\" y=\"222\" width=\"52\" height=\"8\" rx=\"3\" fill=\"#d8b13a\"/><rect x=\"242\" y=\"239\" width=\"66\" height=\"7\" rx=\"3\" fill=\"#d8b13a\"/></g>",
+      "parallax": 1,
+      "z": -25
+    },
+    {
+      "id": "rain",
+      "art": "<g><line x1=\"-150\" y1=\"-150\" x2=\"-154\" y2=\"-135\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.65\"/><line x1=\"-53\" y1=\"-19\" x2=\"-57\" y2=\"-2\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.65\"/><line x1=\"44\" y1=\"112\" x2=\"40\" y2=\"131\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.65\"/><line x1=\"141\" y1=\"243\" x2=\"137\" y2=\"264\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.65\"/><line x1=\"238\" y1=\"374\" x2=\"234\" y2=\"397\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.65\"/><line x1=\"335\" y1=\"505\" x2=\"331\" y2=\"530\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.65\"/><line x1=\"432\" y1=\"636\" x2=\"428\" y2=\"663\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.65\"/><line x1=\"529\" y1=\"767\" x2=\"525\" y2=\"796\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.65\"/><line x1=\"626\" y1=\"-22\" x2=\"622\" y2=\"9\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.65\"/><line x1=\"723\" y1=\"109\" x2=\"719\" y2=\"142\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.65\"/><line x1=\"820\" y1=\"240\" x2=\"816\" y2=\"255\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.65\"/><line x1=\"917\" y1=\"371\" x2=\"913\" y2=\"388\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.65\"/><line x1=\"1014\" y1=\"502\" x2=\"1010\" y2=\"521\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.65\"/><line x1=\"1111\" y1=\"633\" x2=\"1107\" y2=\"654\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.65\"/><line x1=\"1208\" y1=\"764\" x2=\"1204\" y2=\"787\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.65\"/><line x1=\"1305\" y1=\"-25\" x2=\"1301\" y2=\"0\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.65\"/><line x1=\"-78\" y1=\"106\" x2=\"-82\" y2=\"133\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.65\"/><line x1=\"19\" y1=\"237\" x2=\"15\" y2=\"266\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.65\"/><line x1=\"116\" y1=\"368\" x2=\"112\" y2=\"399\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.65\"/><line x1=\"213\" y1=\"499\" x2=\"209\" y2=\"532\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.65\"/><line x1=\"310\" y1=\"630\" x2=\"306\" y2=\"645\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.65\"/><line x1=\"407\" y1=\"761\" x2=\"403\" y2=\"778\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.65\"/><line x1=\"504\" y1=\"-28\" x2=\"500\" y2=\"-9\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.65\"/><line x1=\"601\" y1=\"103\" x2=\"597\" y2=\"124\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.65\"/><line x1=\"698\" y1=\"234\" x2=\"694\" y2=\"257\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.65\"/><line x1=\"795\" y1=\"365\" x2=\"791\" y2=\"390\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.65\"/><line x1=\"892\" y1=\"496\" x2=\"888\" y2=\"523\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.65\"/><line x1=\"989\" y1=\"627\" x2=\"985\" y2=\"656\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.65\"/><line x1=\"1086\" y1=\"758\" x2=\"1082\" y2=\"789\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.65\"/><line x1=\"1183\" y1=\"-31\" x2=\"1179\" y2=\"2\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.65\"/><line x1=\"1280\" y1=\"100\" x2=\"1276\" y2=\"115\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.65\"/><line x1=\"-103\" y1=\"231\" x2=\"-107\" y2=\"248\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.65\"/><line x1=\"-6\" y1=\"362\" x2=\"-10\" y2=\"381\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.65\"/><line x1=\"91\" y1=\"493\" x2=\"87\" y2=\"514\" stroke=\"#f2f8ff\" stroke-width=\"1.2\" stroke-opacity=\"0.65\"/></g>",
+      "parallax": 0,
+      "z": 200
+    }
+  ],
+  "actors": [
+    {
+      "id": "traveler",
+      "character": "traveler",
+      "x": -594,
+      "y": 580,
+      "scale": 0.8,
+      "flip": false,
+      "z": 2
+    },
+    {
+      "id": "train",
+      "character": "train",
+      "x": 850,
+      "y": 564,
+      "scale": 1,
+      "flip": false,
+      "z": 1,
+      "holds": 0
+    }
+  ],
+  "props": [],
+  "tracks": {
+    "actors.traveler.opacity": [
+      [
+        0,
+        0
+      ],
+      [
+        2.499,
+        0
+      ],
+      [
+        2.5,
+        1
+      ]
+    ],
+    "actors.train.opacity": [
+      [
+        0,
+        1
+      ],
+      [
+        38.49,
+        1,
+        "linear"
+      ],
+      [
+        38.491,
+        0,
+        "linear"
+      ]
+    ]
+  },
+  "script": [
+    {
+      "at": 0,
+      "actor": "traveler",
+      "action": "play",
+      "clip": "idle",
+      "loop": true,
+      "layer": -1,
+      "fadeIn": 0
+    },
+    {
+      "at": 0,
+      "actor": "traveler",
+      "action": "pose",
+      "control": "emotion",
+      "value": "calm",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "actor": "traveler",
+      "action": "pose",
+      "control": "view",
+      "value": "profile",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "action": "camera",
+      "frame": [
+        "traveler"
+      ],
+      "padding": 260,
+      "minZoom": 1,
+      "maxZoom": 1.15,
+      "blend": 1.2,
+      "band": [
+        172,
+        610
+      ]
+    },
+    {
+      "at": 0.5,
+      "action": "camera",
+      "frame": [
+        "traveler"
+      ],
+      "padding": 260,
+      "minZoom": 1,
+      "maxZoom": 1.15,
+      "blend": 1.2,
+      "band": [
+        172,
+        610
+      ]
+    },
+    {
+      "at": 0.7,
+      "actor": "train",
+      "action": "play",
+      "clip": "open",
+      "loop": false,
+      "duration": 56.71,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "layer": 1,
+      "from": 0.7
+    },
+    {
+      "at": 2.32,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "rotation",
+      "value": -3,
+      "duration": 0.18,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 2.5,
+      "actor": "traveler",
+      "action": "lookAt",
+      "target": null
+    },
+    {
+      "at": 2.5,
+      "actor": "traveler",
+      "action": "pose",
+      "control": "head",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 2.5,
+      "actor": "traveler",
+      "action": "walkTo",
+      "x": 250,
+      "duration": 6.205,
+      "clip": "walk"
+    },
+    {
+      "at": 2.5,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "rotation",
+      "value": 5,
+      "duration": 0.25,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 8,
+      "action": "camera",
+      "follow": "traveler",
+      "offset": [
+        120,
+        -40
+      ],
+      "lag": 0.6,
+      "axes": "x",
+      "blend": 0.8
+    },
+    {
+      "at": 8.705,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "rotation",
+      "value": -2.5,
+      "duration": 0.15,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 8.855,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "rotation",
+      "value": 0,
+      "duration": 0.3,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 10.021,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 10.141,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 11.629,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 11.749,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 13.241,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 13.361,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 14.358,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": "closed",
+      "duration": 0
+    },
+    {
+      "at": 14.4,
+      "actor": "traveler",
+      "action": "lookAt",
+      "target": "train"
+    },
+    {
+      "at": 14.483,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 14.578,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "scale",
+      "value": [
+        0.8,
+        0.8
+      ],
+      "duration": 0
+    },
+    {
+      "at": 14.58,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": "closed",
+      "duration": 0
+    },
+    {
+      "at": 14.58,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "scale",
+      "value": [
+        0.832,
+        0.768
+      ],
+      "duration": 0.12,
+      "ease": "sineOut"
+    },
+    {
+      "at": 14.58,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "rotation",
+      "value": -3,
+      "duration": 0.12,
+      "ease": "sineOut"
+    },
+    {
+      "at": 14.7,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": "wide",
+      "duration": 0
+    },
+    {
+      "at": 14.7,
+      "actor": "traveler",
+      "action": "lookAt",
+      "target": "train"
+    },
+    {
+      "at": 14.7,
+      "actor": "traveler",
+      "action": "pose",
+      "control": "emotion",
+      "value": "surprised",
+      "duration": 0.08
+    },
+    {
+      "at": 14.7,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "scale",
+      "value": [
+        0.768,
+        0.848
+      ],
+      "duration": 0.08,
+      "ease": "easeOut"
+    },
+    {
+      "at": 14.7,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "rotation",
+      "value": 4,
+      "duration": 0.08,
+      "ease": "easeOut"
+    },
+    {
+      "at": 15.13,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "scale",
+      "value": [
+        0.8,
+        0.8
+      ],
+      "duration": 0.3,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 15.13,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "rotation",
+      "value": 0,
+      "duration": 0.3,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 15.43,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 15.432,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "scale",
+      "value": 0.8,
+      "duration": 0
+    },
+    {
+      "at": 15.6,
+      "action": "camera",
+      "frame": [
+        "traveler"
+      ],
+      "on": "face",
+      "padding": 110,
+      "minZoom": 1.6,
+      "maxZoom": 2.8,
+      "blend": 0.8
+    },
+    {
+      "at": 16.367,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 16.487,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 18.718,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 18.838,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 20.214,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "behaviors.blink.mix",
+      "value": 0,
+      "duration": 0
+    },
+    {
+      "at": 20.418,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "behaviors.blink.mix",
+      "value": 1,
+      "duration": 0
+    },
+    {
+      "at": 20.458,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": "closed",
+      "duration": 0
+    },
+    {
+      "at": 20.5,
+      "actor": "traveler",
+      "action": "lookAt",
+      "target": [
+        285,
+        220
+      ]
+    },
+    {
+      "at": 20.583,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 20.8,
+      "action": "camera",
+      "frame": [
+        "traveler"
+      ],
+      "padding": 140,
+      "minZoom": 1,
+      "maxZoom": 2.4,
+      "blend": 1.2,
+      "band": [
+        148,
+        500
+      ]
+    },
+    {
+      "at": 21.064,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 21.184,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 22.2,
+      "actor": "traveler",
+      "action": "pose",
+      "control": "emotion",
+      "value": "scared",
+      "duration": 0.35
+    },
+    {
+      "at": 23.424,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 23.544,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 25.779,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 25.899,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 28.149,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 28.225,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "behaviors.blink.mix",
+      "value": 0,
+      "duration": 0
+    },
+    {
+      "at": 28.269,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 28.428,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "behaviors.blink.mix",
+      "value": 1,
+      "duration": 0
+    },
+    {
+      "at": 28.73,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "rotation",
+      "value": -3,
+      "duration": 0.18,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 28.785,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": "closed",
+      "duration": 0
+    },
+    {
+      "at": 28.827,
+      "actor": "traveler",
+      "action": "pose",
+      "control": "view",
+      "value": "q50",
+      "duration": 0
+    },
+    {
+      "at": 28.86,
+      "action": "fx",
+      "type": "dust",
+      "actor": "traveler",
+      "anchor": "origin"
+    },
+    {
+      "at": 28.91,
+      "actor": "traveler",
+      "action": "pose",
+      "control": "view",
+      "value": "q64",
+      "duration": 0
+    },
+    {
+      "at": 28.91,
+      "actor": "traveler",
+      "action": "pose",
+      "control": "head",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 28.91,
+      "actor": "traveler",
+      "action": "lookAt",
+      "target": null
+    },
+    {
+      "at": 28.91,
+      "actor": "traveler",
+      "action": "pose",
+      "control": "head",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 28.91,
+      "actor": "traveler",
+      "action": "walkTo",
+      "x": 890,
+      "duration": 1.189,
+      "clip": "run"
+    },
+    {
+      "at": 28.91,
+      "action": "camera",
+      "follow": "traveler",
+      "offset": [
+        120,
+        -40
+      ],
+      "lag": 0.6,
+      "axes": "x",
+      "blend": 0.8
+    },
+    {
+      "at": 28.91,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "rotation",
+      "value": 7.5,
+      "duration": 0.25,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 28.91,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 29.974,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": "closed",
+      "duration": 0
+    },
+    {
+      "at": 30.016,
+      "actor": "traveler",
+      "action": "pose",
+      "control": "view",
+      "value": "q50",
+      "duration": 0
+    },
+    {
+      "at": 30.099,
+      "actor": "traveler",
+      "action": "pose",
+      "control": "view",
+      "value": "profile",
+      "duration": 0
+    },
+    {
+      "at": 30.099,
+      "actor": "traveler",
+      "action": "pose",
+      "control": "head",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 30.099,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "rotation",
+      "value": -2.5,
+      "duration": 0.15,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 30.099,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 30.249,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "rotation",
+      "value": 0,
+      "duration": 0.3,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 30.514,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 30.634,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 32.07,
+      "actor": "train",
+      "action": "play",
+      "clip": "close",
+      "loop": false,
+      "duration": 25.34,
+      "fadeIn": 0.15,
+      "fadeOut": 0,
+      "layer": 1
+    },
+    {
+      "at": 32.893,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 33.013,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 35.09,
+      "actor": "train",
+      "action": "walkTo",
+      "x": 2950,
+      "duration": 3.4,
+      "clip": "drive",
+      "ease": [
+        0.286,
+        0,
+        0.643,
+        0.5
+      ]
+    },
+    {
+      "at": 35.09,
+      "action": "camera",
+      "frame": [
+        "train",
+        "traveler"
+      ],
+      "padding": 200,
+      "minZoom": 1,
+      "maxZoom": 1.1,
+      "blend": 1
+    },
+    {
+      "at": 35.267,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 35.387,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 37.358,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": "closed",
+      "duration": 0
+    },
+    {
+      "at": 37.382,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "behaviors.blink.mix",
+      "value": 0,
+      "duration": 0
+    },
+    {
+      "at": 37.4,
+      "actor": "traveler",
+      "action": "lookAt",
+      "target": "train"
+    },
+    {
+      "at": 37.483,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 37.586,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "behaviors.blink.mix",
+      "value": 1,
+      "duration": 0
+    },
+    {
+      "at": 37.655,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 37.775,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 37.8,
+      "action": "camera",
+      "frame": [
+        "traveler"
+      ],
+      "padding": 140,
+      "minZoom": 1,
+      "maxZoom": 2.4,
+      "blend": 1.2,
+      "band": [
+        148,
+        500
+      ]
+    },
+    {
+      "at": 40.039,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 40.159,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 41.855,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 41.975,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 43.3,
+      "actor": "traveler",
+      "action": "pose",
+      "control": "emotion",
+      "value": "sad",
+      "duration": 0.35
+    },
+    {
+      "at": 43.6,
+      "action": "camera",
+      "frame": [
+        "traveler"
+      ],
+      "on": "face",
+      "padding": 110,
+      "minZoom": 1.6,
+      "maxZoom": 2.8,
+      "blend": 0.8
+    },
+    {
+      "at": 43.676,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 43.796,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 43.9,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 43.9,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 43.9,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 43.9,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 43.9,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 43.9,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 43.9,
+      "actor": "traveler",
+      "action": "play",
+      "clip": "facepalm",
+      "loop": false,
+      "fadeIn": 0.25,
+      "fadeOut": 0.3
+    },
+    {
+      "at": 45.502,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 45.622,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 47.332,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 47.452,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 48.18,
+      "actor": "traveler",
+      "action": "pose",
+      "control": "emotion",
+      "value": "calm",
+      "duration": 0.35
+    },
+    {
+      "at": 49.167,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 49.287,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 49.798,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": "closed",
+      "duration": 0
+    },
+    {
+      "at": 49.84,
+      "actor": "traveler",
+      "action": "pose",
+      "control": "view",
+      "value": "q24",
+      "duration": 0
+    },
+    {
+      "at": 49.923,
+      "actor": "traveler",
+      "action": "pose",
+      "control": "view",
+      "value": "half",
+      "duration": 0
+    },
+    {
+      "at": 49.923,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 50.007,
+      "actor": "traveler",
+      "action": "pose",
+      "control": "view",
+      "value": "front",
+      "duration": 0
+    },
+    {
+      "at": 50.09,
+      "actor": "traveler",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 50.173,
+      "actor": "traveler",
+      "action": "pose",
+      "control": "view",
+      "value": "half",
+      "duration": 0
+    },
+    {
+      "at": 50.257,
+      "actor": "traveler",
+      "action": "pose",
+      "control": "view",
+      "value": "q24",
+      "duration": 0
+    },
+    {
+      "at": 50.3,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "rotation",
+      "value": 3,
+      "duration": 0.18,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 50.34,
+      "actor": "traveler",
+      "action": "pose",
+      "control": "view",
+      "value": "profile",
+      "duration": 0
+    },
+    {
+      "at": 50.48,
+      "actor": "traveler",
+      "action": "lookAt",
+      "target": null
+    },
+    {
+      "at": 50.48,
+      "actor": "traveler",
+      "action": "pose",
+      "control": "head",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 50.48,
+      "actor": "traveler",
+      "action": "walkTo",
+      "x": -594,
+      "duration": 10.911,
+      "clip": "walk"
+    },
+    {
+      "at": 50.48,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "rotation",
+      "value": -5,
+      "duration": 0.25,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 53.5,
+      "action": "camera",
+      "frame": [
+        "traveler"
+      ],
+      "padding": 260,
+      "minZoom": 1,
+      "maxZoom": 1.15,
+      "blend": 1.2,
+      "band": [
+        172,
+        610
+      ]
+    },
+    {
+      "at": 57.41,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "rotation",
+      "value": 2.5,
+      "duration": 0.15,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 57.41,
+      "actor": "traveler",
+      "action": "set",
+      "channel": "rotation",
+      "value": 0,
+      "duration": 0.3,
+      "ease": "sineInOut"
+    }
+  ]
+}
