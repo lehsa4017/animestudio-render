@@ -1,0 +1,195 @@
+{
+  "format": "toon",
+  "version": 1,
+  "name": "bicycle",
+  "meta": {
+    "description": "Delivery bicycle, side view facing right. `drive` cycle spins both wheels with `stride`; `seat` anchor receives a mounted rider; pedals and handlebars are reachable by IK."
+  },
+  "palette": {
+    "ink": "#2a1a12",
+    "frame": "#4a2a1a",
+    "frameDark": "#2a150e",
+    "seat": "#2a1a12",
+    "handle": "#1a1a1a",
+    "tire": "#100a06",
+    "rim": "#4a3a2e"
+  },
+  "skeleton": [
+    {
+      "id": "root"
+    },
+    {
+      "id": "wheelB",
+      "parent": "root",
+      "from": [
+        -67.5,
+        -42
+      ]
+    },
+    {
+      "id": "wheelF",
+      "parent": "root",
+      "from": [
+        67.5,
+        -42
+      ]
+    },
+    {
+      "id": "frame",
+      "parent": "root",
+      "from": [
+        -67.5,
+        -42
+      ],
+      "to": [
+        67.5,
+        -42
+      ]
+    },
+    {
+      "id": "seatPost",
+      "parent": "frame",
+      "from": [
+        -22,
+        -42
+      ],
+      "to": [
+        -22,
+        -120
+      ]
+    },
+    {
+      "id": "handleStem",
+      "parent": "frame",
+      "from": [
+        48,
+        -42
+      ],
+      "to": [
+        48,
+        -102
+      ]
+    },
+    {
+      "id": "crank",
+      "parent": "frame",
+      "from": [
+        0,
+        -22
+      ],
+      "to": [
+        0,
+        -28
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "shadow",
+      "type": "rigid",
+      "bone": "root",
+      "art": "<ellipse cx=\"0\" cy=\"2\" rx=\"130\" ry=\"10\" fill=\"#000\" opacity=\"0.2\"/>"
+    },
+    {
+      "id": "wheelB",
+      "type": "rigid",
+      "bone": "wheelB",
+      "art": "<circle cx=\"-67.5\" cy=\"-42\" r=\"42\" fill=\"#1c1610\" stroke=\"#2a1a12\" stroke-width=\"2.2\"/><circle cx=\"-67.5\" cy=\"-42\" r=\"34\" fill=\"none\" stroke=\"#4a3a2e\" stroke-width=\"3\"/><line x1=\"-54.9\" y1=\"-42\" x2=\"-31.800000000000004\" y2=\"-42\" stroke=\"#2a1a12\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"-61.2\" y1=\"-31.088079912316076\" x2=\"-49.65\" y2=\"-11.082893084895542\" stroke=\"#2a1a12\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"-73.8\" y1=\"-31.088079912316076\" x2=\"-85.35\" y2=\"-11.082893084895542\" stroke=\"#2a1a12\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"-80.1\" y1=\"-42\" x2=\"-103.19999999999999\" y2=\"-41.99999999999999\" stroke=\"#2a1a12\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"-73.80000000000001\" y1=\"-52.911920087683924\" x2=\"-85.35000000000002\" y2=\"-72.91710691510445\" stroke=\"#2a1a12\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"-61.2\" y1=\"-52.911920087683924\" x2=\"-49.65\" y2=\"-72.91710691510445\" stroke=\"#2a1a12\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><circle cx=\"-67.5\" cy=\"-42\" r=\"7\" fill=\"#4a3a2e\" stroke=\"#2a1a12\" stroke-width=\"2\"/>"
+    },
+    {
+      "id": "wheelF",
+      "type": "rigid",
+      "bone": "wheelF",
+      "art": "<circle cx=\"67.5\" cy=\"-42\" r=\"42\" fill=\"#1c1610\" stroke=\"#2a1a12\" stroke-width=\"2.2\"/><circle cx=\"67.5\" cy=\"-42\" r=\"34\" fill=\"none\" stroke=\"#4a3a2e\" stroke-width=\"3\"/><line x1=\"80.1\" y1=\"-42\" x2=\"103.19999999999999\" y2=\"-42\" stroke=\"#2a1a12\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"73.8\" y1=\"-31.088079912316076\" x2=\"85.35\" y2=\"-11.082893084895542\" stroke=\"#2a1a12\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"61.2\" y1=\"-31.088079912316076\" x2=\"49.650000000000006\" y2=\"-11.082893084895542\" stroke=\"#2a1a12\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"54.9\" y1=\"-42\" x2=\"31.800000000000004\" y2=\"-41.99999999999999\" stroke=\"#2a1a12\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"61.199999999999996\" y1=\"-52.911920087683924\" x2=\"49.649999999999984\" y2=\"-72.91710691510445\" stroke=\"#2a1a12\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"73.8\" y1=\"-52.911920087683924\" x2=\"85.35\" y2=\"-72.91710691510445\" stroke=\"#2a1a12\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><circle cx=\"67.5\" cy=\"-42\" r=\"7\" fill=\"#4a3a2e\" stroke=\"#2a1a12\" stroke-width=\"2\"/>"
+    },
+    {
+      "id": "frame",
+      "type": "rigid",
+      "bone": "frame",
+      "art": "<line x1=\"-67.5\" y1=\"-42\" x2=\"-22\" y2=\"-82\" stroke=\"#4a2a1a\" stroke-width=\"7\" stroke-linecap=\"round\"/><line x1=\"-22\" y1=\"-82\" x2=\"67.5\" y2=\"-62\" stroke=\"#4a2a1a\" stroke-width=\"7\" stroke-linecap=\"round\"/><line x1=\"-22\" y1=\"-82\" x2=\"-22\" y2=\"-120\" stroke=\"#4a2a1a\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"48\" y1=\"-62\" x2=\"48\" y2=\"-102\" stroke=\"#4a2a1a\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"67.5\" y1=\"-62\" x2=\"48\" y2=\"-102\" stroke=\"#4a2a1a\" stroke-width=\"7\" stroke-linecap=\"round\"/>"
+    },
+    {
+      "id": "seat",
+      "type": "rigid",
+      "bone": "seatPost",
+      "art": "<rect x=\"-48\" y=\"-128\" width=\"52\" height=\"10\" rx=\"4\" fill=\"#2a1a12\" stroke=\"#2a1a12\" stroke-width=\"1.5\"/><line x1=\"-22\" y1=\"-128\" x2=\"-22\" y2=\"-118\" stroke=\"#2a1a12\" stroke-width=\"2\"/>"
+    },
+    {
+      "id": "handlebar",
+      "type": "rigid",
+      "bone": "handleStem",
+      "art": "<line x1=\"20\" y1=\"-102\" x2=\"76\" y2=\"-102\" stroke=\"#1a1a1a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"48\" y1=\"-112\" x2=\"48\" y2=\"-102\" stroke=\"#1a1a1a\" stroke-width=\"3\"/>"
+    },
+    {
+      "id": "pedal",
+      "type": "rigid",
+      "bone": "crank",
+      "art": "<circle cx=\"0\" cy=\"-28\" r=\"9\" fill=\"#3a2a1e\" stroke=\"#2a1a12\" stroke-width=\"2\"/><line x1=\"-7\" y1=\"-28\" x2=\"7\" y2=\"-28\" stroke=\"#2a1a12\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>"
+    }
+  ],
+  "anchors": {
+    "seat": {
+      "bone": "seatPost",
+      "at": [
+        -22,
+        -126
+      ]
+    },
+    "pedalF": {
+      "bone": "crank",
+      "at": [
+        9,
+        -28
+      ]
+    },
+    "pedalB": {
+      "bone": "crank",
+      "at": [
+        -9,
+        -28
+      ]
+    },
+    "handlebar": {
+      "bone": "handleStem",
+      "at": [
+        48,
+        -102
+      ]
+    }
+  },
+  "controls": {},
+  "behaviors": [],
+  "clips": {
+    "drive": {
+      "duration": 0.8,
+      "loop": true,
+      "stride": 263.89378290154264,
+      "tracks": {
+        "bones.wheelB.rotation": [
+          [
+            0,
+            0,
+            "linear"
+          ],
+          [
+            0.8,
+            360,
+            "linear"
+          ]
+        ],
+        "bones.wheelF.rotation": [
+          [
+            0,
+            0,
+            "linear"
+          ],
+          [
+            0.8,
+            360,
+            "linear"
+          ]
+        ]
+      }
+    }
+  }
+}

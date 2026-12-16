@@ -136,18 +136,19 @@ jobs:
         if: steps.discover.outputs.count != '0'
         uses: actions/upload-artifact@v4
         with:
-          name: animeStudio-renders
+          name: animeStudio-renders-${{ steps.discover.outputs.slug }}
           path: |
-            output/**/*.mp4
-            productions/*/BEAT-LEDGER.md
-            productions/*/frames/
+            output/${{ steps.discover.outputs.slug }}/final.mp4
+            productions/${{ steps.discover.outputs.slug }}/BEAT-LEDGER.md
+            productions/${{ steps.discover.outputs.slug }}/frames/
+            productions/${{ steps.discover.outputs.slug }}/QA-REPORT.md
           retention-days: 30
 
       - name: Report artifact download info
         if: steps.discover.outputs.count != '0'
         run: |
           RUN_URL="https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}"
-          SLUG=$(echo "${{ steps.discover.outputs.sequence }}" | sed 's|productions/||; s|/sequence.sequence.json||')
+          SLUG="${{ steps.discover.outputs.slug }}"
           SEQ="${{ steps.discover.outputs.sequence }}"
           echo ""
           echo "=========================================="
@@ -157,13 +158,13 @@ jobs:
           echo "Workflow run page: $RUN_URL"
           echo "Production: $SLUG"
           echo "Sequence: $SEQ"
-          echo "Artifact name: animeStudio-renders"
+          echo "Artifact name: animeStudio-renders-$SLUG"
           echo "Artifact expiration: 30 days from upload"
           echo ""
           echo "To download the MP4:"
           echo "1. Open the workflow run page above"
           echo "2. Scroll to the 'Artifacts' section"
-          echo "3. Click 'animeStudio-renders' to download the ZIP"
+          echo "3. Click 'animeStudio-renders-$SLUG' to download the ZIP"
           echo ""
           echo "Important: You must be logged into GitHub and have access to this"
           echo "repository to download workflow artifacts."
@@ -178,7 +179,7 @@ jobs:
           echo "- **Workflow run:** [$RUN_URL]($RUN_URL)" >> "$GITHUB_STEP_SUMMARY"
           echo "- **Production:** $SLUG" >> "$GITHUB_STEP_SUMMARY"
           echo "- **Sequence:** $SEQ" >> "$GITHUB_STEP_SUMMARY"
-          echo "- **Artifact name:** animeStudio-renders" >> "$GITHUB_STEP_SUMMARY"
+          echo "- **Artifact name:** animeStudio-renders-$SLUG" >> "$GITHUB_STEP_SUMMARY"
           echo "- **Artifact expiration:** 30 days from upload" >> "$GITHUB_STEP_SUMMARY"
           echo "" >> "$GITHUB_STEP_SUMMARY"
           echo "To download the MP4, open the workflow run page above and select the" >> "$GITHUB_STEP_SUMMARY"
