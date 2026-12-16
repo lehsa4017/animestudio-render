@@ -1,0 +1,284 @@
+{
+  "format": "toon",
+  "version": 1,
+  "name": "train",
+  "meta": {
+    "description": "Evening commuter train, side view: a `drive` cycle (stride-matched wheels, a bob on the body), a `brake` dip, and the `open` / `close` door clips the Director plays as a passenger boards."
+  },
+  "palette": {},
+  "skeleton": [
+    {
+      "id": "root"
+    },
+    {
+      "id": "ground"
+    },
+    {
+      "id": "body",
+      "parent": "ground",
+      "from": [
+        0,
+        -85
+      ],
+      "to": [
+        0,
+        -400
+      ]
+    },
+    {
+      "id": "wheel1",
+      "parent": "ground",
+      "from": [
+        -300,
+        -45
+      ]
+    },
+    {
+      "id": "wheel2",
+      "parent": "ground",
+      "from": [
+        -190,
+        -45
+      ]
+    },
+    {
+      "id": "wheel3",
+      "parent": "ground",
+      "from": [
+        190,
+        -45
+      ]
+    },
+    {
+      "id": "wheel4",
+      "parent": "ground",
+      "from": [
+        300,
+        -45
+      ]
+    },
+    {
+      "id": "doorA",
+      "parent": "body",
+      "from": [
+        42,
+        -368
+      ],
+      "to": [
+        128,
+        -368
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "shadow",
+      "type": "rigid",
+      "bone": "ground",
+      "art": "<ellipse cx=\"0\" cy=\"-2\" rx=\"470\" ry=\"11\" fill=\"#000\" opacity=\"0.22\"/>"
+    },
+    {
+      "id": "wheel1",
+      "type": "rigid",
+      "bone": "wheel1",
+      "art": "<circle cx=\"-300\" cy=\"-45\" r=\"45\" fill=\"#1c222e\" stroke=\"#241f2e\" stroke-width=\"2.4\"/><circle cx=\"-300\" cy=\"-45\" r=\"35\" fill=\"none\" stroke=\"#39424f\" stroke-width=\"4\"/><line x1=\"-287.4\" y1=\"-45\" x2=\"-261.75\" y2=\"-45\" stroke=\"#241f2e\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"-291.0904545570495\" y1=\"-36.0904545570495\" x2=\"-272.95316561961454\" y2=\"-17.95316561961456\" stroke=\"#241f2e\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"-300\" y1=\"-32.4\" x2=\"-300\" y2=\"-6.75\" stroke=\"#241f2e\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"-308.9095454429505\" y1=\"-36.0904545570495\" x2=\"-327.04683438038546\" y2=\"-17.953165619614555\" stroke=\"#241f2e\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><circle cx=\"-300\" cy=\"-45\" r=\"9\" fill=\"#39424f\" stroke=\"#241f2e\" stroke-width=\"2.4\"/>"
+    },
+    {
+      "id": "wheel2",
+      "type": "rigid",
+      "bone": "wheel2",
+      "art": "<circle cx=\"-190\" cy=\"-45\" r=\"45\" fill=\"#1c222e\" stroke=\"#241f2e\" stroke-width=\"2.4\"/><circle cx=\"-190\" cy=\"-45\" r=\"35\" fill=\"none\" stroke=\"#39424f\" stroke-width=\"4\"/><line x1=\"-177.4\" y1=\"-45\" x2=\"-151.75\" y2=\"-45\" stroke=\"#241f2e\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"-181.0904545570495\" y1=\"-36.0904545570495\" x2=\"-162.95316561961457\" y2=\"-17.95316561961456\" stroke=\"#241f2e\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"-190\" y1=\"-32.4\" x2=\"-190\" y2=\"-6.75\" stroke=\"#241f2e\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"-198.9095454429505\" y1=\"-36.0904545570495\" x2=\"-217.04683438038543\" y2=\"-17.953165619614555\" stroke=\"#241f2e\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><circle cx=\"-190\" cy=\"-45\" r=\"9\" fill=\"#39424f\" stroke=\"#241f2e\" stroke-width=\"2.4\"/>"
+    },
+    {
+      "id": "wheel3",
+      "type": "rigid",
+      "bone": "wheel3",
+      "art": "<circle cx=\"190\" cy=\"-45\" r=\"45\" fill=\"#1c222e\" stroke=\"#241f2e\" stroke-width=\"2.4\"/><circle cx=\"190\" cy=\"-45\" r=\"35\" fill=\"none\" stroke=\"#39424f\" stroke-width=\"4\"/><line x1=\"202.6\" y1=\"-45\" x2=\"228.25\" y2=\"-45\" stroke=\"#241f2e\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"198.9095454429505\" y1=\"-36.0904545570495\" x2=\"217.04683438038543\" y2=\"-17.95316561961456\" stroke=\"#241f2e\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"190\" y1=\"-32.4\" x2=\"190\" y2=\"-6.75\" stroke=\"#241f2e\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"181.0904545570495\" y1=\"-36.0904545570495\" x2=\"162.95316561961457\" y2=\"-17.953165619614555\" stroke=\"#241f2e\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><circle cx=\"190\" cy=\"-45\" r=\"9\" fill=\"#39424f\" stroke=\"#241f2e\" stroke-width=\"2.4\"/>"
+    },
+    {
+      "id": "wheel4",
+      "type": "rigid",
+      "bone": "wheel4",
+      "art": "<circle cx=\"300\" cy=\"-45\" r=\"45\" fill=\"#1c222e\" stroke=\"#241f2e\" stroke-width=\"2.4\"/><circle cx=\"300\" cy=\"-45\" r=\"35\" fill=\"none\" stroke=\"#39424f\" stroke-width=\"4\"/><line x1=\"312.6\" y1=\"-45\" x2=\"338.25\" y2=\"-45\" stroke=\"#241f2e\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"308.9095454429505\" y1=\"-36.0904545570495\" x2=\"327.04683438038546\" y2=\"-17.95316561961456\" stroke=\"#241f2e\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"300\" y1=\"-32.4\" x2=\"300\" y2=\"-6.75\" stroke=\"#241f2e\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"291.0904545570495\" y1=\"-36.0904545570495\" x2=\"272.95316561961454\" y2=\"-17.953165619614555\" stroke=\"#241f2e\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><circle cx=\"300\" cy=\"-45\" r=\"9\" fill=\"#39424f\" stroke=\"#241f2e\" stroke-width=\"2.4\"/>"
+    },
+    {
+      "id": "bogies",
+      "type": "rigid",
+      "bone": "body",
+      "art": "<g stroke=\"#241f2e\" stroke-width=\"2.4\"><rect x=\"-330\" y=\"-72\" width=\"170\" height=\"42\" rx=\"10\" fill=\"#232a38\"/><rect x=\"160\" y=\"-72\" width=\"170\" height=\"42\" rx=\"10\" fill=\"#232a38\"/></g>"
+    },
+    {
+      "id": "coach",
+      "type": "rigid",
+      "bone": "body",
+      "art": "<rect x=\"-450\" y=\"-400\" width=\"900\" height=\"315\" rx=\"28\" fill=\"#2f5d86\" stroke=\"#241f2e\" stroke-width=\"2.4\"/><rect x=\"-444\" y=\"-394\" width=\"888\" height=\"16\" rx=\"8\" fill=\"#1e3c55\"/><rect x=\"-450\" y=\"-108\" width=\"900\" height=\"23\" fill=\"#d8a93a\"/><rect x=\"-450\" y=\"-108\" width=\"900\" height=\"3\" fill=\"#b8882e\"/><rect x=\"-410\" y=\"-350\" width=\"60\" height=\"80\" rx=\"10\" fill=\"#ffd98a\" stroke=\"#241f2e\" stroke-width=\"2.4\"/><rect x=\"-404\" y=\"-344\" width=\"25.2\" height=\"68\" rx=\"6\" fill=\"#fff0c2\"/><line x1=\"-380\" y1=\"-346\" x2=\"-380\" y2=\"-274\" stroke=\"#241f2e\" stroke-width=\"2.4\"/><rect x=\"-310\" y=\"-350\" width=\"60\" height=\"80\" rx=\"10\" fill=\"#ffd98a\" stroke=\"#241f2e\" stroke-width=\"2.4\"/><rect x=\"-304\" y=\"-344\" width=\"25.2\" height=\"68\" rx=\"6\" fill=\"#fff0c2\"/><line x1=\"-280\" y1=\"-346\" x2=\"-280\" y2=\"-274\" stroke=\"#241f2e\" stroke-width=\"2.4\"/><rect x=\"-210\" y=\"-350\" width=\"60\" height=\"80\" rx=\"10\" fill=\"#ffd98a\" stroke=\"#241f2e\" stroke-width=\"2.4\"/><rect x=\"-204\" y=\"-344\" width=\"25.2\" height=\"68\" rx=\"6\" fill=\"#fff0c2\"/><line x1=\"-180\" y1=\"-346\" x2=\"-180\" y2=\"-274\" stroke=\"#241f2e\" stroke-width=\"2.4\"/><rect x=\"-110\" y=\"-350\" width=\"60\" height=\"80\" rx=\"10\" fill=\"#ffd98a\" stroke=\"#241f2e\" stroke-width=\"2.4\"/><rect x=\"-104\" y=\"-344\" width=\"25.2\" height=\"68\" rx=\"6\" fill=\"#fff0c2\"/><line x1=\"-80\" y1=\"-346\" x2=\"-80\" y2=\"-274\" stroke=\"#241f2e\" stroke-width=\"2.4\"/><rect x=\"200\" y=\"-355\" width=\"220\" height=\"100\" rx=\"10\" fill=\"#20364d\" stroke=\"#241f2e\" stroke-width=\"2.4\"/><rect x=\"214\" y=\"-341\" width=\"90\" height=\"72\" rx=\"6\" fill=\"#ffe2a0\"/><rect x=\"316\" y=\"-341\" width=\"90\" height=\"72\" rx=\"6\" fill=\"#ffe2a0\"/><rect x=\"42\" y=\"-370\" width=\"86\" height=\"258\" fill=\"#12161f\" stroke=\"#241f2e\" stroke-width=\"2.4\"/><circle cx=\"432\" cy=\"-130\" r=\"13\" fill=\"#ffd97a\" stroke=\"#241f2e\" stroke-width=\"2.4\"/><circle cx=\"432\" cy=\"-130\" r=\"5\" fill=\"#fff3c8\"/><line x1=\"404\" y1=\"-150\" x2=\"404\" y2=\"-110\" stroke=\"#241f2e\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"-440\" y=\"-398\" width=\"880\" height=\"9\" rx=\"4\" fill=\"#1b3550\"/>"
+    },
+    {
+      "id": "door",
+      "type": "rigid",
+      "bone": "doorA",
+      "art": "<rect x=\"42\" y=\"-368\" width=\"86\" height=\"256\" rx=\"8\" fill=\"#2f5d86\" stroke=\"#241f2e\" stroke-width=\"2.4\"/><rect x=\"56\" y=\"-350\" width=\"58\" height=\"66\" rx=\"8\" fill=\"#ffd98a\" stroke=\"#241f2e\" stroke-width=\"2.4\"/><line x1=\"85\" y1=\"-364\" x2=\"85\" y2=\"-116\" stroke=\"#241f2e\" stroke-width=\"2\"/>"
+    }
+  ],
+  "anchors": {
+    "door": {
+      "bone": "ground",
+      "at": [
+        85,
+        0
+      ]
+    }
+  },
+  "controls": {},
+  "behaviors": [],
+  "clips": {
+    "drive": {
+      "duration": 0.9,
+      "loop": true,
+      "stride": 282.7433388230814,
+      "tracks": {
+        "bones.wheel1.rotation": [
+          [
+            0,
+            0,
+            "linear"
+          ],
+          [
+            0.9,
+            360,
+            "linear"
+          ]
+        ],
+        "bones.wheel2.rotation": [
+          [
+            0,
+            0,
+            "linear"
+          ],
+          [
+            0.9,
+            360,
+            "linear"
+          ]
+        ],
+        "bones.wheel3.rotation": [
+          [
+            0,
+            0,
+            "linear"
+          ],
+          [
+            0.9,
+            360,
+            "linear"
+          ]
+        ],
+        "bones.wheel4.rotation": [
+          [
+            0,
+            0,
+            "linear"
+          ],
+          [
+            0.9,
+            360,
+            "linear"
+          ]
+        ],
+        "bones.body.y": [
+          [
+            0,
+            0
+          ],
+          [
+            0.45,
+            -2.5
+          ],
+          [
+            0.9,
+            0
+          ]
+        ],
+        "bones.body.rotation": [
+          [
+            0,
+            0
+          ],
+          [
+            0.45,
+            0.35
+          ],
+          [
+            0.9,
+            0
+          ]
+        ]
+      }
+    },
+    "brake": {
+      "duration": 0.6,
+      "tracks": {
+        "bones.body.y": [
+          [
+            0,
+            0
+          ],
+          [
+            0.3,
+            3
+          ],
+          [
+            0.6,
+            0
+          ]
+        ],
+        "bones.body.rotation": [
+          [
+            0,
+            0
+          ],
+          [
+            0.3,
+            -0.8
+          ],
+          [
+            0.6,
+            0
+          ]
+        ]
+      }
+    },
+    "open": {
+      "duration": 0.7,
+      "tracks": {
+        "bones.doorA.y": [
+          [
+            0,
+            0
+          ],
+          [
+            0.7,
+            94,
+            "sineInOut"
+          ]
+        ]
+      }
+    },
+    "close": {
+      "duration": 0.5,
+      "tracks": {
+        "bones.doorA.y": [
+          [
+            0,
+            94
+          ],
+          [
+            0.5,
+            0,
+            "sineInOut"
+          ]
+        ]
+      }
+    }
+  }
+}

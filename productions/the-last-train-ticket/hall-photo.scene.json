@@ -1,0 +1,1566 @@
+{
+  "format": "toon-scene",
+  "version": 1,
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "duration": 20.85,
+  "clock": 34.35,
+  "background": "#1d2530",
+  "characters": {
+    "theo": "./characters/theo.toon.json",
+    "elena": "./characters/elena.toon.json",
+    "clock": "./characters/clock.toon.json"
+  },
+  "camera": {
+    "x": 640,
+    "y": 360,
+    "zoom": 1,
+    "bounds": [
+      -150,
+      0,
+      1430,
+      720
+    ]
+  },
+  "layers": [
+    {
+      "id": "wall",
+      "art": "\n        <rect x=\"-200\" y=\"-100\" width=\"1680\" height=\"820\" fill=\"#34434f\"/>\n        <rect x=\"-200\" y=\"-100\" width=\"1680\" height=\"52\" fill=\"#212b34\"/>\n        <rect x=\"-200\" y=\"46\" width=\"1680\" height=\"8\" fill=\"#4a5a66\"/>\n        <rect x=\"286\" y=\"54\" width=\"28\" height=\"372\" fill=\"#3b4c5a\"/>\n        <rect x=\"956\" y=\"54\" width=\"28\" height=\"372\" fill=\"#3b4c5a\"/>\n        <rect x=\"-200\" y=\"424\" width=\"1680\" height=\"20\" fill=\"#6b5a48\"/>\n        <rect x=\"-200\" y=\"444\" width=\"1680\" height=\"160\" fill=\"#493f37\"/>\n        <line x1=\"-120\" y1=\"446\" x2=\"-120\" y2=\"600\" stroke=\"#3d352e\" stroke-width=\"2.5\"/><line x1=\"-46\" y1=\"446\" x2=\"-46\" y2=\"600\" stroke=\"#3d352e\" stroke-width=\"2.5\"/><line x1=\"28\" y1=\"446\" x2=\"28\" y2=\"600\" stroke=\"#3d352e\" stroke-width=\"2.5\"/><line x1=\"102\" y1=\"446\" x2=\"102\" y2=\"600\" stroke=\"#3d352e\" stroke-width=\"2.5\"/><line x1=\"176\" y1=\"446\" x2=\"176\" y2=\"600\" stroke=\"#3d352e\" stroke-width=\"2.5\"/><line x1=\"250\" y1=\"446\" x2=\"250\" y2=\"600\" stroke=\"#3d352e\" stroke-width=\"2.5\"/><line x1=\"324\" y1=\"446\" x2=\"324\" y2=\"600\" stroke=\"#3d352e\" stroke-width=\"2.5\"/><line x1=\"398\" y1=\"446\" x2=\"398\" y2=\"600\" stroke=\"#3d352e\" stroke-width=\"2.5\"/><line x1=\"472\" y1=\"446\" x2=\"472\" y2=\"600\" stroke=\"#3d352e\" stroke-width=\"2.5\"/><line x1=\"546\" y1=\"446\" x2=\"546\" y2=\"600\" stroke=\"#3d352e\" stroke-width=\"2.5\"/><line x1=\"620\" y1=\"446\" x2=\"620\" y2=\"600\" stroke=\"#3d352e\" stroke-width=\"2.5\"/><line x1=\"694\" y1=\"446\" x2=\"694\" y2=\"600\" stroke=\"#3d352e\" stroke-width=\"2.5\"/><line x1=\"768\" y1=\"446\" x2=\"768\" y2=\"600\" stroke=\"#3d352e\" stroke-width=\"2.5\"/><line x1=\"842\" y1=\"446\" x2=\"842\" y2=\"600\" stroke=\"#3d352e\" stroke-width=\"2.5\"/><line x1=\"916\" y1=\"446\" x2=\"916\" y2=\"600\" stroke=\"#3d352e\" stroke-width=\"2.5\"/><line x1=\"990\" y1=\"446\" x2=\"990\" y2=\"600\" stroke=\"#3d352e\" stroke-width=\"2.5\"/><line x1=\"1064\" y1=\"446\" x2=\"1064\" y2=\"600\" stroke=\"#3d352e\" stroke-width=\"2.5\"/><line x1=\"1138\" y1=\"446\" x2=\"1138\" y2=\"600\" stroke=\"#3d352e\" stroke-width=\"2.5\"/><line x1=\"1212\" y1=\"446\" x2=\"1212\" y2=\"600\" stroke=\"#3d352e\" stroke-width=\"2.5\"/><line x1=\"1286\" y1=\"446\" x2=\"1286\" y2=\"600\" stroke=\"#3d352e\" stroke-width=\"2.5\"/><line x1=\"1360\" y1=\"446\" x2=\"1360\" y2=\"600\" stroke=\"#3d352e\" stroke-width=\"2.5\"/>\n        \n  <path d=\"M64 340 V150 A91 91 0 0 1 246 150 V340 Z\" fill=\"#22335c\" stroke=\"#6a7a86\" stroke-width=\"10\"/>\n  <path d=\"M75 330 V155 A80 80 0 0 1 235 155 V330 Z\" fill=\"#2a3d6e\"/>\n  <path d=\"M75 330 V268 H235 V330 Z\" fill=\"#5a4a80\"/>\n  <path d=\"M93 252 Q121 214 143 250 Q171 222 195 254 L195 268 L93 268 Z\" fill=\"#1b2748\"/>\n  <circle cx=\"103\" cy=\"118\" r=\"3\" fill=\"#e8f0ff\" opacity=\"0.8\"/><circle cx=\"179\" cy=\"96\" r=\"3\" fill=\"#e8f0ff\" opacity=\"0.8\"/><circle cx=\"137\" cy=\"170\" r=\"3\" fill=\"#e8f0ff\" opacity=\"0.8\"/><circle cx=\"213\" cy=\"198\" r=\"3\" fill=\"#e8f0ff\" opacity=\"0.8\"/><circle cx=\"95\" cy=\"244\" r=\"3\" fill=\"#e8f0ff\" opacity=\"0.8\"/><circle cx=\"165\" cy=\"286\" r=\"3\" fill=\"#e8f0ff\" opacity=\"0.8\"/><circle cx=\"219\" cy=\"150\" r=\"3\" fill=\"#e8f0ff\" opacity=\"0.8\"/>\n  <g stroke=\"#6a7a86\" stroke-width=\"6\"><line x1=\"155\" y1=\"70\" x2=\"155\" y2=\"340\"/><line x1=\"64\" y1=\"230\" x2=\"246\" y2=\"230\"/></g>\n  <rect x=\"50\" y=\"340\" width=\"210\" height=\"14\" rx=\"3\" fill=\"#7d6c58\" stroke=\"#241f2e\" stroke-width=\"3\"/>\n        \n  <path d=\"M1034 340 V150 A91 91 0 0 1 1216 150 V340 Z\" fill=\"#22335c\" stroke=\"#6a7a86\" stroke-width=\"10\"/>\n  <path d=\"M1045 330 V155 A80 80 0 0 1 1205 155 V330 Z\" fill=\"#2a3d6e\"/>\n  <path d=\"M1045 330 V268 H1205 V330 Z\" fill=\"#5a4a80\"/>\n  <path d=\"M1063 252 Q1091 214 1113 250 Q1141 222 1165 254 L1165 268 L1063 268 Z\" fill=\"#1b2748\"/>\n  <circle cx=\"1073\" cy=\"118\" r=\"3\" fill=\"#e8f0ff\" opacity=\"0.8\"/><circle cx=\"1149\" cy=\"96\" r=\"3\" fill=\"#e8f0ff\" opacity=\"0.8\"/><circle cx=\"1107\" cy=\"170\" r=\"3\" fill=\"#e8f0ff\" opacity=\"0.8\"/><circle cx=\"1183\" cy=\"198\" r=\"3\" fill=\"#e8f0ff\" opacity=\"0.8\"/><circle cx=\"1065\" cy=\"244\" r=\"3\" fill=\"#e8f0ff\" opacity=\"0.8\"/><circle cx=\"1135\" cy=\"286\" r=\"3\" fill=\"#e8f0ff\" opacity=\"0.8\"/><circle cx=\"1189\" cy=\"150\" r=\"3\" fill=\"#e8f0ff\" opacity=\"0.8\"/>\n  <g stroke=\"#6a7a86\" stroke-width=\"6\"><line x1=\"1125\" y1=\"70\" x2=\"1125\" y2=\"340\"/><line x1=\"1034\" y1=\"230\" x2=\"1216\" y2=\"230\"/></g>\n  <rect x=\"1020\" y=\"340\" width=\"210\" height=\"14\" rx=\"3\" fill=\"#7d6c58\" stroke=\"#241f2e\" stroke-width=\"3\"/>\n        <g stroke=\"#241f2e\" stroke-width=\"3\"><rect x=\"648\" y=\"78\" width=\"124\" height=\"96\" rx=\"8\" fill=\"#101722\"/><rect x=\"660\" y=\"90\" width=\"16\" height=\"16\" rx=\"3\" fill=\"#d8a93a\" stroke=\"none\"/><rect x=\"684\" y=\"92\" width=\"44\" height=\"9\" rx=\"4\" fill=\"#ffd98a\" stroke=\"none\"/><rect x=\"684\" y=\"112\" width=\"56\" height=\"9\" rx=\"4\" fill=\"#8ee08a\" stroke=\"none\"/><rect x=\"684\" y=\"132\" width=\"38\" height=\"9\" rx=\"4\" fill=\"#ffd98a\" stroke=\"none\"/><rect x=\"684\" y=\"152\" width=\"48\" height=\"9\" rx=\"4\" fill=\"#ff9d7a\" stroke=\"none\"/><line x1=\"710\" y1=\"78\" x2=\"710\" y2=\"64\" stroke=\"#2e3a46\" stroke-width=\"4\"/></g>\n        <g><line x1=\"330\" y1=\"0\" x2=\"330\" y2=\"62\" stroke=\"#17202a\" stroke-width=\"4\"/><circle cx=\"330\" cy=\"98\" r=\"112\" fill=\"#ffcf8a\" opacity=\"0.10\"/><path d=\"M302 62 H358 L345 86 H315 Z\" fill=\"#26313b\" stroke=\"#17202a\" stroke-width=\"3\"/><ellipse cx=\"330\" cy=\"89\" rx=\"13\" ry=\"7\" fill=\"#ffe2a0\"/></g>\n        <g><line x1=\"980\" y1=\"0\" x2=\"980\" y2=\"62\" stroke=\"#17202a\" stroke-width=\"4\"/><circle cx=\"980\" cy=\"98\" r=\"112\" fill=\"#ffcf8a\" opacity=\"0.10\"/><path d=\"M952 62 H1008 L995 86 H965 Z\" fill=\"#26313b\" stroke=\"#17202a\" stroke-width=\"3\"/><ellipse cx=\"980\" cy=\"89\" rx=\"13\" ry=\"7\" fill=\"#ffe2a0\"/></g>\n      ",
+      "parallax": 0,
+      "z": -100
+    },
+    {
+      "id": "floor",
+      "art": "\n        <rect x=\"-400\" y=\"600\" width=\"2100\" height=\"160\" fill=\"#5b5148\"/>\n        <rect x=\"-400\" y=\"600\" width=\"2100\" height=\"5\" fill=\"#3d352e\"/>\n        <line x1=\"-400\" y1=\"624\" x2=\"1700\" y2=\"624\" stroke=\"#4b423b\" stroke-width=\"2.5\"/><line x1=\"-400\" y1=\"652\" x2=\"1700\" y2=\"652\" stroke=\"#4b423b\" stroke-width=\"2.5\"/><line x1=\"-400\" y1=\"688\" x2=\"1700\" y2=\"688\" stroke=\"#4b423b\" stroke-width=\"2.5\"/>\n        <line x1=\"-40\" y1=\"604\" x2=\"-64\" y2=\"720\" stroke=\"#4b423b\" stroke-width=\"2.5\"/><line x1=\"82\" y1=\"604\" x2=\"58\" y2=\"720\" stroke=\"#4b423b\" stroke-width=\"2.5\"/><line x1=\"204\" y1=\"604\" x2=\"180\" y2=\"720\" stroke=\"#4b423b\" stroke-width=\"2.5\"/><line x1=\"326\" y1=\"604\" x2=\"302\" y2=\"720\" stroke=\"#4b423b\" stroke-width=\"2.5\"/><line x1=\"448\" y1=\"604\" x2=\"424\" y2=\"720\" stroke=\"#4b423b\" stroke-width=\"2.5\"/><line x1=\"570\" y1=\"604\" x2=\"546\" y2=\"720\" stroke=\"#4b423b\" stroke-width=\"2.5\"/><line x1=\"692\" y1=\"604\" x2=\"668\" y2=\"720\" stroke=\"#4b423b\" stroke-width=\"2.5\"/><line x1=\"814\" y1=\"604\" x2=\"790\" y2=\"720\" stroke=\"#4b423b\" stroke-width=\"2.5\"/><line x1=\"936\" y1=\"604\" x2=\"912\" y2=\"720\" stroke=\"#4b423b\" stroke-width=\"2.5\"/><line x1=\"1058\" y1=\"604\" x2=\"1034\" y2=\"720\" stroke=\"#4b423b\" stroke-width=\"2.5\"/><line x1=\"1180\" y1=\"604\" x2=\"1156\" y2=\"720\" stroke=\"#4b423b\" stroke-width=\"2.5\"/><line x1=\"1302\" y1=\"604\" x2=\"1278\" y2=\"720\" stroke=\"#4b423b\" stroke-width=\"2.5\"/>\n        <rect x=\"-400\" y=\"588\" width=\"2100\" height=\"14\" fill=\"#000\" opacity=\"0.16\"/>\n      ",
+      "parallax": 1,
+      "z": -50
+    },
+    {
+      "id": "bench",
+      "art": "\n  <g stroke=\"#241f2e\" stroke-width=\"4\" stroke-linejoin=\"round\">\n    <ellipse cx=\"660\" cy=\"600\" rx=\"236\" ry=\"12\" fill=\"#000\" opacity=\"0.20\" stroke=\"none\"/>\n    <rect x=\"474\" y=\"520\" width=\"14\" height=\"80\" fill=\"#5a3f2c\"/>\n    <rect x=\"832\" y=\"520\" width=\"14\" height=\"80\" fill=\"#5a3f2c\"/>\n    <rect x=\"460\" y=\"366\" width=\"400\" height=\"22\" rx=\"8\" fill=\"#a06f45\"/>\n    <rect x=\"460\" y=\"404\" width=\"400\" height=\"22\" rx=\"8\" fill=\"#a06f45\"/>\n    <rect x=\"460\" y=\"442\" width=\"400\" height=\"22\" rx=\"8\" fill=\"#a06f45\"/>\n    <rect x=\"444\" y=\"512\" width=\"432\" height=\"22\" rx=\"8\" fill=\"#b07a4c\"/>\n    <rect x=\"444\" y=\"438\" width=\"18\" height=\"76\" rx=\"7\" fill=\"#8a5d3b\"/>\n    <rect x=\"858\" y=\"438\" width=\"18\" height=\"76\" rx=\"7\" fill=\"#8a5d3b\"/>\n    <rect x=\"454\" y=\"534\" width=\"16\" height=\"66\" fill=\"#5a3f2c\"/>\n    <rect x=\"850\" y=\"534\" width=\"16\" height=\"66\" fill=\"#5a3f2c\"/>\n  </g>",
+      "parallax": 1,
+      "z": -15
+    }
+  ],
+  "actors": [
+    {
+      "id": "theo",
+      "character": "theo",
+      "x": 430,
+      "y": 600,
+      "scale": 0.8,
+      "flip": false,
+      "z": 2
+    },
+    {
+      "id": "elena",
+      "character": "elena",
+      "x": 720,
+      "y": 600,
+      "scale": 0.82,
+      "flip": true,
+      "z": 2
+    },
+    {
+      "id": "wallClock",
+      "character": "clock",
+      "x": 860,
+      "y": 124,
+      "scale": 1,
+      "flip": false,
+      "z": -95,
+      "holds": 0,
+      "twos": false
+    }
+  ],
+  "props": [
+    {
+      "id": "photo",
+      "art": "\n<g stroke=\"#241f2e\" stroke-width=\"3\" stroke-linejoin=\"round\" transform=\"translate(0,-46)\">\n  <rect x=\"-34\" y=\"-44\" width=\"68\" height=\"88\" rx=\"3\" fill=\"#efe3c8\"/>\n  <rect x=\"-28\" y=\"-38\" width=\"56\" height=\"76\" fill=\"#b8a27c\"/>\n  <path d=\"M-26 38 C-26 20 -12 13 0 13 C12 13 26 20 26 38 Z\" fill=\"#6f5b44\"/>\n  <circle cx=\"0\" cy=\"-8\" r=\"15\" fill=\"#e8d2ae\"/>\n  <path d=\"M-17 -14 C-16 -31 16 -31 17 -14 Z\" fill=\"#5a4632\"/>\n  <rect x=\"-22\" y=\"-18\" width=\"44\" height=\"7\" rx=\"3\" fill=\"#4a3828\"/>\n  <circle cx=\"-6\" cy=\"-8\" r=\"2\" fill=\"#2a2233\" stroke=\"none\"/>\n  <circle cx=\"6\" cy=\"-8\" r=\"2\" fill=\"#2a2233\" stroke=\"none\"/>\n  <path d=\"M-6 2 Q0 7 6 2\" fill=\"none\" stroke=\"#4a3828\" stroke-width=\"2.4\" stroke-linecap=\"round\"/>\n  <path d=\"M-34 -44 h14 M-34 -44 v14 M34 -44 h-14 M34 -44 v14 M-34 44 h14 M-34 44 v-14 M34 44 h-14 M34 44 v-14\" stroke=\"#8a6a44\" stroke-width=\"2.5\"/>\n</g>",
+      "x": 720,
+      "y": 556,
+      "z": 4
+    },
+    {
+      "id": "ticket",
+      "art": "\n<g stroke=\"#241f2e\" stroke-width=\"2.6\" stroke-linejoin=\"round\">\n  <rect x=\"-38\" y=\"-18\" width=\"76\" height=\"36\" rx=\"4\" fill=\"#f2d79a\"/>\n  <line x1=\"20\" y1=\"-18\" x2=\"20\" y2=\"18\" stroke=\"#b08a4a\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/>\n  <rect x=\"-30\" y=\"-11\" width=\"42\" height=\"6\" rx=\"3\" fill=\"#8a5a2b\" stroke=\"none\"/>\n  <rect x=\"-30\" y=\"0\" width=\"30\" height=\"5\" rx=\"2.5\" fill=\"#b08a4a\" stroke=\"none\"/>\n  <circle cx=\"29\" cy=\"0\" r=\"5\" fill=\"none\" stroke=\"#8a5a2b\" stroke-width=\"2\"/>\n</g>",
+      "x": 560,
+      "y": 494,
+      "z": 3
+    },
+    {
+      "id": "envelope",
+      "art": "\n<g stroke=\"#241f2e\" stroke-width=\"2.6\" stroke-linejoin=\"round\">\n  <rect x=\"-28\" y=\"-19\" width=\"56\" height=\"38\" rx=\"4\" fill=\"#efe3c8\"/>\n  <path d=\"M-28 -16 L0 4 L28 -16\" fill=\"none\" stroke=\"#b8a17e\" stroke-width=\"2.4\"/>\n  <circle cx=\"0\" cy=\"4\" r=\"5\" fill=\"#b23a3a\" stroke=\"#241f2e\" stroke-width=\"2\"/>\n</g>",
+      "x": 820,
+      "y": 493,
+      "z": 3
+    }
+  ],
+  "tracks": {},
+  "lighting": {
+    "ambient": {
+      "color": "#1c2550",
+      "opacity": 0.22
+    },
+    "lights": [
+      {
+        "id": "lampL",
+        "type": "point",
+        "x": 330,
+        "y": 90,
+        "radius": 430,
+        "glow": 0.42,
+        "color": "#ffcf8a",
+        "flicker": {
+          "amount": 0.04
+        }
+      },
+      {
+        "id": "lampR",
+        "type": "point",
+        "x": 980,
+        "y": 90,
+        "radius": 430,
+        "glow": 0.42,
+        "color": "#ffcf8a",
+        "flicker": {
+          "amount": 0.04
+        }
+      }
+    ],
+    "vignette": {
+      "color": "#000",
+      "opacity": 0.38
+    }
+  },
+  "script": [
+    {
+      "at": 0,
+      "actor": "theo",
+      "action": "play",
+      "clip": "idle",
+      "loop": true,
+      "layer": -1,
+      "fadeIn": 0
+    },
+    {
+      "at": 0,
+      "actor": "theo",
+      "action": "pose",
+      "control": "emotion",
+      "value": "calm",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "actor": "theo",
+      "action": "pose",
+      "control": "view",
+      "value": "profile",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "actor": "elena",
+      "action": "play",
+      "clip": "idle",
+      "loop": true,
+      "layer": -1,
+      "fadeIn": 0
+    },
+    {
+      "at": 0,
+      "actor": "elena",
+      "action": "pose",
+      "control": "emotion",
+      "value": "calm",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "actor": "elena",
+      "action": "pose",
+      "control": "view",
+      "value": "profile",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "actor": "wallClock",
+      "action": "play",
+      "clip": "loop",
+      "loop": true,
+      "fadeIn": 0
+    },
+    {
+      "at": 0,
+      "action": "light",
+      "channel": "lighting.grade.color",
+      "value": "#ff6f6f",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "action": "light",
+      "channel": "lighting.grade.opacity",
+      "value": 0.3,
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "action": "light",
+      "channel": "lighting.ambient.color",
+      "value": "#4a3a8a",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "action": "light",
+      "channel": "lighting.ambient.opacity",
+      "value": 0.25,
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "action": "grab",
+      "actor": "elena",
+      "prop": "photo",
+      "anchor": "hand"
+    },
+    {
+      "at": 0,
+      "action": "camera",
+      "frame": [
+        "elena"
+      ],
+      "on": "face",
+      "padding": 110,
+      "minZoom": 1.6,
+      "maxZoom": 2.8,
+      "blend": 0.8
+    },
+    {
+      "at": 0.204,
+      "actor": "elena",
+      "action": "set",
+      "channel": "behaviors.blink.mix",
+      "value": 0,
+      "duration": 0
+    },
+    {
+      "at": 0.3,
+      "actor": "elena",
+      "action": "set",
+      "channel": "parts.handF.variant",
+      "value": "grip",
+      "duration": 0
+    },
+    {
+      "at": 0.407,
+      "actor": "elena",
+      "action": "set",
+      "channel": "behaviors.blink.mix",
+      "value": 1,
+      "duration": 0
+    },
+    {
+      "at": 0.45,
+      "action": "release",
+      "actor": "elena",
+      "prop": "photo"
+    },
+    {
+      "at": 0.45,
+      "action": "grab",
+      "actor": "elena",
+      "prop": "photo",
+      "anchor": "hand"
+    },
+    {
+      "at": 0.45,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 0.75,
+      "duration": 0.1,
+      "ease": "easeIn"
+    },
+    {
+      "at": 0.45,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 11.03,
+      "duration": 0.1,
+      "ease": "easeIn"
+    },
+    {
+      "at": 0.45,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.1,
+      "ease": "easeIn"
+    },
+    {
+      "at": 0.45,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -39.97,
+      "duration": 0.1,
+      "ease": "easeIn"
+    },
+    {
+      "at": 0.45,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 34.63,
+      "duration": 0.1,
+      "ease": "easeIn"
+    },
+    {
+      "at": 0.45,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.1,
+      "ease": "easeIn"
+    },
+    {
+      "at": 0.55,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -4.52,
+      "duration": 0.1,
+      "ease": "linear"
+    },
+    {
+      "at": 0.55,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 9.78,
+      "duration": 0.1,
+      "ease": "linear"
+    },
+    {
+      "at": 0.55,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.1,
+      "ease": "linear"
+    },
+    {
+      "at": 0.55,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -57.24,
+      "duration": 0.1,
+      "ease": "linear"
+    },
+    {
+      "at": 0.55,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 30.53,
+      "duration": 0.1,
+      "ease": "linear"
+    },
+    {
+      "at": 0.55,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.1,
+      "ease": "linear"
+    },
+    {
+      "at": 0.55,
+      "actor": "elena",
+      "action": "pose",
+      "control": "emotion",
+      "value": "teary",
+      "duration": 0.35
+    },
+    {
+      "at": 0.65,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -6.54,
+      "duration": 0.1,
+      "ease": "linear"
+    },
+    {
+      "at": 0.65,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 9.03,
+      "duration": 0.1,
+      "ease": "linear"
+    },
+    {
+      "at": 0.65,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.1,
+      "ease": "linear"
+    },
+    {
+      "at": 0.65,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -74.88,
+      "duration": 0.1,
+      "ease": "linear"
+    },
+    {
+      "at": 0.65,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 31.67,
+      "duration": 0.1,
+      "ease": "linear"
+    },
+    {
+      "at": 0.65,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.1,
+      "ease": "linear"
+    },
+    {
+      "at": 0.708,
+      "actor": "elena",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": "closed",
+      "duration": 0
+    },
+    {
+      "at": 0.75,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -7.14,
+      "duration": 0.1,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.75,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 7.57,
+      "duration": 0.1,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.75,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.1,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.75,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -93.93,
+      "duration": 0.1,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.75,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 36.46,
+      "duration": 0.1,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.75,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.1,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.75,
+      "actor": "elena",
+      "action": "lookAt",
+      "target": "photo"
+    },
+    {
+      "at": 0.833,
+      "actor": "elena",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 2.154,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 2.2,
+      "action": "camera",
+      "frame": [
+        "theo",
+        "elena"
+      ],
+      "on": "face",
+      "padding": 150,
+      "minZoom": 1,
+      "maxZoom": 2.4,
+      "blend": 1
+    },
+    {
+      "at": 2.221,
+      "actor": "theo",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 2.274,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 2.32,
+      "actor": "elena",
+      "action": "pose",
+      "control": "emotion",
+      "value": "starry",
+      "duration": 0.35
+    },
+    {
+      "at": 2.341,
+      "actor": "theo",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 2.768,
+      "actor": "theo",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": "closed",
+      "duration": 0
+    },
+    {
+      "at": 2.81,
+      "actor": "theo",
+      "action": "lookAt",
+      "target": "photo"
+    },
+    {
+      "at": 2.893,
+      "actor": "theo",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 4.498,
+      "actor": "elena",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": "closed",
+      "duration": 0
+    },
+    {
+      "at": 4.54,
+      "actor": "elena",
+      "action": "lookAt",
+      "target": "ticket"
+    },
+    {
+      "at": 4.623,
+      "actor": "elena",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 4.691,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 4.798,
+      "actor": "theo",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": "closed",
+      "duration": 0
+    },
+    {
+      "at": 4.811,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 4.84,
+      "actor": "theo",
+      "action": "lookAt",
+      "target": "ticket"
+    },
+    {
+      "at": 4.923,
+      "actor": "theo",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 6.45,
+      "action": "camera",
+      "frame": [
+        "elena"
+      ],
+      "on": "face",
+      "padding": 110,
+      "minZoom": 1.6,
+      "maxZoom": 2.8,
+      "blend": 0.8
+    },
+    {
+      "at": 6.541,
+      "actor": "elena",
+      "action": "set",
+      "channel": "behaviors.blink.mix",
+      "value": 0,
+      "duration": 0
+    },
+    {
+      "at": 6.55,
+      "actor": "elena",
+      "action": "pose",
+      "control": "emotion",
+      "value": "happy",
+      "duration": 0.35
+    },
+    {
+      "at": 6.608,
+      "actor": "elena",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": "closed",
+      "duration": 0
+    },
+    {
+      "at": 6.65,
+      "actor": "elena",
+      "action": "lookAt",
+      "target": "photo"
+    },
+    {
+      "at": 6.733,
+      "actor": "elena",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 6.744,
+      "actor": "elena",
+      "action": "set",
+      "channel": "behaviors.blink.mix",
+      "value": 1,
+      "duration": 0
+    },
+    {
+      "at": 7.208,
+      "actor": "elena",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": "closed",
+      "duration": 0
+    },
+    {
+      "at": 7.25,
+      "actor": "elena",
+      "action": "lookAt",
+      "target": "theo"
+    },
+    {
+      "at": 7.333,
+      "actor": "elena",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 7.367,
+      "actor": "theo",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 7.487,
+      "actor": "theo",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 9.778,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 9.898,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 9.934,
+      "actor": "theo",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 10.054,
+      "actor": "theo",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 10.061,
+      "actor": "theo",
+      "action": "set",
+      "channel": "behaviors.blink.mix",
+      "value": 0,
+      "duration": 0
+    },
+    {
+      "at": 10.264,
+      "actor": "theo",
+      "action": "set",
+      "channel": "behaviors.blink.mix",
+      "value": 1,
+      "duration": 0
+    },
+    {
+      "at": 10.3,
+      "action": "camera",
+      "frame": [
+        "theo",
+        "elena"
+      ],
+      "on": "face",
+      "padding": 150,
+      "minZoom": 1,
+      "maxZoom": 2.4,
+      "blend": 1
+    },
+    {
+      "at": 10.558,
+      "actor": "theo",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": "closed",
+      "duration": 0
+    },
+    {
+      "at": 10.6,
+      "actor": "theo",
+      "action": "lookAt",
+      "target": "photo"
+    },
+    {
+      "at": 10.683,
+      "actor": "theo",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 11.37,
+      "actor": "theo",
+      "action": "pose",
+      "control": "emotion",
+      "value": "happy",
+      "duration": 0.35
+    },
+    {
+      "at": 12.329,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 12.449,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 12.495,
+      "actor": "theo",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 12.55,
+      "actor": "elena",
+      "action": "pose",
+      "control": "emotion",
+      "value": "teary",
+      "duration": 0.35
+    },
+    {
+      "at": 12.615,
+      "actor": "theo",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 13.65,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -5.355,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 13.65,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 13.65,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 5.678,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 13.65,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -70.447,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 13.65,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 27.345,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 13.65,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 13.65,
+      "action": "camera",
+      "frame": [
+        "elena"
+      ],
+      "on": "face",
+      "padding": 110,
+      "minZoom": 1.6,
+      "maxZoom": 2.8,
+      "blend": 0.8
+    },
+    {
+      "at": 13.75,
+      "actor": "elena",
+      "action": "pose",
+      "control": "emotion",
+      "value": "calm",
+      "duration": 0.35
+    },
+    {
+      "at": 13.762,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -3.57,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 13.762,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 13.762,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 3.785,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 13.762,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -46.965,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 13.762,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 18.23,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 13.762,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 13.85,
+      "actor": "elena",
+      "action": "lookAt",
+      "target": "theo"
+    },
+    {
+      "at": 13.85,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 13.85,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 13.85,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 13.85,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 13.85,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 13.85,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 13.85,
+      "actor": "elena",
+      "action": "play",
+      "clip": "sing",
+      "duration": 2.09,
+      "loop": true,
+      "fadeIn": 0.25,
+      "fadeOut": 0.3
+    },
+    {
+      "at": 14.85,
+      "actor": "elena",
+      "action": "set",
+      "channel": "behaviors.blink.mix",
+      "value": 0,
+      "duration": 0
+    },
+    {
+      "at": 14.885,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 15.005,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 15.052,
+      "actor": "theo",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 15.053,
+      "actor": "elena",
+      "action": "set",
+      "channel": "behaviors.blink.mix",
+      "value": 1,
+      "duration": 0
+    },
+    {
+      "at": 15.172,
+      "actor": "theo",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 15.598,
+      "actor": "elena",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": "closed",
+      "duration": 0
+    },
+    {
+      "at": 15.64,
+      "actor": "elena",
+      "action": "pose",
+      "control": "view",
+      "value": "q24",
+      "duration": 0
+    },
+    {
+      "at": 15.723,
+      "actor": "elena",
+      "action": "pose",
+      "control": "view",
+      "value": "half",
+      "duration": 0
+    },
+    {
+      "at": 15.723,
+      "actor": "elena",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 15.807,
+      "actor": "elena",
+      "action": "pose",
+      "control": "view",
+      "value": "front",
+      "duration": 0
+    },
+    {
+      "at": 15.89,
+      "action": "release",
+      "actor": "elena",
+      "prop": "photo"
+    },
+    {
+      "at": 15.89,
+      "action": "grab",
+      "actor": "elena",
+      "prop": "photo",
+      "anchor": "handB"
+    },
+    {
+      "at": 15.89,
+      "actor": "elena",
+      "action": "set",
+      "channel": "parts.handF.variant",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 15.89,
+      "actor": "elena",
+      "action": "set",
+      "channel": "parts.handB.variant",
+      "value": "grip",
+      "duration": 0
+    },
+    {
+      "at": 15.89,
+      "actor": "elena",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 15.973,
+      "actor": "elena",
+      "action": "pose",
+      "control": "view",
+      "value": "half",
+      "duration": 0
+    },
+    {
+      "at": 16.057,
+      "actor": "elena",
+      "action": "pose",
+      "control": "view",
+      "value": "q24",
+      "duration": 0
+    },
+    {
+      "at": 16.09,
+      "action": "camera",
+      "frame": [
+        "theo",
+        "elena"
+      ],
+      "on": "face",
+      "padding": 150,
+      "minZoom": 1,
+      "maxZoom": 2.4,
+      "blend": 1
+    },
+    {
+      "at": 16.09,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 16.09,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 16.09,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 16.09,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 16.09,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 16.09,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 16.09,
+      "actor": "elena",
+      "action": "play",
+      "clip": "point",
+      "duration": 2.11,
+      "loop": true,
+      "fadeIn": 0.25,
+      "fadeOut": 0.3
+    },
+    {
+      "at": 16.14,
+      "actor": "elena",
+      "action": "pose",
+      "control": "view",
+      "value": "profile",
+      "duration": 0
+    },
+    {
+      "at": 16.19,
+      "actor": "elena",
+      "action": "lookAt",
+      "target": [
+        1245,
+        380
+      ]
+    },
+    {
+      "at": 17.208,
+      "actor": "theo",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": "closed",
+      "duration": 0
+    },
+    {
+      "at": 17.25,
+      "actor": "theo",
+      "action": "lookAt",
+      "target": [
+        1245,
+        380
+      ]
+    },
+    {
+      "at": 17.333,
+      "actor": "theo",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 17.445,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 17.565,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 17.605,
+      "actor": "theo",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 17.725,
+      "actor": "theo",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 18.008,
+      "actor": "elena",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": "closed",
+      "duration": 0
+    },
+    {
+      "at": 18.05,
+      "actor": "elena",
+      "action": "pose",
+      "control": "view",
+      "value": "q24",
+      "duration": 0
+    },
+    {
+      "at": 18.133,
+      "actor": "elena",
+      "action": "pose",
+      "control": "view",
+      "value": "half",
+      "duration": 0
+    },
+    {
+      "at": 18.133,
+      "actor": "elena",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 18.217,
+      "actor": "elena",
+      "action": "pose",
+      "control": "view",
+      "value": "front",
+      "duration": 0
+    },
+    {
+      "at": 18.3,
+      "action": "release",
+      "actor": "elena",
+      "prop": "photo"
+    },
+    {
+      "at": 18.3,
+      "action": "grab",
+      "actor": "elena",
+      "prop": "photo",
+      "anchor": "hand"
+    },
+    {
+      "at": 18.3,
+      "actor": "elena",
+      "action": "set",
+      "channel": "parts.handB.variant",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 18.3,
+      "actor": "elena",
+      "action": "set",
+      "channel": "parts.handF.variant",
+      "value": "grip",
+      "duration": 0
+    },
+    {
+      "at": 18.3,
+      "actor": "elena",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 18.383,
+      "actor": "elena",
+      "action": "pose",
+      "control": "view",
+      "value": "half",
+      "duration": 0
+    },
+    {
+      "at": 18.467,
+      "actor": "elena",
+      "action": "pose",
+      "control": "view",
+      "value": "q24",
+      "duration": 0
+    },
+    {
+      "at": 18.5,
+      "actor": "elena",
+      "action": "lookAt",
+      "target": "theo"
+    },
+    {
+      "at": 18.55,
+      "actor": "elena",
+      "action": "pose",
+      "control": "view",
+      "value": "profile",
+      "duration": 0
+    },
+    {
+      "at": 19.07,
+      "actor": "elena",
+      "action": "pose",
+      "control": "emotion",
+      "value": "teary",
+      "duration": 0.35
+    },
+    {
+      "at": 19.75,
+      "actor": "theo",
+      "action": "pose",
+      "control": "emotion",
+      "value": "determined",
+      "duration": 0.35
+    },
+    {
+      "at": 20.01,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 20.13,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 20.152,
+      "actor": "theo",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 20.272,
+      "actor": "theo",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 20.53,
+      "actor": "elena",
+      "action": "pose",
+      "control": "emotion",
+      "value": "calm",
+      "duration": 0.35
+    }
+  ]
+}

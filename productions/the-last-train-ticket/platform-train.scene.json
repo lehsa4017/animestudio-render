@@ -1,0 +1,1500 @@
+{
+  "format": "toon-scene",
+  "version": 1,
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "duration": 24.25,
+  "clock": 68.35,
+  "background": "#101830",
+  "characters": {
+    "theo": "./characters/theo.toon.json",
+    "elena": "./characters/elena.toon.json",
+    "train": "./characters/train.toon.json"
+  },
+  "camera": {
+    "x": 640,
+    "y": 360,
+    "zoom": 1,
+    "bounds": [
+      -150,
+      0,
+      1430,
+      720
+    ]
+  },
+  "layers": [
+    {
+      "id": "sky",
+      "art": "\n  <defs>\n    <linearGradient id=\"platSkyG\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n      <stop offset=\"0\" stop-color=\"#0f1a3c\"/>\n      <stop offset=\"0.5\" stop-color=\"#2b3a72\"/>\n      <stop offset=\"0.78\" stop-color=\"#6a4a78\"/>\n      <stop offset=\"1\" stop-color=\"#c27a62\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"-200\" y=\"-100\" width=\"1680\" height=\"820\" fill=\"url(#platSkyG)\"/>\n  <circle cx=\"1064\" cy=\"104\" r=\"30\" fill=\"#f4ecd8\" opacity=\"0.92\"/>\n  <circle cx=\"1078\" cy=\"96\" r=\"26\" fill=\"#16224a\"/>\n  <circle cx=\"-180\" cy=\"-60\" r=\"1\" fill=\"#f2f6ff\" opacity=\"0.35\"/><circle cx=\"-7\" cy=\"37\" r=\"2\" fill=\"#f2f6ff\" opacity=\"0.52\"/><circle cx=\"166\" cy=\"134\" r=\"3\" fill=\"#f2f6ff\" opacity=\"0.69\"/><circle cx=\"339\" cy=\"231\" r=\"1\" fill=\"#f2f6ff\" opacity=\"0.41\"/><circle cx=\"512\" cy=\"328\" r=\"2\" fill=\"#f2f6ff\" opacity=\"0.58\"/><circle cx=\"685\" cy=\"-5\" r=\"3\" fill=\"#f2f6ff\" opacity=\"0.75\"/><circle cx=\"858\" cy=\"92\" r=\"1\" fill=\"#f2f6ff\" opacity=\"0.47\"/><circle cx=\"1031\" cy=\"189\" r=\"2\" fill=\"#f2f6ff\" opacity=\"0.6399999999999999\"/><circle cx=\"1204\" cy=\"286\" r=\"3\" fill=\"#f2f6ff\" opacity=\"0.36\"/><circle cx=\"1377\" cy=\"-47\" r=\"1\" fill=\"#f2f6ff\" opacity=\"0.53\"/><circle cx=\"-90\" cy=\"50\" r=\"2\" fill=\"#f2f6ff\" opacity=\"0.7\"/><circle cx=\"83\" cy=\"147\" r=\"3\" fill=\"#f2f6ff\" opacity=\"0.42\"/><circle cx=\"256\" cy=\"244\" r=\"1\" fill=\"#f2f6ff\" opacity=\"0.59\"/><circle cx=\"429\" cy=\"341\" r=\"2\" fill=\"#f2f6ff\" opacity=\"0.76\"/><circle cx=\"602\" cy=\"8\" r=\"3\" fill=\"#f2f6ff\" opacity=\"0.48\"/><circle cx=\"775\" cy=\"105\" r=\"1\" fill=\"#f2f6ff\" opacity=\"0.6499999999999999\"/><circle cx=\"948\" cy=\"202\" r=\"2\" fill=\"#f2f6ff\" opacity=\"0.37\"/><circle cx=\"1121\" cy=\"299\" r=\"3\" fill=\"#f2f6ff\" opacity=\"0.54\"/><circle cx=\"1294\" cy=\"-34\" r=\"1\" fill=\"#f2f6ff\" opacity=\"0.71\"/><circle cx=\"-173\" cy=\"63\" r=\"2\" fill=\"#f2f6ff\" opacity=\"0.43\"/><circle cx=\"0\" cy=\"160\" r=\"3\" fill=\"#f2f6ff\" opacity=\"0.6\"/><circle cx=\"173\" cy=\"257\" r=\"1\" fill=\"#f2f6ff\" opacity=\"0.77\"/><circle cx=\"346\" cy=\"354\" r=\"2\" fill=\"#f2f6ff\" opacity=\"0.49\"/><circle cx=\"519\" cy=\"21\" r=\"3\" fill=\"#f2f6ff\" opacity=\"0.6599999999999999\"/><circle cx=\"692\" cy=\"118\" r=\"1\" fill=\"#f2f6ff\" opacity=\"0.38\"/><circle cx=\"865\" cy=\"215\" r=\"2\" fill=\"#f2f6ff\" opacity=\"0.55\"/><circle cx=\"1038\" cy=\"312\" r=\"3\" fill=\"#f2f6ff\" opacity=\"0.72\"/><circle cx=\"1211\" cy=\"-21\" r=\"1\" fill=\"#f2f6ff\" opacity=\"0.43999999999999995\"/><circle cx=\"1384\" cy=\"76\" r=\"2\" fill=\"#f2f6ff\" opacity=\"0.61\"/><circle cx=\"-83\" cy=\"173\" r=\"3\" fill=\"#f2f6ff\" opacity=\"0.78\"/><circle cx=\"90\" cy=\"270\" r=\"1\" fill=\"#f2f6ff\" opacity=\"0.5\"/><circle cx=\"263\" cy=\"367\" r=\"2\" fill=\"#f2f6ff\" opacity=\"0.6699999999999999\"/><circle cx=\"436\" cy=\"34\" r=\"3\" fill=\"#f2f6ff\" opacity=\"0.38999999999999996\"/><circle cx=\"609\" cy=\"131\" r=\"1\" fill=\"#f2f6ff\" opacity=\"0.5599999999999999\"/><circle cx=\"782\" cy=\"228\" r=\"2\" fill=\"#f2f6ff\" opacity=\"0.73\"/><circle cx=\"955\" cy=\"325\" r=\"3\" fill=\"#f2f6ff\" opacity=\"0.44999999999999996\"/><circle cx=\"1128\" cy=\"-8\" r=\"1\" fill=\"#f2f6ff\" opacity=\"0.62\"/><circle cx=\"1301\" cy=\"89\" r=\"2\" fill=\"#f2f6ff\" opacity=\"0.79\"/><circle cx=\"-166\" cy=\"186\" r=\"3\" fill=\"#f2f6ff\" opacity=\"0.51\"/><circle cx=\"7\" cy=\"283\" r=\"1\" fill=\"#f2f6ff\" opacity=\"0.6799999999999999\"/><circle cx=\"180\" cy=\"-50\" r=\"2\" fill=\"#f2f6ff\" opacity=\"0.39999999999999997\"/><circle cx=\"353\" cy=\"47\" r=\"3\" fill=\"#f2f6ff\" opacity=\"0.57\"/><circle cx=\"526\" cy=\"144\" r=\"1\" fill=\"#f2f6ff\" opacity=\"0.74\"/><circle cx=\"699\" cy=\"241\" r=\"2\" fill=\"#f2f6ff\" opacity=\"0.45999999999999996\"/><circle cx=\"872\" cy=\"338\" r=\"3\" fill=\"#f2f6ff\" opacity=\"0.63\"/><circle cx=\"1045\" cy=\"5\" r=\"1\" fill=\"#f2f6ff\" opacity=\"0.35\"/>\n",
+      "parallax": 0,
+      "z": -100
+    },
+    {
+      "id": "town",
+      "art": "\n    <path d=\"M-200 548 V500 Q 120 452 420 492 T 900 486 T 1480 500 V548 Z\" fill=\"#141d3a\"/>\n    <rect x=\"-200\" y=\"468\" width=\"96\" height=\"84\" fill=\"#1d2747\"/><rect x=\"-204\" y=\"461\" width=\"104\" height=\"9\" rx=\"3\" fill=\"#c9d6ea\" opacity=\"0.55\"/><rect x=\"-188\" y=\"488\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.3\"/><rect x=\"-162\" y=\"488\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.43\"/><rect x=\"-136\" y=\"488\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.56\"/><rect x=\"-188\" y=\"516\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.69\"/><rect x=\"-162\" y=\"516\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.32\"/><rect x=\"-136\" y=\"516\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.44999999999999996\"/><rect x=\"-63\" y=\"427\" width=\"125\" height=\"125\" fill=\"#1d2747\"/><rect x=\"-67\" y=\"420\" width=\"133\" height=\"9\" rx=\"3\" fill=\"#c9d6ea\" opacity=\"0.55\"/><rect x=\"-51\" y=\"447\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.37\"/><rect x=\"-25\" y=\"447\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.5\"/><rect x=\"1\" y=\"447\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.63\"/><rect x=\"-51\" y=\"475\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.76\"/><rect x=\"-25\" y=\"475\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.39\"/><rect x=\"1\" y=\"475\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.52\"/><rect x=\"74\" y=\"386\" width=\"110\" height=\"166\" fill=\"#1d2747\"/><rect x=\"70\" y=\"379\" width=\"118\" height=\"9\" rx=\"3\" fill=\"#c9d6ea\" opacity=\"0.55\"/><rect x=\"86\" y=\"406\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.44\"/><rect x=\"112\" y=\"406\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.5700000000000001\"/><rect x=\"138\" y=\"406\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.7\"/><rect x=\"86\" y=\"434\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.32999999999999996\"/><rect x=\"112\" y=\"434\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.45999999999999996\"/><rect x=\"138\" y=\"434\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.59\"/><rect x=\"211\" y=\"435\" width=\"139\" height=\"117\" fill=\"#1d2747\"/><rect x=\"207\" y=\"428\" width=\"147\" height=\"9\" rx=\"3\" fill=\"#c9d6ea\" opacity=\"0.55\"/><rect x=\"223\" y=\"455\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.51\"/><rect x=\"249\" y=\"455\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.64\"/><rect x=\"275\" y=\"455\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.77\"/><rect x=\"223\" y=\"483\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.4\"/><rect x=\"249\" y=\"483\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.53\"/><rect x=\"275\" y=\"483\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.6599999999999999\"/><rect x=\"348\" y=\"394\" width=\"124\" height=\"158\" fill=\"#1d2747\"/><rect x=\"344\" y=\"387\" width=\"132\" height=\"9\" rx=\"3\" fill=\"#c9d6ea\" opacity=\"0.55\"/><rect x=\"360\" y=\"414\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.5800000000000001\"/><rect x=\"386\" y=\"414\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.71\"/><rect x=\"412\" y=\"414\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.33999999999999997\"/><rect x=\"360\" y=\"442\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.47\"/><rect x=\"386\" y=\"442\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.6\"/><rect x=\"412\" y=\"442\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.73\"/><rect x=\"485\" y=\"443\" width=\"109\" height=\"109\" fill=\"#1d2747\"/><rect x=\"481\" y=\"436\" width=\"117\" height=\"9\" rx=\"3\" fill=\"#c9d6ea\" opacity=\"0.55\"/><rect x=\"497\" y=\"463\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.6499999999999999\"/><rect x=\"523\" y=\"463\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.78\"/><rect x=\"549\" y=\"463\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.41\"/><rect x=\"497\" y=\"491\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.54\"/><rect x=\"523\" y=\"491\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.6699999999999999\"/><rect x=\"549\" y=\"491\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.3\"/><rect x=\"622\" y=\"402\" width=\"138\" height=\"150\" fill=\"#1d2747\"/><rect x=\"618\" y=\"395\" width=\"146\" height=\"9\" rx=\"3\" fill=\"#c9d6ea\" opacity=\"0.55\"/><rect x=\"634\" y=\"422\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.72\"/><rect x=\"660\" y=\"422\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.35\"/><rect x=\"686\" y=\"422\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.48\"/><rect x=\"634\" y=\"450\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.61\"/><rect x=\"660\" y=\"450\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.74\"/><rect x=\"686\" y=\"450\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.37\"/><rect x=\"713\" y=\"451\" width=\"123\" height=\"101\" fill=\"#1d2747\"/><rect x=\"709\" y=\"444\" width=\"131\" height=\"9\" rx=\"3\" fill=\"#c9d6ea\" opacity=\"0.55\"/><rect x=\"725\" y=\"471\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.79\"/><rect x=\"751\" y=\"471\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.42\"/><rect x=\"777\" y=\"471\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.55\"/><rect x=\"725\" y=\"499\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.6799999999999999\"/><rect x=\"751\" y=\"499\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.31\"/><rect x=\"777\" y=\"499\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.44\"/><rect x=\"850\" y=\"410\" width=\"108\" height=\"142\" fill=\"#1d2747\"/><rect x=\"846\" y=\"403\" width=\"116\" height=\"9\" rx=\"3\" fill=\"#c9d6ea\" opacity=\"0.55\"/><rect x=\"862\" y=\"430\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.36\"/><rect x=\"888\" y=\"430\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.49\"/><rect x=\"914\" y=\"430\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.62\"/><rect x=\"862\" y=\"458\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.75\"/><rect x=\"888\" y=\"458\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.38\"/><rect x=\"914\" y=\"458\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.51\"/><rect x=\"987\" y=\"459\" width=\"137\" height=\"93\" fill=\"#1d2747\"/><rect x=\"983\" y=\"452\" width=\"145\" height=\"9\" rx=\"3\" fill=\"#c9d6ea\" opacity=\"0.55\"/><rect x=\"999\" y=\"479\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.43\"/><rect x=\"1025\" y=\"479\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.56\"/><rect x=\"1051\" y=\"479\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.69\"/><rect x=\"999\" y=\"507\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.32\"/><rect x=\"1025\" y=\"507\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.44999999999999996\"/><rect x=\"1051\" y=\"507\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.5800000000000001\"/><rect x=\"1124\" y=\"418\" width=\"122\" height=\"134\" fill=\"#1d2747\"/><rect x=\"1120\" y=\"411\" width=\"130\" height=\"9\" rx=\"3\" fill=\"#c9d6ea\" opacity=\"0.55\"/><rect x=\"1136\" y=\"438\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.5\"/><rect x=\"1162\" y=\"438\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.63\"/><rect x=\"1188\" y=\"438\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.76\"/><rect x=\"1136\" y=\"466\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.39\"/><rect x=\"1162\" y=\"466\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.52\"/><rect x=\"1188\" y=\"466\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.6499999999999999\"/><rect x=\"1261\" y=\"467\" width=\"107\" height=\"85\" fill=\"#1d2747\"/><rect x=\"1257\" y=\"460\" width=\"115\" height=\"9\" rx=\"3\" fill=\"#c9d6ea\" opacity=\"0.55\"/><rect x=\"1273\" y=\"487\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.5700000000000001\"/><rect x=\"1299\" y=\"487\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.7\"/><rect x=\"1325\" y=\"487\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.32999999999999996\"/><rect x=\"1273\" y=\"515\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.45999999999999996\"/><rect x=\"1299\" y=\"515\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.59\"/><rect x=\"1325\" y=\"515\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.72\"/><rect x=\"1398\" y=\"426\" width=\"136\" height=\"126\" fill=\"#1d2747\"/><rect x=\"1394\" y=\"419\" width=\"144\" height=\"9\" rx=\"3\" fill=\"#c9d6ea\" opacity=\"0.55\"/><rect x=\"1410\" y=\"446\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.64\"/><rect x=\"1436\" y=\"446\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.77\"/><rect x=\"1462\" y=\"446\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.4\"/><rect x=\"1410\" y=\"474\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.53\"/><rect x=\"1436\" y=\"474\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.6599999999999999\"/><rect x=\"1462\" y=\"474\" width=\"10\" height=\"13\" fill=\"#ffcf8a\" opacity=\"0.79\"/>\n    <rect x=\"980\" y=\"392\" width=\"34\" height=\"156\" fill=\"#182142\"/><rect x=\"972\" y=\"384\" width=\"50\" height=\"12\" rx=\"3\" fill=\"#c9d6ea\" opacity=\"0.5\"/><circle cx=\"997\" cy=\"420\" r=\"10\" fill=\"#ffd98a\" opacity=\"0.85\"/><circle cx=\"997\" cy=\"420\" r=\"3\" fill=\"#182142\"/>\n    <rect x=\"-200\" y=\"544\" width=\"1680\" height=\"10\" fill=\"#0f1730\"/>",
+      "parallax": 0.2,
+      "z": -90
+    },
+    {
+      "id": "floor",
+      "art": "<rect x=\"-400\" y=\"606\" width=\"2100\" height=\"150\" fill=\"#262c3c\"/><rect x=\"-400\" y=\"596\" width=\"2100\" height=\"10\" fill=\"#d8a93a\"/><rect x=\"-400\" y=\"606\" width=\"2100\" height=\"4\" fill=\"#8a6b1e\"/><line x1=\"-400\" y1=\"636\" x2=\"1700\" y2=\"636\" stroke=\"#323a4c\" stroke-width=\"2.5\"/><line x1=\"-400\" y1=\"668\" x2=\"1700\" y2=\"668\" stroke=\"#323a4c\" stroke-width=\"2.5\"/><line x1=\"-20\" y1=\"610\" x2=\"-44\" y2=\"730\" stroke=\"#323a4c\" stroke-width=\"2.5\"/><line x1=\"96\" y1=\"610\" x2=\"72\" y2=\"730\" stroke=\"#323a4c\" stroke-width=\"2.5\"/><line x1=\"212\" y1=\"610\" x2=\"188\" y2=\"730\" stroke=\"#323a4c\" stroke-width=\"2.5\"/><line x1=\"328\" y1=\"610\" x2=\"304\" y2=\"730\" stroke=\"#323a4c\" stroke-width=\"2.5\"/><line x1=\"444\" y1=\"610\" x2=\"420\" y2=\"730\" stroke=\"#323a4c\" stroke-width=\"2.5\"/><line x1=\"560\" y1=\"610\" x2=\"536\" y2=\"730\" stroke=\"#323a4c\" stroke-width=\"2.5\"/><line x1=\"676\" y1=\"610\" x2=\"652\" y2=\"730\" stroke=\"#323a4c\" stroke-width=\"2.5\"/><line x1=\"792\" y1=\"610\" x2=\"768\" y2=\"730\" stroke=\"#323a4c\" stroke-width=\"2.5\"/><line x1=\"908\" y1=\"610\" x2=\"884\" y2=\"730\" stroke=\"#323a4c\" stroke-width=\"2.5\"/><line x1=\"1024\" y1=\"610\" x2=\"1000\" y2=\"730\" stroke=\"#323a4c\" stroke-width=\"2.5\"/><line x1=\"1140\" y1=\"610\" x2=\"1116\" y2=\"730\" stroke=\"#323a4c\" stroke-width=\"2.5\"/><line x1=\"1256\" y1=\"610\" x2=\"1232\" y2=\"730\" stroke=\"#323a4c\" stroke-width=\"2.5\"/><line x1=\"1372\" y1=\"610\" x2=\"1348\" y2=\"730\" stroke=\"#323a4c\" stroke-width=\"2.5\"/>",
+      "parallax": 1,
+      "z": -60
+    },
+    {
+      "id": "canopy",
+      "art": "\n  <g stroke=\"#0f1622\" stroke-width=\"4\" stroke-linejoin=\"round\">\n    <path d=\"M-200 -10 H1480 V74 C 1300 96 1100 84 900 92 C 700 100 500 88 300 96 C 100 104 -50 92 -200 100 Z\" fill=\"#1b2333\"/>\n    <line x1=\"-200\" y1=\"74\" x2=\"1480\" y2=\"74\" stroke=\"#2c3a50\" stroke-width=\"5\"/>\n    <rect x=\"248\" y=\"90\" width=\"18\" height=\"516\" fill=\"#232d40\"/>\n    <rect x=\"1060\" y=\"90\" width=\"18\" height=\"516\" fill=\"#232d40\"/>\n    <rect x=\"238\" y=\"120\" width=\"38\" height=\"10\" rx=\"3\" fill=\"#2c3a50\"/>\n    <rect x=\"1050\" y=\"120\" width=\"38\" height=\"10\" rx=\"3\" fill=\"#2c3a50\"/>\n  </g>\n  <g>\n    <line x1=\"650\" y1=\"90\" x2=\"650\" y2=\"128\" stroke=\"#0f1622\" stroke-width=\"4\"/>\n    <circle cx=\"650\" cy=\"164\" r=\"104\" fill=\"#ffcf8a\" opacity=\"0.13\"/>\n    <path d=\"M622 128 H678 L665 156 H635 Z\" fill=\"#26313b\" stroke=\"#0f1622\" stroke-width=\"3\"/>\n    <ellipse cx=\"650\" cy=\"159\" rx=\"13\" ry=\"7\" fill=\"#ffe2a0\"/>\n  </g>\n  <g>\n    <rect x=\"332\" y=\"112\" width=\"230\" height=\"54\" rx=\"8\" fill=\"#16263c\" stroke=\"#241f2e\" stroke-width=\"4\"/>\n    <rect x=\"346\" y=\"126\" width=\"120\" height=\"10\" rx=\"5\" fill=\"#efe3c8\" opacity=\"0.9\"/>\n    <rect x=\"346\" y=\"144\" width=\"80\" height=\"8\" rx=\"4\" fill=\"#efe3c8\" opacity=\"0.6\"/>\n    <circle cx=\"528\" cy=\"139\" r=\"16\" fill=\"#d8a93a\" stroke=\"#241f2e\" stroke-width=\"3\"/>\n  </g>",
+      "parallax": 1,
+      "z": -30
+    },
+    {
+      "id": "trackbed",
+      "art": "\n        <rect x=\"-400\" y=\"536\" width=\"2100\" height=\"60\" fill=\"#151b2a\"/>\n        <rect x=\"-160\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"-118\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"-76\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"-34\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"8\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"50\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"92\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"134\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"176\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"218\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"260\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"302\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"344\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"386\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"428\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"470\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"512\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"554\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"596\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"638\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"680\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"722\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"764\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"806\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"848\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"890\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"932\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"974\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"1016\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"1058\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"1100\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"1142\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"1184\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"1226\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"1268\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"1310\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"1352\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"1394\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"1436\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"1478\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"1520\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"1562\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"1604\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/><rect x=\"1646\" y=\"558\" width=\"20\" height=\"28\" rx=\"3\" fill=\"#222a3c\"/>\n        <line x1=\"-400\" y1=\"588\" x2=\"1700\" y2=\"588\" stroke=\"#5a667c\" stroke-width=\"5\"/>\n        <line x1=\"-400\" y1=\"580\" x2=\"1700\" y2=\"580\" stroke=\"#3c465a\" stroke-width=\"3\"/>\n      ",
+      "parallax": 1,
+      "z": 0.2
+    }
+  ],
+  "actors": [
+    {
+      "id": "theo",
+      "character": "theo",
+      "x": -507,
+      "y": 606,
+      "scale": 0.8,
+      "flip": false,
+      "z": 2
+    },
+    {
+      "id": "elena",
+      "character": "elena",
+      "x": -499,
+      "y": 606,
+      "scale": 0.82,
+      "flip": false,
+      "z": 2
+    },
+    {
+      "id": "train",
+      "character": "train",
+      "x": -1532,
+      "y": 588,
+      "scale": 1,
+      "flip": false,
+      "z": 1,
+      "holds": 0
+    }
+  ],
+  "props": [
+    {
+      "id": "photo",
+      "art": "\n<g stroke=\"#241f2e\" stroke-width=\"3\" stroke-linejoin=\"round\" transform=\"translate(0,-46)\">\n  <rect x=\"-34\" y=\"-44\" width=\"68\" height=\"88\" rx=\"3\" fill=\"#efe3c8\"/>\n  <rect x=\"-28\" y=\"-38\" width=\"56\" height=\"76\" fill=\"#b8a27c\"/>\n  <path d=\"M-26 38 C-26 20 -12 13 0 13 C12 13 26 20 26 38 Z\" fill=\"#6f5b44\"/>\n  <circle cx=\"0\" cy=\"-8\" r=\"15\" fill=\"#e8d2ae\"/>\n  <path d=\"M-17 -14 C-16 -31 16 -31 17 -14 Z\" fill=\"#5a4632\"/>\n  <rect x=\"-22\" y=\"-18\" width=\"44\" height=\"7\" rx=\"3\" fill=\"#4a3828\"/>\n  <circle cx=\"-6\" cy=\"-8\" r=\"2\" fill=\"#2a2233\" stroke=\"none\"/>\n  <circle cx=\"6\" cy=\"-8\" r=\"2\" fill=\"#2a2233\" stroke=\"none\"/>\n  <path d=\"M-6 2 Q0 7 6 2\" fill=\"none\" stroke=\"#4a3828\" stroke-width=\"2.4\" stroke-linecap=\"round\"/>\n  <path d=\"M-34 -44 h14 M-34 -44 v14 M34 -44 h-14 M34 -44 v14 M-34 44 h14 M-34 44 v-14 M34 44 h-14 M34 44 v-14\" stroke=\"#8a6a44\" stroke-width=\"2.5\"/>\n</g>",
+      "x": -499,
+      "y": 562,
+      "z": 4
+    }
+  ],
+  "tracks": {
+    "actors.theo.opacity": [
+      [
+        0,
+        0
+      ],
+      [
+        0.649,
+        0
+      ],
+      [
+        0.65,
+        1
+      ]
+    ],
+    "actors.elena.opacity": [
+      [
+        0,
+        0
+      ],
+      [
+        0.349,
+        0
+      ],
+      [
+        0.35,
+        1
+      ],
+      [
+        13.413,
+        1,
+        "linear"
+      ],
+      [
+        13.613,
+        0,
+        "linear"
+      ]
+    ],
+    "actors.train.opacity": [
+      [
+        0,
+        0
+      ],
+      [
+        2.65,
+        0,
+        "linear"
+      ],
+      [
+        2.651,
+        1,
+        "linear"
+      ],
+      [
+        21.995,
+        1,
+        "linear"
+      ],
+      [
+        21.996,
+        0,
+        "linear"
+      ]
+    ]
+  },
+  "lighting": {
+    "ambient": {
+      "color": "#16204e",
+      "opacity": 0.36
+    },
+    "lights": [
+      {
+        "id": "lamp",
+        "type": "point",
+        "x": 650,
+        "y": 160,
+        "radius": 470,
+        "glow": 0.4,
+        "color": "#ffd18a"
+      }
+    ],
+    "vignette": {
+      "color": "#000",
+      "opacity": 0.42
+    }
+  },
+  "script": [
+    {
+      "at": 0,
+      "actor": "theo",
+      "action": "play",
+      "clip": "idle",
+      "loop": true,
+      "layer": -1,
+      "fadeIn": 0
+    },
+    {
+      "at": 0,
+      "actor": "theo",
+      "action": "pose",
+      "control": "emotion",
+      "value": "calm",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "actor": "theo",
+      "action": "pose",
+      "control": "view",
+      "value": "profile",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "actor": "elena",
+      "action": "play",
+      "clip": "idle",
+      "loop": true,
+      "layer": -1,
+      "fadeIn": 0
+    },
+    {
+      "at": 0,
+      "actor": "elena",
+      "action": "pose",
+      "control": "emotion",
+      "value": "nervous",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "actor": "elena",
+      "action": "pose",
+      "control": "view",
+      "value": "profile",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "action": "light",
+      "channel": "lighting.grade.color",
+      "value": "#ff6f6f",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "action": "light",
+      "channel": "lighting.grade.opacity",
+      "value": 0.3,
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "action": "light",
+      "channel": "lighting.ambient.color",
+      "value": "#4a3a8a",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "action": "light",
+      "channel": "lighting.ambient.opacity",
+      "value": 0.25,
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "action": "grab",
+      "actor": "elena",
+      "prop": "photo",
+      "anchor": "hand"
+    },
+    {
+      "at": 0,
+      "action": "camera",
+      "frame": [
+        "theo",
+        "elena"
+      ],
+      "padding": 260,
+      "minZoom": 1,
+      "maxZoom": 1.15,
+      "blend": 1.2,
+      "band": [
+        132,
+        636
+      ]
+    },
+    {
+      "at": 0.17,
+      "actor": "elena",
+      "action": "set",
+      "channel": "rotation",
+      "value": -3,
+      "duration": 0.18,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 0.35,
+      "actor": "elena",
+      "action": "lookAt",
+      "target": null
+    },
+    {
+      "at": 0.35,
+      "actor": "elena",
+      "action": "pose",
+      "control": "head",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 0.35,
+      "actor": "elena",
+      "action": "walkTo",
+      "x": 600,
+      "duration": 4.966,
+      "clip": "walk"
+    },
+    {
+      "at": 0.35,
+      "actor": "elena",
+      "action": "set",
+      "channel": "rotation",
+      "value": 5,
+      "duration": 0.25,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 0.47,
+      "actor": "theo",
+      "action": "set",
+      "channel": "rotation",
+      "value": -3,
+      "duration": 0.18,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 0.65,
+      "actor": "theo",
+      "action": "lookAt",
+      "target": null
+    },
+    {
+      "at": 0.65,
+      "actor": "theo",
+      "action": "pose",
+      "control": "head",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 0.65,
+      "actor": "theo",
+      "action": "walkTo",
+      "x": 430,
+      "duration": 4.336,
+      "clip": "walk"
+    },
+    {
+      "at": 0.65,
+      "actor": "theo",
+      "action": "set",
+      "channel": "rotation",
+      "value": 5,
+      "duration": 0.25,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 1.45,
+      "action": "camera",
+      "follow": "elena",
+      "offset": [
+        120,
+        -40
+      ],
+      "lag": 0.6,
+      "axes": "x",
+      "blend": 0.8
+    },
+    {
+      "at": 2.55,
+      "action": "camera",
+      "frame": [
+        "theo",
+        "elena"
+      ],
+      "padding": 260,
+      "minZoom": 1,
+      "maxZoom": 1.15,
+      "blend": 1.2,
+      "band": [
+        132,
+        636
+      ]
+    },
+    {
+      "at": 2.65,
+      "actor": "train",
+      "action": "walkTo",
+      "x": 830,
+      "duration": 3.2,
+      "clip": "drive",
+      "ease": [
+        0.357,
+        0.5,
+        0.714,
+        1
+      ]
+    },
+    {
+      "at": 3.93,
+      "action": "fx",
+      "type": "speedLines",
+      "x": 640,
+      "y": 330,
+      "scale": 1.4
+    },
+    {
+      "at": 4.986,
+      "actor": "theo",
+      "action": "set",
+      "channel": "rotation",
+      "value": -2.5,
+      "duration": 0.15,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.136,
+      "actor": "theo",
+      "action": "set",
+      "channel": "rotation",
+      "value": 0,
+      "duration": 0.3,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.316,
+      "actor": "elena",
+      "action": "set",
+      "channel": "rotation",
+      "value": -2.5,
+      "duration": 0.15,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.466,
+      "actor": "elena",
+      "action": "set",
+      "channel": "rotation",
+      "value": 0,
+      "duration": 0.3,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.48,
+      "action": "fx",
+      "type": "dust",
+      "x": 830,
+      "y": 588,
+      "scale": 1.4
+    },
+    {
+      "at": 5.55,
+      "actor": "train",
+      "action": "play",
+      "clip": "brake",
+      "loop": false,
+      "duration": 0.6,
+      "fadeIn": 0.08,
+      "fadeOut": 0.12,
+      "layer": 1
+    },
+    {
+      "at": 6.65,
+      "action": "camera",
+      "frame": [
+        "theo",
+        "elena"
+      ],
+      "on": "face",
+      "padding": 150,
+      "minZoom": 1,
+      "maxZoom": 2.4,
+      "blend": 1
+    },
+    {
+      "at": 6.67,
+      "actor": "elena",
+      "action": "set",
+      "channel": "rotation",
+      "value": -3,
+      "duration": 0.18,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 6.75,
+      "actor": "theo",
+      "action": "pose",
+      "control": "emotion",
+      "value": "happy",
+      "duration": 0.35
+    },
+    {
+      "at": 6.77,
+      "actor": "theo",
+      "action": "set",
+      "channel": "rotation",
+      "value": -3,
+      "duration": 0.18,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 6.85,
+      "actor": "elena",
+      "action": "pose",
+      "control": "emotion",
+      "value": "calm",
+      "duration": 0.35
+    },
+    {
+      "at": 6.85,
+      "actor": "elena",
+      "action": "lookAt",
+      "target": null
+    },
+    {
+      "at": 6.85,
+      "actor": "elena",
+      "action": "pose",
+      "control": "head",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 6.85,
+      "actor": "elena",
+      "action": "walkTo",
+      "x": 828,
+      "duration": 1.03,
+      "clip": "walk"
+    },
+    {
+      "at": 6.85,
+      "actor": "elena",
+      "action": "set",
+      "channel": "rotation",
+      "value": 5,
+      "duration": 0.25,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 6.95,
+      "actor": "theo",
+      "action": "lookAt",
+      "target": null
+    },
+    {
+      "at": 6.95,
+      "actor": "theo",
+      "action": "pose",
+      "control": "head",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 6.95,
+      "actor": "theo",
+      "action": "walkTo",
+      "x": 664,
+      "duration": 1.083,
+      "clip": "walk"
+    },
+    {
+      "at": 6.95,
+      "actor": "theo",
+      "action": "set",
+      "channel": "rotation",
+      "value": 5,
+      "duration": 0.25,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 7.88,
+      "actor": "elena",
+      "action": "set",
+      "channel": "rotation",
+      "value": -2.5,
+      "duration": 0.15,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 8.03,
+      "actor": "elena",
+      "action": "set",
+      "channel": "rotation",
+      "value": 0,
+      "duration": 0.3,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 8.033,
+      "actor": "theo",
+      "action": "set",
+      "channel": "rotation",
+      "value": -2.5,
+      "duration": 0.15,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 8.183,
+      "actor": "theo",
+      "action": "set",
+      "channel": "rotation",
+      "value": 0,
+      "duration": 0.3,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 8.976,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 9.096,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 9.228,
+      "actor": "elena",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": "closed",
+      "duration": 0
+    },
+    {
+      "at": 9.27,
+      "actor": "elena",
+      "action": "pose",
+      "control": "view",
+      "value": "q24",
+      "duration": 0
+    },
+    {
+      "at": 9.353,
+      "actor": "elena",
+      "action": "pose",
+      "control": "view",
+      "value": "half",
+      "duration": 0
+    },
+    {
+      "at": 9.353,
+      "actor": "elena",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 9.37,
+      "action": "camera",
+      "frame": [
+        "elena"
+      ],
+      "on": "face",
+      "padding": 110,
+      "minZoom": 1.6,
+      "maxZoom": 2.8,
+      "blend": 0.8
+    },
+    {
+      "at": 9.382,
+      "actor": "theo",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 9.437,
+      "actor": "elena",
+      "action": "pose",
+      "control": "view",
+      "value": "front",
+      "duration": 0
+    },
+    {
+      "at": 9.502,
+      "actor": "theo",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 9.52,
+      "action": "release",
+      "actor": "elena",
+      "prop": "photo"
+    },
+    {
+      "at": 9.52,
+      "action": "grab",
+      "actor": "elena",
+      "prop": "photo",
+      "anchor": "handB"
+    },
+    {
+      "at": 9.52,
+      "actor": "elena",
+      "action": "set",
+      "channel": "parts.handF.variant",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 9.52,
+      "actor": "elena",
+      "action": "set",
+      "channel": "parts.handB.variant",
+      "value": "grip",
+      "duration": 0
+    },
+    {
+      "at": 9.52,
+      "actor": "elena",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 9.603,
+      "actor": "elena",
+      "action": "pose",
+      "control": "view",
+      "value": "half",
+      "duration": 0
+    },
+    {
+      "at": 9.687,
+      "actor": "elena",
+      "action": "pose",
+      "control": "view",
+      "value": "q24",
+      "duration": 0
+    },
+    {
+      "at": 9.77,
+      "actor": "elena",
+      "action": "pose",
+      "control": "view",
+      "value": "profile",
+      "duration": 0
+    },
+    {
+      "at": 9.825,
+      "actor": "elena",
+      "action": "set",
+      "channel": "behaviors.blink.mix",
+      "value": 0,
+      "duration": 0
+    },
+    {
+      "at": 10.028,
+      "actor": "elena",
+      "action": "set",
+      "channel": "behaviors.blink.mix",
+      "value": 1,
+      "duration": 0
+    },
+    {
+      "at": 10.4,
+      "actor": "elena",
+      "action": "pose",
+      "control": "emotion",
+      "value": "happy",
+      "duration": 0.35
+    },
+    {
+      "at": 10.4,
+      "action": "camera",
+      "frame": [
+        "theo",
+        "elena"
+      ],
+      "on": "face",
+      "padding": 150,
+      "minZoom": 1,
+      "maxZoom": 2.4,
+      "blend": 1
+    },
+    {
+      "at": 11.18,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 11.18,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 11.18,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 11.18,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 11.18,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 11.18,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 11.18,
+      "actor": "elena",
+      "action": "play",
+      "clip": "sing",
+      "duration": 1.15,
+      "loop": true,
+      "fadeIn": 0.25,
+      "fadeOut": 0.3
+    },
+    {
+      "at": 11.55,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 11.58,
+      "actor": "theo",
+      "action": "pose",
+      "control": "emotion",
+      "value": "happy",
+      "duration": 0.35
+    },
+    {
+      "at": 11.67,
+      "actor": "elena",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 11.738,
+      "actor": "elena",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": "closed",
+      "duration": 0
+    },
+    {
+      "at": 11.78,
+      "actor": "elena",
+      "action": "pose",
+      "control": "view",
+      "value": "q24",
+      "duration": 0
+    },
+    {
+      "at": 11.85,
+      "actor": "elena",
+      "action": "set",
+      "channel": "rotation",
+      "value": -3,
+      "duration": 0.18,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 11.863,
+      "actor": "elena",
+      "action": "pose",
+      "control": "view",
+      "value": "half",
+      "duration": 0
+    },
+    {
+      "at": 11.863,
+      "actor": "elena",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 11.947,
+      "actor": "elena",
+      "action": "pose",
+      "control": "view",
+      "value": "front",
+      "duration": 0
+    },
+    {
+      "at": 12.03,
+      "action": "release",
+      "actor": "elena",
+      "prop": "photo"
+    },
+    {
+      "at": 12.03,
+      "action": "grab",
+      "actor": "elena",
+      "prop": "photo",
+      "anchor": "hand"
+    },
+    {
+      "at": 12.03,
+      "actor": "elena",
+      "action": "set",
+      "channel": "parts.handB.variant",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 12.03,
+      "actor": "elena",
+      "action": "set",
+      "channel": "parts.handF.variant",
+      "value": "grip",
+      "duration": 0
+    },
+    {
+      "at": 12.03,
+      "actor": "elena",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 12.03,
+      "actor": "elena",
+      "action": "lookAt",
+      "target": null
+    },
+    {
+      "at": 12.03,
+      "actor": "elena",
+      "action": "pose",
+      "control": "head",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 12.03,
+      "actor": "elena",
+      "action": "walkTo",
+      "x": 915,
+      "duration": 0.4,
+      "clip": "walk"
+    },
+    {
+      "at": 12.03,
+      "actor": "train",
+      "action": "play",
+      "clip": "open",
+      "loop": false,
+      "duration": 12.22,
+      "fadeIn": 0.05,
+      "fadeOut": 0,
+      "layer": 1
+    },
+    {
+      "at": 12.03,
+      "actor": "elena",
+      "action": "set",
+      "channel": "rotation",
+      "value": 5,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 12.058,
+      "actor": "theo",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": "closed",
+      "duration": 0
+    },
+    {
+      "at": 12.1,
+      "actor": "theo",
+      "action": "lookAt",
+      "target": "elena"
+    },
+    {
+      "at": 12.113,
+      "actor": "elena",
+      "action": "pose",
+      "control": "view",
+      "value": "half",
+      "duration": 0
+    },
+    {
+      "at": 12.162,
+      "actor": "elena",
+      "action": "set",
+      "channel": "behaviors.blink.mix",
+      "value": 0,
+      "duration": 0
+    },
+    {
+      "at": 12.183,
+      "actor": "theo",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 12.197,
+      "actor": "elena",
+      "action": "pose",
+      "control": "view",
+      "value": "q24",
+      "duration": 0
+    },
+    {
+      "at": 12.28,
+      "actor": "elena",
+      "action": "pose",
+      "control": "view",
+      "value": "profile",
+      "duration": 0
+    },
+    {
+      "at": 12.366,
+      "actor": "elena",
+      "action": "set",
+      "channel": "behaviors.blink.mix",
+      "value": 1,
+      "duration": 0
+    },
+    {
+      "at": 12.43,
+      "actor": "elena",
+      "action": "set",
+      "channel": "rotation",
+      "value": -2.5,
+      "duration": 0.15,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 12.58,
+      "actor": "elena",
+      "action": "set",
+      "channel": "rotation",
+      "value": 0,
+      "duration": 0.3,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 12.688,
+      "actor": "elena",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": "closed",
+      "duration": 0
+    },
+    {
+      "at": 12.73,
+      "actor": "elena",
+      "action": "pose",
+      "control": "view",
+      "value": "q50",
+      "duration": 0
+    },
+    {
+      "at": 12.813,
+      "actor": "elena",
+      "action": "pose",
+      "control": "view",
+      "value": "q64",
+      "duration": 0
+    },
+    {
+      "at": 12.813,
+      "actor": "elena",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 12.897,
+      "actor": "elena",
+      "action": "pose",
+      "control": "view",
+      "value": "q77",
+      "duration": 0
+    },
+    {
+      "at": 12.98,
+      "actor": "elena",
+      "action": "pose",
+      "control": "view",
+      "value": "side",
+      "duration": 0
+    },
+    {
+      "at": 13.05,
+      "action": "camera",
+      "frame": [
+        "theo",
+        "elena"
+      ],
+      "padding": 260,
+      "minZoom": 1,
+      "maxZoom": 1.15,
+      "blend": 1.2,
+      "band": [
+        132,
+        636
+      ]
+    },
+    {
+      "at": 13.063,
+      "actor": "elena",
+      "action": "pose",
+      "control": "view",
+      "value": "q112",
+      "duration": 0
+    },
+    {
+      "at": 13.147,
+      "actor": "elena",
+      "action": "pose",
+      "control": "view",
+      "value": "away",
+      "duration": 0
+    },
+    {
+      "at": 13.23,
+      "actor": "elena",
+      "action": "pose",
+      "control": "view",
+      "value": "q158",
+      "duration": 0
+    },
+    {
+      "at": 13.313,
+      "actor": "elena",
+      "action": "pose",
+      "control": "view",
+      "value": "back",
+      "duration": 0
+    },
+    {
+      "at": 13.313,
+      "actor": "elena",
+      "action": "pose",
+      "control": "head",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 13.313,
+      "actor": "elena",
+      "action": "set",
+      "channel": "scale",
+      "value": 0.738,
+      "duration": 0.3,
+      "ease": "easeIn"
+    },
+    {
+      "at": 13.623,
+      "actor": "elena",
+      "action": "set",
+      "channel": "scale",
+      "value": 0.82,
+      "duration": 0
+    },
+    {
+      "at": 13.623,
+      "actor": "elena",
+      "action": "pose",
+      "control": "view",
+      "value": "profile",
+      "duration": 0
+    },
+    {
+      "at": 13.623,
+      "actor": "elena",
+      "action": "pose",
+      "control": "head",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 13.663,
+      "actor": "train",
+      "action": "play",
+      "clip": "close",
+      "loop": false,
+      "duration": 10.587,
+      "fadeIn": 0.15,
+      "fadeOut": 0,
+      "layer": 1
+    },
+    {
+      "at": 14.566,
+      "actor": "theo",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 14.686,
+      "actor": "theo",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 15.87,
+      "actor": "train",
+      "action": "walkTo",
+      "x": 2930,
+      "duration": 6.125,
+      "clip": "drive",
+      "ease": [
+        0.286,
+        0,
+        0.643,
+        0.5
+      ]
+    },
+    {
+      "at": 17.09,
+      "actor": "theo",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 17.21,
+      "actor": "theo",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 17.72,
+      "action": "camera",
+      "frame": [
+        "theo"
+      ],
+      "padding": 140,
+      "minZoom": 1,
+      "maxZoom": 2.4,
+      "blend": 1.2,
+      "band": [
+        106,
+        491
+      ]
+    },
+    {
+      "at": 19.25,
+      "actor": "theo",
+      "action": "pose",
+      "control": "emotion",
+      "value": "sad",
+      "duration": 0.35
+    },
+    {
+      "at": 19.609,
+      "actor": "theo",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 19.729,
+      "actor": "theo",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 19.95,
+      "action": "camera",
+      "frame": [
+        "theo"
+      ],
+      "on": "face",
+      "padding": 110,
+      "minZoom": 1.6,
+      "maxZoom": 2.8,
+      "blend": 0.8
+    },
+    {
+      "at": 21.53,
+      "actor": "theo",
+      "action": "pose",
+      "control": "emotion",
+      "value": "calm",
+      "duration": 0.35
+    },
+    {
+      "at": 22.158,
+      "actor": "theo",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": "closed",
+      "duration": 0
+    },
+    {
+      "at": 22.2,
+      "actor": "theo",
+      "action": "pose",
+      "control": "view",
+      "value": "q24",
+      "duration": 0
+    },
+    {
+      "at": 22.25,
+      "action": "camera",
+      "frame": [
+        "theo",
+        "elena"
+      ],
+      "padding": 260,
+      "minZoom": 1,
+      "maxZoom": 1.15,
+      "blend": 1.2,
+      "band": [
+        132,
+        636
+      ]
+    },
+    {
+      "at": 22.283,
+      "actor": "theo",
+      "action": "pose",
+      "control": "view",
+      "value": "half",
+      "duration": 0
+    },
+    {
+      "at": 22.283,
+      "actor": "theo",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 22.367,
+      "actor": "theo",
+      "action": "pose",
+      "control": "view",
+      "value": "front",
+      "duration": 0
+    },
+    {
+      "at": 22.45,
+      "actor": "theo",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 22.47,
+      "actor": "theo",
+      "action": "set",
+      "channel": "rotation",
+      "value": 3,
+      "duration": 0.18,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 22.533,
+      "actor": "theo",
+      "action": "pose",
+      "control": "view",
+      "value": "half",
+      "duration": 0
+    },
+    {
+      "at": 22.617,
+      "actor": "theo",
+      "action": "pose",
+      "control": "view",
+      "value": "q24",
+      "duration": 0
+    },
+    {
+      "at": 22.65,
+      "actor": "theo",
+      "action": "lookAt",
+      "target": null
+    },
+    {
+      "at": 22.65,
+      "actor": "theo",
+      "action": "pose",
+      "control": "head",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 22.65,
+      "actor": "theo",
+      "action": "walkTo",
+      "x": 130,
+      "duration": 2.472,
+      "clip": "walk"
+    },
+    {
+      "at": 22.65,
+      "actor": "theo",
+      "action": "set",
+      "channel": "rotation",
+      "value": -5,
+      "duration": 0.25,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 22.7,
+      "actor": "theo",
+      "action": "pose",
+      "control": "view",
+      "value": "profile",
+      "duration": 0
+    },
+    {
+      "at": 24.25,
+      "actor": "theo",
+      "action": "set",
+      "channel": "rotation",
+      "value": 2.5,
+      "duration": 0.15,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 24.25,
+      "actor": "theo",
+      "action": "set",
+      "channel": "rotation",
+      "value": 0,
+      "duration": 0.3,
+      "ease": "sineInOut"
+    }
+  ]
+}
