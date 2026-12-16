@@ -75,7 +75,7 @@
       "id": "shadow",
       "type": "rigid",
       "bone": "ground",
-      "art": "<ellipse cx=\"0\" cy=\"-2\" rx=\"470\" ry=\"11\" fill=\"#000\" opacity=\"0.22\"/>"
+      "art": "<ellipse cx=\"0\" cy=\"-2\" rx=\"470\" ry=\"11\" fill=\"#101521\"/>"
     },
     {
       "id": "wheel1",

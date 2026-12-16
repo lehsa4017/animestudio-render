@@ -112,7 +112,7 @@ const trainDoc: ToonDoc = {
     { id: "doorA", parent: "body", from: [DOOR_L, DOOR_TOP], to: [DOOR_L + DOOR_W, DOOR_TOP] },
   ],
   parts: [
-    { id: "shadow", type: "rigid", bone: "ground", art: `<ellipse cx="0" cy="-2" rx="470" ry="11" fill="#000" opacity="0.22"/>` },
+    { id: "shadow", type: "rigid", bone: "ground", art: `<ellipse cx="0" cy="-2" rx="470" ry="11" fill="#101521"/>` },
     { id: "wheel1", type: "rigid", bone: "wheel1", art: trainWheel(-300) },
     { id: "wheel2", type: "rigid", bone: "wheel2", art: trainWheel(-190) },
     { id: "wheel3", type: "rigid", bone: "wheel3", art: trainWheel(190) },
@@ -274,6 +274,15 @@ const TICKET_ART = `
   <circle cx="29" cy="0" r="5" fill="none" stroke="#8a5a2b" stroke-width="2"/>
 </g>`;
 
+/** Solid colour of `fg` at `a` over `bg` — lets the art keep soft tints without `opacity` groups,
+ *  which resvg draws on a layer of their own (and the CLI guards with a canvas-sized pad: very slow). */
+const mix = (fg: string, bg: string, a: number) => {
+  const h = (c: string) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
+  const [r1, g1, b1] = h(fg), [r2, g2, b2] = h(bg);
+  const c = (x: number, y: number) => Math.round(x * a + y * (1 - a)).toString(16).padStart(2, "0");
+  return `#${c(r1, r2)}${c(g1, g2)}${c(b1, b2)}`;
+};
+
 // ════════════════════════════════════════════════════════════════════════════════════════════
 // SET 1 — the station hall (cold evening, warm lamps, old clock, wooden bench)
 // ════════════════════════════════════════════════════════════════════════════════════════════
@@ -282,7 +291,7 @@ function hallWindow(cx: number): string {
   const specks = [
     [cx - 52, 118], [cx + 24, 96], [cx - 18, 170], [cx + 58, 198], [cx - 60, 244], [cx + 10, 286], [cx + 64, 150],
   ]
-    .map(([x, y]) => `<circle cx="${x}" cy="${y}" r="${2 + ((x + y) % 2)}" fill="#e8f0ff" opacity="0.8"/>`)
+    .map(([x, y]) => `<circle cx="${x}" cy="${y}" r="${2 + ((x + y) % 2)}" fill="${mix("#e8f0ff", "#2a3d6e", 0.8)}"/>`)
     .join("");
   return `
   <path d="M${L} 340 V150 A91 91 0 0 1 ${R} 150 V340 Z" fill="#22335c" stroke="#6a7a86" stroke-width="10"/>
@@ -309,7 +318,7 @@ const hallClock = (cx: number, cy: number, r: number) => {
   <circle cx="${cx}" cy="${cy}" r="5" fill="#b23a3a" stroke="${INK}" stroke-width="2"/>`;
 };
 const hallLamp = (x: number) =>
-  `<g><line x1="${x}" y1="0" x2="${x}" y2="62" stroke="#17202a" stroke-width="4"/><circle cx="${x}" cy="98" r="112" fill="#ffcf8a" opacity="0.10"/><path d="M${x - 28} 62 H${x + 28} L${x + 15} 86 H${x - 15} Z" fill="#26313b" stroke="#17202a" stroke-width="3"/><ellipse cx="${x}" cy="89" rx="13" ry="7" fill="#ffe2a0"/></g>`;
+  `<g><line x1="${x}" y1="0" x2="${x}" y2="62" stroke="#17202a" stroke-width="4"/><circle cx="${x}" cy="98" r="112" fill="url(#hallLampGlow)"/><path d="M${x - 28} 62 H${x + 28} L${x + 15} 86 H${x - 15} Z" fill="#26313b" stroke="#17202a" stroke-width="3"/><ellipse cx="${x}" cy="89" rx="13" ry="7" fill="#ffe2a0"/></g>`;
 const hallBoard = (x: number, y: number) => {
   const rows = [
     ["#ffd98a", 44], ["#8ee08a", 56], ["#ffd98a", 38], ["#ff9d7a", 48],
@@ -323,7 +332,7 @@ const hallBench = (cx: number, seatH: number) => {
   const L = cx - 208, R = cx + 208;
   return `
   <g stroke="${INK}" stroke-width="4" stroke-linejoin="round">
-    <ellipse cx="${cx}" cy="${HALL_GROUND}" rx="236" ry="12" fill="#000" opacity="0.20" stroke="none"/>
+    <ellipse cx="${cx}" cy="${HALL_GROUND}" rx="236" ry="12" fill="#49413a" stroke="none"/>
     <rect x="${L + 22}" y="${seatY + 8}" width="14" height="${seatH - 8}" fill="#5a3f2c"/>
     <rect x="${R - 36}" y="${seatY + 8}" width="14" height="${seatH - 8}" fill="#5a3f2c"/>
     <rect x="${L + 8}" y="${seatY - 146}" width="${R - L - 16}" height="22" rx="8" fill="#a06f45"/>
@@ -349,6 +358,7 @@ const hallSet = {
       parallax: 0,
       z: -100,
       art: `
+        <defs><radialGradient id="hallLampGlow"><stop offset="0" stop-color="#ffcf8a" stop-opacity="0.20"/><stop offset="0.55" stop-color="#ffcf8a" stop-opacity="0.08"/><stop offset="1" stop-color="#ffcf8a" stop-opacity="0"/></radialGradient></defs>
         <rect x="-200" y="-100" width="1680" height="820" fill="#34434f"/>
         <rect x="-200" y="-100" width="1680" height="52" fill="#212b34"/>
         <rect x="-200" y="46" width="1680" height="8" fill="#4a5a66"/>
@@ -373,7 +383,7 @@ const hallSet = {
         <rect x="-400" y="${HALL_GROUND}" width="2100" height="5" fill="#3d352e"/>
         ${[24, 52, 88].map((d) => `<line x1="-400" y1="${HALL_GROUND + d}" x2="1700" y2="${HALL_GROUND + d}" stroke="#4b423b" stroke-width="2.5"/>`).join("")}
         ${Array.from({ length: 12 }, (_, i) => `<line x1="${-40 + i * 122}" y1="${HALL_GROUND + 4}" x2="${-64 + i * 122}" y2="${HALL_GROUND + 120}" stroke="#4b423b" stroke-width="2.5"/>`).join("")}
-        <rect x="-400" y="${HALL_GROUND - 12}" width="2100" height="14" fill="#000" opacity="0.16"/>
+        <rect x="-400" y="${HALL_GROUND - 12}" width="2100" height="14" fill="#4c443c"/>
       `,
     },
     { id: "bench", parallax: 1, z: -15, art: hallBench(660, 88) },
@@ -416,11 +426,11 @@ const platformSky = `
     </linearGradient>
   </defs>
   <rect x="-200" y="-100" width="1680" height="820" fill="url(#platSkyG)"/>
-  <circle cx="1064" cy="104" r="30" fill="#f4ecd8" opacity="0.92"/>
+  <circle cx="1064" cy="104" r="30" fill="#e3dccd"/>
   <circle cx="1078" cy="96" r="26" fill="#16224a"/>
   ${Array.from({ length: 46 }, (_, i) => {
     const x = ((i * 173) % 1640) - 180, y = ((i * 97) % 430) - 60;
-    return `<circle cx="${x}" cy="${y}" r="${1 + (i % 3)}" fill="#f2f6ff" opacity="${0.35 + ((i * 17) % 45) / 100}"/>`;
+    return `<circle cx="${x}" cy="${y}" r="${1 + (i % 3)}" fill="${mix("#f2f6ff", "#26315e", 0.35 + ((i * 17) % 45) / 100)}"/>`;
   }).join("")}
 `;
 const townSilhouette = () => {
@@ -431,17 +441,18 @@ const townSilhouette = () => {
     const w = 96 + ((i * 29) % 44);
     const wins = Array.from({ length: 6 }, (_, k) => {
       const wx = x + 12 + (k % 3) * 26, wy = y + 20 + Math.floor(k / 3) * 28;
-      return `<rect x="${wx}" y="${wy}" width="10" height="13" fill="#ffcf8a" opacity="${0.3 + ((i * 7 + k * 13) % 50) / 100}"/>`;
+      return `<rect x="${wx}" y="${wy}" width="10" height="13" fill="${mix("#ffcf8a", "#1d2747", 0.3 + ((i * 7 + k * 13) % 50) / 100)}"/>`;
     }).join("");
-    return `<rect x="${x}" y="${y}" width="${w}" height="${h + 6}" fill="#1d2747"/><rect x="${x - 4}" y="${y - 7}" width="${w + 8}" height="9" rx="3" fill="#c9d6ea" opacity="0.55"/>${wins}`;
+    return `<rect x="${x}" y="${y}" width="${w}" height="${h + 6}" fill="#1d2747"/><rect x="${x - 4}" y="${y - 7}" width="${w + 8}" height="9" rx="3" fill="#7a86a0"/>${wins}`;
   }).join("");
   return `
     <path d="M-200 548 V500 Q 120 452 420 492 T 900 486 T 1480 500 V548 Z" fill="#141d3a"/>
     ${buildings}
-    <rect x="980" y="392" width="34" height="156" fill="#182142"/><rect x="972" y="384" width="50" height="12" rx="3" fill="#c9d6ea" opacity="0.5"/><circle cx="997" cy="420" r="10" fill="#ffd98a" opacity="0.85"/><circle cx="997" cy="420" r="3" fill="#182142"/>
+    <rect x="980" y="392" width="34" height="156" fill="#182142"/><rect x="972" y="384" width="50" height="12" rx="3" fill="#717b96"/><circle cx="997" cy="420" r="10" fill="#dcbd7f"/><circle cx="997" cy="420" r="3" fill="#182142"/>
     <rect x="-200" y="544" width="1680" height="10" fill="#0f1730"/>`;
 };
 const canopyArt = `
+  <defs><radialGradient id="platLampGlow"><stop offset="0" stop-color="#ffcf8a" stop-opacity="0.24"/><stop offset="0.55" stop-color="#ffcf8a" stop-opacity="0.09"/><stop offset="1" stop-color="#ffcf8a" stop-opacity="0"/></radialGradient></defs>
   <g stroke="#0f1622" stroke-width="4" stroke-linejoin="round">
     <path d="M-200 -10 H1480 V74 C 1300 96 1100 84 900 92 C 700 100 500 88 300 96 C 100 104 -50 92 -200 100 Z" fill="#1b2333"/>
     <line x1="-200" y1="74" x2="1480" y2="74" stroke="#2c3a50" stroke-width="5"/>
@@ -452,14 +463,14 @@ const canopyArt = `
   </g>
   <g>
     <line x1="650" y1="90" x2="650" y2="128" stroke="#0f1622" stroke-width="4"/>
-    <circle cx="650" cy="164" r="104" fill="#ffcf8a" opacity="0.13"/>
+    <circle cx="650" cy="164" r="104" fill="url(#platLampGlow)"/>
     <path d="M622 128 H678 L665 156 H635 Z" fill="#26313b" stroke="#0f1622" stroke-width="3"/>
     <ellipse cx="650" cy="159" rx="13" ry="7" fill="#ffe2a0"/>
   </g>
   <g>
     <rect x="332" y="112" width="230" height="54" rx="8" fill="#16263c" stroke="${INK}" stroke-width="4"/>
-    <rect x="346" y="126" width="120" height="10" rx="5" fill="#efe3c8" opacity="0.9"/>
-    <rect x="346" y="144" width="80" height="8" rx="4" fill="#efe3c8" opacity="0.6"/>
+    <rect x="346" y="126" width="120" height="10" rx="5" fill="#d9d0ba"/>
+    <rect x="346" y="144" width="80" height="8" rx="4" fill="#989790"/>
     <circle cx="528" cy="139" r="16" fill="#d8a93a" stroke="${INK}" stroke-width="3"/>
   </g>`;
 

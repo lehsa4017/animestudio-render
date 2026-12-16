@@ -1,6 +1,6 @@
 # Beat-Coverage Ledger — "The Last Train Ticket"
 
-**Source narration:** `narration.txt` (19 lines, ~117 s)
+**Source narration:** `narration.txt` (19 lines, 117.29 s rendered)
 **Production:** `productions/the-last-train-ticket/`
 **Characters:** Theo (young man, `cartoonCharacter`, anime style), Elena (elderly woman, `cartoonCharacter`, anime style), Train (hand-written rig, FORMAT §2, `drive`/`brake`/`open`/`close` clips + `door` anchor), Station clock (hand-written scenery rig, `loop` clip, set fixture)
 **Locations:** Station hall (evening, warm lamps, bench, clock, departure board) and open platform (dusk, snowy town, canopy, rails)
@@ -77,4 +77,5 @@ QA stills rendered with `toon render` (SVG) are committed under `frames/`:
 - `check(staging, lines, kit, { strict: true })`: 0 issues.
 - `toon validate`: all 11 documents pass (4 characters, 6 scenes, 1 sequence).
 - `toon debug`: see `PRODUCTION-README.md` for the result.
-- Full sequence rendered with `toon video` (H.264, 1280×720, 24 fps, no audio).
+- Full sequence rendered with `toon video` (H.264, 1280×720, 24 fps, 2815 frames, 117.29 s, no audio stream).
+- `toon debug` after the final art change: not re-run on the full sequence (the change touched set colours only; the earlier run reported 29 `[info]` findings and no errors).

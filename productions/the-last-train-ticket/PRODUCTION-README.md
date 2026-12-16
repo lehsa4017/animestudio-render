@@ -7,7 +7,7 @@ then `toon validate`, `toon debug`, `toon render` and `toon video`.
 - **Slug:** `the-last-train-ticket`
 - **Output:** `output/the-last-train-ticket/final.mp4` (gitignored)
 - **Format:** 1280×720, 24 fps, H.264 MP4, no audio
-- **Length:** 116.68 s (1 min 56.7 s)
+- **Length:** 117.29 s (1 min 57.3 s; 2815 frames; sequence timing 116.68 s)
 - **Narration:** `narration.txt` — 19 lines, used only for word-level timing (no audio, no captions, no text overlays)
 - **Beat coverage:** `BEAT-LEDGER.md`
 - **Key frames:** `frames/*.svg` (rendered with `toon render`)
@@ -63,10 +63,26 @@ PATH=/path/to/ffmpeg/bin:$PATH ./node_modules/.bin/toon video \
 
 | Phase | Start (UTC) | End (UTC) | Wall time |
 |-------|-------------|-----------|-----------|
-| Production (authoring `build.ts`, `check`, `validate`, QA frames, fixes) | 2026-12-16 14:46 | 2026-12-16 16:31 | ≈ 1 h 45 min |
-| Final video render (`toon video`, 2801 frames, 2 workers) | 2026-12-16 16:31:24 | see below | see below |
+| Production (authoring `build.ts`, `check`, `validate`, QA frames, fixes) | 2026-12-16 14:46 | 2026-12-16 17:55:46 | ≈ 3 h 10 min |
+| Final video render (`toon video`, 2815 frames, 2 workers) | 2026-12-16 17:55:46 | 2026-12-16 18:59:04 | 63.3 min (3797.6 s) |
 
-- **Render time per finished video minute:** see below.
+- **Render time per finished video minute:** 32.4 min of wall time per minute of video
+  (3797.6 s for 117.29 s of video; 1349 ms per frame as reported by `toon video`).
+- **Note:** an earlier render attempt was stopped after 53 min because scene art with many `opacity`
+  shapes made resvg very slow. The art was changed to pre-blended solid colours and gradients
+  (same look), then the sequence was rendered once more from the start; the time above is that
+  final complete render. The render is CPU-bound on the 2 vCPUs of this VM.
+
+## Final MP4 Check (ffprobe)
+
+```
+stream 0: codec_name=h264, codec_type=video, width=1280, height=720, r_frame_rate=24/1, nb_frames=2815
+format:   duration=117.291667 s, size=23,133,779 bytes, bit_rate=1,577,863
+```
+
+- One stream only: no audio stream (silent video).
+- 8 frames extracted from the final MP4 at 5, 30, 60, 72, 80, 85, 100 and 115 s were viewed:
+  they match the key-frame renders for the hall, the clock close-up, the platform and the ending.
 
 ## Quality and Limitations
 
