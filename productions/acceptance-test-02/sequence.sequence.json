@@ -1,0 +1,29 @@
+{
+  "format": "toon-sequence",
+  "version": 1,
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "scenes": {
+    "street": "./street.scene.json",
+    "shelter": "./shelter.scene.json",
+    "apartment": "./apartment.scene.json"
+  },
+  "shots": [
+    {
+      "scene": "street",
+      "from": 0,
+      "duration": 10.5
+    },
+    {
+      "scene": "shelter",
+      "from": 0.25,
+      "duration": 35
+    },
+    {
+      "scene": "apartment",
+      "from": 0.25,
+      "duration": 26.57
+    }
+  ]
+}
