@@ -1,0 +1,71 @@
+{
+  "format": "toon",
+  "version": 1,
+  "name": "drawer",
+  "skeleton": [
+    {
+      "id": "root"
+    },
+    {
+      "id": "front",
+      "parent": "root",
+      "from": [
+        0,
+        26
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "hole",
+      "type": "rigid",
+      "bone": "root",
+      "art": "<rect x=\"-68\" y=\"0\" width=\"136\" height=\"54\" fill=\"#2b2723\"/><rect x=\"-68\" y=\"0\" width=\"136\" height=\"8\" fill=\"#181512\"/>"
+    },
+    {
+      "id": "front",
+      "type": "rigid",
+      "bone": "front",
+      "art": "<rect x=\"-72\" y=\"-4\" width=\"144\" height=\"56\" rx=\"3\" fill=\"#7b8c79\" stroke=\"#262230\" stroke-width=\"3\"/><rect x=\"-72\" y=\"-4\" width=\"144\" height=\"7\" fill=\"#8fa08c\"/><rect x=\"-16\" y=\"16\" width=\"32\" height=\"9\" rx=\"4\" fill=\"#e8dcc2\" stroke=\"#262230\" stroke-width=\"2.4\"/>"
+    }
+  ],
+  "anchors": {},
+  "controls": {},
+  "behaviors": [],
+  "clips": {
+    "open": {
+      "duration": 0.55,
+      "tracks": {
+        "bones.front.x": [
+          [
+            0,
+            0,
+            "sineInOut"
+          ],
+          [
+            0.55,
+            86,
+            "sineInOut"
+          ]
+        ]
+      }
+    },
+    "close": {
+      "duration": 0.5,
+      "tracks": {
+        "bones.front.x": [
+          [
+            0,
+            86,
+            "sineInOut"
+          ],
+          [
+            0.5,
+            0,
+            "sineInOut"
+          ]
+        ]
+      }
+    }
+  }
+}

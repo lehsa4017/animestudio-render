@@ -1,0 +1,647 @@
+{
+  "format": "toon-scene",
+  "version": 1,
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "duration": 9.82,
+  "clock": 509.72,
+  "background": "#2e3a52",
+  "characters": {
+    "miles": "./characters/miles.toon.json",
+    "clock": "./characters/clock.toon.json"
+  },
+  "camera": {
+    "x": 640,
+    "y": 360,
+    "zoom": 1,
+    "bounds": [
+      -150,
+      0,
+      1430,
+      720
+    ]
+  },
+  "layers": [
+    {
+      "id": "wall",
+      "art": "\n  <rect x=\"-200\" y=\"-80\" width=\"1700\" height=\"610\" fill=\"#d6c9b0\"/>\n  <rect x=\"-200\" y=\"-80\" width=\"1700\" height=\"54\" fill=\"#c3b497\"/>\n  <rect x=\"-200\" y=\"498\" width=\"1700\" height=\"26\" fill=\"#a3937a\"/>\n  <rect x=\"-200\" y=\"498\" width=\"1700\" height=\"5\" fill=\"#8c7c64\"/>\n  <!-- shelf with books and a plant -->\n  <g stroke=\"#262230\" stroke-width=\"2.4\" stroke-linejoin=\"round\">\n    <rect x=\"820\" y=\"196\" width=\"220\" height=\"12\" rx=\"3\" fill=\"#8a6a4a\"/>\n    <rect x=\"834\" y=\"150\" width=\"16\" height=\"46\" fill=\"#c8583a\"/><rect x=\"852\" y=\"158\" width=\"14\" height=\"38\" fill=\"#3f6fa8\"/>\n    <rect x=\"868\" y=\"146\" width=\"18\" height=\"50\" fill=\"#5f8a5a\"/><rect x=\"888\" y=\"160\" width=\"14\" height=\"36\" fill=\"#e8c07a\"/>\n    <polygon points=\"910,196 924,196 920,168 914,168\" fill=\"#c98a6a\"/>\n    <path d=\"M917 168 q-14 -18 -4 -30 q10 10 6 30 M917 168 q14 -14 8 -28 q-12 8 -8 28\" fill=\"#5f8a5a\" stroke=\"none\"/>\n    <rect x=\"944\" y=\"162\" width=\"24\" height=\"34\" rx=\"4\" fill=\"#4b5a69\"/><rect x=\"972\" y=\"154\" width=\"20\" height=\"42\" rx=\"4\" fill=\"#8a3f55\"/>\n    <rect x=\"996\" y=\"166\" width=\"30\" height=\"30\" rx=\"4\" fill=\"#3f6b6b\"/>\n  </g>\n  <!-- framed print -->\n  <g stroke=\"#262230\" stroke-width=\"3\">\n    <rect x=\"862\" y=\"300\" width=\"136\" height=\"104\" rx=\"3\" fill=\"#f1e8d4\"/>\n    <rect x=\"876\" y=\"314\" width=\"108\" height=\"76\" fill=\"#2f7f7a\" stroke=\"none\"/>\n    <circle cx=\"930\" cy=\"340\" r=\"16\" fill=\"#e8c07a\" stroke=\"none\"/>\n    <path d=\"M876 378 q26 -22 52 0 t56 -6 v18 h-108 Z\" fill=\"#1f5a57\" stroke=\"none\"/>\n  </g>",
+      "parallax": 0,
+      "z": -100
+    },
+    {
+      "id": "windowNight",
+      "art": "\n  <defs><linearGradient id=\"roomNightSky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0d1738\"/><stop offset=\"0.7\" stop-color=\"#25356b\"/><stop offset=\"1\" stop-color=\"#4a4a86\"/></linearGradient></defs>\n  <rect x=\"112\" y=\"132\" width=\"216\" height=\"196\" fill=\"url(#roomNightSky)\"/>\n  <circle cx=\"272\" cy=\"178\" r=\"18\" fill=\"#f4ecc8\"/><circle cx=\"282\" cy=\"170\" r=\"16\" fill=\"#16224a\"/>\n  <circle cx=\"124\" cy=\"142\" r=\"1\" fill=\"#e8f0ff\"/><circle cx=\"171\" cy=\"173\" r=\"2\" fill=\"#e8f0ff\"/><circle cx=\"218\" cy=\"204\" r=\"1\" fill=\"#e8f0ff\"/><circle cx=\"265\" cy=\"145\" r=\"2\" fill=\"#e8f0ff\"/><circle cx=\"312\" cy=\"176\" r=\"1\" fill=\"#e8f0ff\"/><circle cx=\"169\" cy=\"207\" r=\"2\" fill=\"#e8f0ff\"/><circle cx=\"216\" cy=\"148\" r=\"1\" fill=\"#e8f0ff\"/><circle cx=\"263\" cy=\"179\" r=\"2\" fill=\"#e8f0ff\"/><circle cx=\"310\" cy=\"210\" r=\"1\" fill=\"#e8f0ff\"/><circle cx=\"167\" cy=\"151\" r=\"2\" fill=\"#e8f0ff\"/><circle cx=\"214\" cy=\"182\" r=\"1\" fill=\"#e8f0ff\"/><circle cx=\"261\" cy=\"213\" r=\"2\" fill=\"#e8f0ff\"/><circle cx=\"308\" cy=\"154\" r=\"1\" fill=\"#e8f0ff\"/><circle cx=\"165\" cy=\"185\" r=\"2\" fill=\"#e8f0ff\"/><circle cx=\"212\" cy=\"216\" r=\"1\" fill=\"#e8f0ff\"/><circle cx=\"259\" cy=\"157\" r=\"2\" fill=\"#e8f0ff\"/>\n  <rect x=\"112\" y=\"262\" width=\"26\" height=\"66\" fill=\"#141d3a\"/><rect x=\"140\" y=\"275\" width=\"26\" height=\"66\" fill=\"#141d3a\"/><rect x=\"168\" y=\"262\" width=\"26\" height=\"66\" fill=\"#141d3a\"/><rect x=\"196\" y=\"275\" width=\"26\" height=\"66\" fill=\"#141d3a\"/><rect x=\"224\" y=\"262\" width=\"26\" height=\"66\" fill=\"#141d3a\"/><rect x=\"252\" y=\"275\" width=\"26\" height=\"66\" fill=\"#141d3a\"/><rect x=\"280\" y=\"262\" width=\"26\" height=\"66\" fill=\"#141d3a\"/><rect x=\"308\" y=\"275\" width=\"26\" height=\"66\" fill=\"#141d3a\"/>\n  <rect x=\"118\" y=\"272\" width=\"6\" height=\"8\" fill=\"#ffcf8a\"/><rect x=\"169\" y=\"309\" width=\"6\" height=\"8\" fill=\"#ffcf8a\"/><rect x=\"220\" y=\"306\" width=\"6\" height=\"8\" fill=\"#ffcf8a\"/><rect x=\"271\" y=\"303\" width=\"6\" height=\"8\" fill=\"#ffcf8a\"/><rect x=\"122\" y=\"300\" width=\"6\" height=\"8\" fill=\"#ffcf8a\"/><rect x=\"173\" y=\"297\" width=\"6\" height=\"8\" fill=\"#ffcf8a\"/><rect x=\"224\" y=\"294\" width=\"6\" height=\"8\" fill=\"#ffcf8a\"/><rect x=\"275\" y=\"291\" width=\"6\" height=\"8\" fill=\"#ffcf8a\"/><rect x=\"126\" y=\"288\" width=\"6\" height=\"8\" fill=\"#ffcf8a\"/>",
+      "parallax": 0,
+      "z": -99
+    },
+    {
+      "id": "windowDay",
+      "art": "\n  <defs><linearGradient id=\"roomDaySky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#8ec8ee\"/><stop offset=\"1\" stop-color=\"#e6f3fb\"/></linearGradient></defs>\n  <rect x=\"112\" y=\"132\" width=\"216\" height=\"196\" fill=\"url(#roomDaySky)\"/>\n  <circle cx=\"286\" cy=\"168\" r=\"20\" fill=\"#ffe9a0\"/>\n  <g fill=\"#ffffff\"><ellipse cx=\"170\" cy=\"190\" rx=\"30\" ry=\"12\"/><ellipse cx=\"196\" cy=\"182\" rx=\"22\" ry=\"12\"/><ellipse cx=\"240\" cy=\"224\" rx=\"26\" ry=\"10\"/></g>\n  <rect x=\"112\" y=\"278\" width=\"30\" height=\"50\" fill=\"#9fb2c4\"/><rect x=\"144\" y=\"295\" width=\"30\" height=\"50\" fill=\"#9fb2c4\"/><rect x=\"176\" y=\"288\" width=\"30\" height=\"50\" fill=\"#9fb2c4\"/><rect x=\"208\" y=\"281\" width=\"30\" height=\"50\" fill=\"#9fb2c4\"/><rect x=\"240\" y=\"298\" width=\"30\" height=\"50\" fill=\"#9fb2c4\"/><rect x=\"272\" y=\"291\" width=\"30\" height=\"50\" fill=\"#9fb2c4\"/><rect x=\"304\" y=\"284\" width=\"30\" height=\"50\" fill=\"#9fb2c4\"/>",
+      "parallax": 0,
+      "z": -99
+    },
+    {
+      "id": "windowFrame",
+      "art": "\n  <g stroke=\"#262230\" stroke-width=\"3\" stroke-linejoin=\"round\">\n    <rect x=\"106\" y=\"126\" width=\"228\" height=\"208\" fill=\"none\" stroke=\"#efe6d2\" stroke-width=\"10\"/>\n    <rect x=\"106\" y=\"126\" width=\"228\" height=\"208\" fill=\"none\" stroke=\"#262230\" stroke-width=\"2.4\"/>\n    <line x1=\"220\" y1=\"130\" x2=\"220\" y2=\"330\" stroke=\"#efe6d2\" stroke-width=\"7\"/>\n    <line x1=\"110\" y1=\"230\" x2=\"330\" y2=\"230\" stroke=\"#efe6d2\" stroke-width=\"7\"/>\n    <rect x=\"90\" y=\"334\" width=\"260\" height=\"14\" rx=\"4\" fill=\"#efe6d2\"/>\n    <path d=\"M80 124 h44 v230 h-44 Z\" fill=\"#c98a6a\"/>\n    <path d=\"M316 124 h44 v230 h-44 Z\" fill=\"#c98a6a\"/>\n    <line x1=\"80\" y1=\"180\" x2=\"124\" y2=\"180\" stroke=\"#a86a50\" stroke-width=\"3\"/>\n    <line x1=\"316\" y1=\"200\" x2=\"360\" y2=\"200\" stroke=\"#a86a50\" stroke-width=\"3\"/>\n  </g>",
+      "parallax": 0,
+      "z": -98
+    },
+    {
+      "id": "floor",
+      "art": "\n  <rect x=\"-400\" y=\"522\" width=\"2100\" height=\"220\" fill=\"#a5754b\"/>\n  <rect x=\"-400\" y=\"522\" width=\"2100\" height=\"6\" fill=\"#7f5736\"/>\n  <line x1=\"-400\" y1=\"556\" x2=\"1700\" y2=\"556\" stroke=\"#8f6340\" stroke-width=\"2.4\"/><line x1=\"-400\" y1=\"598\" x2=\"1700\" y2=\"598\" stroke=\"#8f6340\" stroke-width=\"2.4\"/><line x1=\"-400\" y1=\"648\" x2=\"1700\" y2=\"648\" stroke=\"#8f6340\" stroke-width=\"2.4\"/><line x1=\"-400\" y1=\"704\" x2=\"1700\" y2=\"704\" stroke=\"#8f6340\" stroke-width=\"2.4\"/>\n  <line x1=\"-60\" y1=\"528\" x2=\"-96\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"56\" y1=\"528\" x2=\"20\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"172\" y1=\"528\" x2=\"136\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"288\" y1=\"528\" x2=\"252\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"404\" y1=\"528\" x2=\"368\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"520\" y1=\"528\" x2=\"484\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"636\" y1=\"528\" x2=\"600\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"752\" y1=\"528\" x2=\"716\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"868\" y1=\"528\" x2=\"832\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"984\" y1=\"528\" x2=\"948\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"1100\" y1=\"528\" x2=\"1064\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"1216\" y1=\"528\" x2=\"1180\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"1332\" y1=\"528\" x2=\"1296\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"1448\" y1=\"528\" x2=\"1412\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/>\n  <ellipse cx=\"660\" cy=\"672\" rx=\"430\" ry=\"36\" fill=\"#4c6b78\"/>\n  <ellipse cx=\"660\" cy=\"672\" rx=\"392\" ry=\"28\" fill=\"none\" stroke=\"#7fa3ae\" stroke-width=\"4\"/>",
+      "parallax": 1,
+      "z": -50
+    },
+    {
+      "id": "desk",
+      "art": "\n  <g stroke=\"#262230\" stroke-width=\"3\" stroke-linejoin=\"round\">\n    <ellipse cx=\"430\" cy=\"644\" rx=\"250\" ry=\"12\" fill=\"#6f5238\" stroke=\"none\"/>\n    <!-- chair -->\n    <rect x=\"536\" y=\"368\" width=\"18\" height=\"150\" rx=\"9\" fill=\"#5a6b7c\"/>\n    <rect x=\"552\" y=\"526\" width=\"86\" height=\"16\" rx=\"7\" fill=\"#4b5a69\"/>\n    <rect x=\"562\" y=\"540\" width=\"10\" height=\"104\" fill=\"#3f4c59\"/>\n    <rect x=\"622\" y=\"540\" width=\"10\" height=\"104\" fill=\"#3f4c59\"/>\n    <!-- desk -->\n    <rect x=\"264\" y=\"484\" width=\"12\" height=\"126\" fill=\"#5d3f2c\"/>\n    <rect x=\"612\" y=\"484\" width=\"12\" height=\"126\" fill=\"#5d3f2c\"/>\n    <rect x=\"286\" y=\"486\" width=\"340\" height=\"100\" fill=\"#6a452c\"/>\n    <rect x=\"304\" y=\"500\" width=\"120\" height=\"70\" rx=\"4\" fill=\"none\" stroke=\"#4f3320\" stroke-width=\"2.4\"/>\n    <rect x=\"344\" y=\"530\" width=\"40\" height=\"8\" rx=\"4\" fill=\"#c9a25c\" stroke=\"none\"/>\n    <rect x=\"440\" y=\"486\" width=\"180\" height=\"100\" fill=\"#63402a\"/>\n    <rect x=\"228\" y=\"466\" width=\"416\" height=\"18\" rx=\"4\" fill=\"#7a5336\"/>\n    <rect x=\"228\" y=\"466\" width=\"416\" height=\"5\" rx=\"2\" fill=\"#946a47\" stroke=\"none\"/>\n    <!-- laptop (screen on the left, facing Miles) -->\n    <polygon points=\"390,464 510,464 512,458 392,458\" fill=\"#343a45\"/>\n    <polygon points=\"392,458 402,458 388,356 372,356\" fill=\"#2b303b\"/>\n    <polygon points=\"374,360 386,360 398,452 392,456\" fill=\"#5fa8e0\" stroke=\"none\"/>\n    <circle cx=\"384\" cy=\"380\" r=\"3\" fill=\"#9fd4ff\" stroke=\"none\"/>\n    <polygon points=\"386,364 384,364 286,462 376,462\" fill=\"#806856\" stroke=\"none\"/>\n    <!-- desk lamp -->\n    <rect x=\"596\" y=\"452\" width=\"34\" height=\"12\" rx=\"4\" fill=\"#3a414c\"/>\n    <line x1=\"616\" y1=\"452\" x2=\"600\" y2=\"396\" stroke=\"#3a414c\" stroke-width=\"5\"/>\n    <line x1=\"600\" y1=\"396\" x2=\"548\" y2=\"382\" stroke=\"#3a414c\" stroke-width=\"5\"/>\n    <path d=\"M552 368 L520 372 L514 396 L544 402 Z\" fill=\"#c9a25c\"/>\n  </g>",
+      "parallax": 1,
+      "z": -12
+    }
+  ],
+  "actors": [
+    {
+      "id": "miles",
+      "character": "miles",
+      "x": 600,
+      "y": 648,
+      "scale": 0.72,
+      "flip": true,
+      "z": 2
+    },
+    {
+      "id": "wallClock",
+      "character": "clock",
+      "x": 1120,
+      "y": 168,
+      "scale": 1,
+      "flip": false,
+      "z": -92,
+      "holds": 0,
+      "twos": false
+    }
+  ],
+  "props": [
+    {
+      "id": "sheet",
+      "art": "<g stroke=\"#262230\" stroke-width=\"2.4\" stroke-linejoin=\"round\"><rect x=\"-52\" y=\"-128\" width=\"104\" height=\"128\" rx=\"4\" fill=\"#fbf8f0\"/><line x1=\"-40\" y1=\"-124\" x2=\"-40\" y2=\"-4\" stroke=\"#e0b8b0\" stroke-width=\"2\"/><text x=\"-32\" y=\"-112\" font-family=\"'DejaVu Sans', Arial, sans-serif\" font-size=\"11\" font-weight=\"bold\" fill=\"#7a8a9a\">TONIGHT</text><line x1=\"-44\" y1=\"-115\" x2=\"-42\" y2=\"-106\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-35\" y1=\"-115\" x2=\"-33\" y2=\"-106\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-26\" y1=\"-115\" x2=\"-24\" y2=\"-106\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-17\" y1=\"-115\" x2=\"-15\" y2=\"-106\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-8\" y1=\"-115\" x2=\"-6\" y2=\"-106\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"1\" y1=\"-115\" x2=\"3\" y2=\"-106\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"10\" y1=\"-115\" x2=\"12\" y2=\"-106\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"19\" y1=\"-115\" x2=\"21\" y2=\"-106\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"28\" y1=\"-115\" x2=\"30\" y2=\"-106\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"37\" y1=\"-115\" x2=\"39\" y2=\"-106\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-44\" y1=\"-100\" x2=\"-42\" y2=\"-91\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-35\" y1=\"-100\" x2=\"-33\" y2=\"-91\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-26\" y1=\"-100\" x2=\"-24\" y2=\"-91\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-17\" y1=\"-100\" x2=\"-15\" y2=\"-91\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-8\" y1=\"-100\" x2=\"-6\" y2=\"-91\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"1\" y1=\"-100\" x2=\"3\" y2=\"-91\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"10\" y1=\"-100\" x2=\"12\" y2=\"-91\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"19\" y1=\"-100\" x2=\"21\" y2=\"-91\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"28\" y1=\"-100\" x2=\"30\" y2=\"-91\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"37\" y1=\"-100\" x2=\"39\" y2=\"-91\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-44\" y1=\"-85\" x2=\"-42\" y2=\"-76\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-35\" y1=\"-85\" x2=\"-33\" y2=\"-76\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-26\" y1=\"-85\" x2=\"-24\" y2=\"-76\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-17\" y1=\"-85\" x2=\"-15\" y2=\"-76\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-8\" y1=\"-85\" x2=\"-6\" y2=\"-76\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"1\" y1=\"-85\" x2=\"3\" y2=\"-76\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"10\" y1=\"-85\" x2=\"12\" y2=\"-76\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"19\" y1=\"-85\" x2=\"21\" y2=\"-76\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"28\" y1=\"-85\" x2=\"30\" y2=\"-76\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"37\" y1=\"-85\" x2=\"39\" y2=\"-76\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-44\" y1=\"-70\" x2=\"-42\" y2=\"-61\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-35\" y1=\"-70\" x2=\"-33\" y2=\"-61\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-26\" y1=\"-70\" x2=\"-24\" y2=\"-61\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-17\" y1=\"-70\" x2=\"-15\" y2=\"-61\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-8\" y1=\"-70\" x2=\"-6\" y2=\"-61\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"1\" y1=\"-70\" x2=\"3\" y2=\"-61\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"10\" y1=\"-70\" x2=\"12\" y2=\"-61\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"19\" y1=\"-70\" x2=\"21\" y2=\"-61\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"28\" y1=\"-70\" x2=\"30\" y2=\"-61\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"37\" y1=\"-70\" x2=\"39\" y2=\"-61\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-44\" y1=\"-55\" x2=\"-42\" y2=\"-46\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-35\" y1=\"-55\" x2=\"-33\" y2=\"-46\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-26\" y1=\"-55\" x2=\"-24\" y2=\"-46\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-17\" y1=\"-55\" x2=\"-15\" y2=\"-46\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-8\" y1=\"-55\" x2=\"-6\" y2=\"-46\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"1\" y1=\"-55\" x2=\"3\" y2=\"-46\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"10\" y1=\"-55\" x2=\"12\" y2=\"-46\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"19\" y1=\"-55\" x2=\"21\" y2=\"-46\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"28\" y1=\"-55\" x2=\"30\" y2=\"-46\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"37\" y1=\"-55\" x2=\"39\" y2=\"-46\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-44\" y1=\"-40\" x2=\"-42\" y2=\"-31\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-35\" y1=\"-40\" x2=\"-33\" y2=\"-31\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-26\" y1=\"-40\" x2=\"-24\" y2=\"-31\" stroke=\"#2f3f55\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></g>",
+      "x": 488,
+      "y": 428,
+      "z": 3
+    },
+    {
+      "id": "phone",
+      "art": "<g stroke=\"#262230\" stroke-width=\"2.4\" stroke-linejoin=\"round\"><rect x=\"-15\" y=\"-28\" width=\"30\" height=\"56\" rx=\"6\" fill=\"#2c3440\"/><rect x=\"-11\" y=\"-23\" width=\"22\" height=\"44\" rx=\"3\" fill=\"#9fd4ff\"/><circle cx=\"0\" cy=\"24\" r=\"2\" fill=\"#5a6a7a\" stroke=\"none\"/></g>",
+      "back": "<g stroke=\"#262230\" stroke-width=\"2.4\" stroke-linejoin=\"round\"><rect x=\"-15\" y=\"-28\" width=\"30\" height=\"56\" rx=\"6\" fill=\"#3a4452\"/><circle cx=\"-6\" cy=\"-18\" r=\"3.4\" fill=\"#1c222c\" stroke=\"none\"/></g>",
+      "x": 574,
+      "y": 442,
+      "z": 3
+    },
+    {
+      "id": "cup1",
+      "art": "<g stroke=\"#262230\" stroke-width=\"2.4\" stroke-linejoin=\"round\"><path d=\"M-20 0 L-15 -52 L15 -52 L20 0 Z\" fill=\"#efe7d8\"/><rect x=\"-18\" y=\"-46\" width=\"36\" height=\"12\" fill=\"#b9854e\"/><path d=\"M-17 -34 h34 l-2 16 h-30 Z\" fill=\"#c8583a\" stroke=\"none\"/><ellipse cx=\"0\" cy=\"-52\" rx=\"15\" ry=\"5\" fill=\"#d9d0be\"/><ellipse cx=\"0\" cy=\"-52\" rx=\"10\" ry=\"3\" fill=\"#8a6440\" stroke=\"none\"/></g>",
+      "x": 626,
+      "y": 440,
+      "z": 3
+    }
+  ],
+  "tracks": {
+    "layers.windowNight.opacity": [
+      [
+        0,
+        1
+      ]
+    ],
+    "layers.windowDay.opacity": [
+      [
+        0,
+        0
+      ]
+    ],
+    "lights.lamp.intensity": [
+      [
+        0,
+        1
+      ]
+    ],
+    "lights.screen.intensity": [
+      [
+        0,
+        1
+      ]
+    ],
+    "lights.sun.intensity": [
+      [
+        0,
+        0
+      ]
+    ],
+    "lights.key.intensity": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  "lighting": {
+    "ambient": {
+      "color": "#1c1f4a",
+      "opacity": 0.12
+    },
+    "lights": [
+      {
+        "id": "lamp",
+        "type": "point",
+        "x": 536,
+        "y": 392,
+        "radius": 420,
+        "glow": 0.38,
+        "color": "#ffcf8a",
+        "flicker": {
+          "amount": 0.03
+        }
+      },
+      {
+        "id": "screen",
+        "type": "point",
+        "x": 380,
+        "y": 410,
+        "radius": 250,
+        "glow": 0.22,
+        "color": "#9fd4ff"
+      },
+      {
+        "id": "sun",
+        "type": "point",
+        "x": 220,
+        "y": 220,
+        "radius": 520,
+        "glow": 0.3,
+        "color": "#fff0b8"
+      },
+      {
+        "id": "key",
+        "type": "directional",
+        "angle": 120,
+        "glow": 0
+      }
+    ],
+    "vignette": {
+      "color": "#000",
+      "opacity": 0.3
+    }
+  },
+  "animation": {
+    "arcs": 1
+  },
+  "script": [
+    {
+      "at": 0,
+      "actor": "miles",
+      "action": "play",
+      "clip": "idle",
+      "loop": true,
+      "layer": -1,
+      "fadeIn": 0
+    },
+    {
+      "at": 0,
+      "actor": "miles",
+      "action": "pose",
+      "control": "emotion",
+      "value": "blank",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "actor": "miles",
+      "action": "pose",
+      "control": "view",
+      "value": "profile",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "actor": "wallClock",
+      "action": "play",
+      "clip": "loop",
+      "loop": true,
+      "fadeIn": 0
+    },
+    {
+      "at": 0,
+      "action": "light",
+      "channel": "lighting.grade.color",
+      "value": "#3a4aa0",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "action": "light",
+      "channel": "lighting.grade.opacity",
+      "value": 0.35,
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "action": "light",
+      "channel": "lighting.ambient.color",
+      "value": "#1c1f4a",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "action": "light",
+      "channel": "lighting.ambient.opacity",
+      "value": 0.55,
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "action": "camera",
+      "frame": [
+        "miles"
+      ],
+      "padding": 140,
+      "minZoom": 1,
+      "maxZoom": 2.4,
+      "blend": 1.2,
+      "band": [
+        198,
+        545
+      ]
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "y",
+      "value": 759,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.ground.y",
+      "value": -154.167,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.legF1.rotation",
+      "value": -85.3,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.legF2.rotation",
+      "value": 85.3,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "ik.footF.mix",
+      "value": 0,
+      "duration": 0.3
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.legB1.rotation",
+      "value": -85.3,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.legB2.rotation",
+      "value": 85.3,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "ik.footB.mix",
+      "value": 0,
+      "duration": 0.3
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.body.rotation",
+      "value": 4,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -3.28,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": -0.62,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -69.2,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 31.91,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": -3.28,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": 0.63,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -69.2,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -31.91,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 1.116,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 1.236,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 2.988,
+      "actor": "miles",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": "closed",
+      "duration": 0
+    },
+    {
+      "at": 3.03,
+      "actor": "miles",
+      "action": "lookAt",
+      "target": "sheet"
+    },
+    {
+      "at": 3.03,
+      "action": "camera",
+      "frame": [
+        "sheet"
+      ],
+      "padding": 110,
+      "minZoom": 1.6,
+      "maxZoom": 2.8,
+      "blend": 0.8
+    },
+    {
+      "at": 3.113,
+      "actor": "miles",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 3.706,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 3.826,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 4.03,
+      "action": "camera",
+      "frame": [
+        "miles"
+      ],
+      "on": "face",
+      "padding": 110,
+      "minZoom": 1.6,
+      "maxZoom": 2.8,
+      "blend": 0.8
+    },
+    {
+      "at": 5.185,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 5.305,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 6.668,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 6.788,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 7.76,
+      "action": "camera",
+      "frame": [
+        "miles"
+      ],
+      "padding": 140,
+      "minZoom": 1,
+      "maxZoom": 2.4,
+      "blend": 1.2,
+      "band": [
+        307,
+        681
+      ]
+    },
+    {
+      "at": 7.86,
+      "actor": "miles",
+      "action": "pose",
+      "control": "emotion",
+      "value": "surprised",
+      "duration": 0.35
+    },
+    {
+      "at": 8.138,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 8.258,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 8.71,
+      "actor": "miles",
+      "action": "pose",
+      "control": "emotion",
+      "value": "sad",
+      "duration": 0.35
+    },
+    {
+      "at": 9.612,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 9.732,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    }
+  ]
+}

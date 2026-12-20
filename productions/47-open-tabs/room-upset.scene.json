@@ -1,0 +1,5169 @@
+{
+  "format": "toon-scene",
+  "version": 1,
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "duration": 19.58,
+  "clock": 451.03,
+  "background": "#2e3a52",
+  "characters": {
+    "miles": "./characters/miles.toon.json",
+    "clock": "./characters/clock.toon.json"
+  },
+  "camera": {
+    "x": 640,
+    "y": 360,
+    "zoom": 1,
+    "bounds": [
+      -150,
+      0,
+      1430,
+      720
+    ]
+  },
+  "layers": [
+    {
+      "id": "wall",
+      "art": "\n  <rect x=\"-200\" y=\"-80\" width=\"1700\" height=\"610\" fill=\"#d6c9b0\"/>\n  <rect x=\"-200\" y=\"-80\" width=\"1700\" height=\"54\" fill=\"#c3b497\"/>\n  <rect x=\"-200\" y=\"498\" width=\"1700\" height=\"26\" fill=\"#a3937a\"/>\n  <rect x=\"-200\" y=\"498\" width=\"1700\" height=\"5\" fill=\"#8c7c64\"/>\n  <!-- shelf with books and a plant -->\n  <g stroke=\"#262230\" stroke-width=\"2.4\" stroke-linejoin=\"round\">\n    <rect x=\"820\" y=\"196\" width=\"220\" height=\"12\" rx=\"3\" fill=\"#8a6a4a\"/>\n    <rect x=\"834\" y=\"150\" width=\"16\" height=\"46\" fill=\"#c8583a\"/><rect x=\"852\" y=\"158\" width=\"14\" height=\"38\" fill=\"#3f6fa8\"/>\n    <rect x=\"868\" y=\"146\" width=\"18\" height=\"50\" fill=\"#5f8a5a\"/><rect x=\"888\" y=\"160\" width=\"14\" height=\"36\" fill=\"#e8c07a\"/>\n    <polygon points=\"910,196 924,196 920,168 914,168\" fill=\"#c98a6a\"/>\n    <path d=\"M917 168 q-14 -18 -4 -30 q10 10 6 30 M917 168 q14 -14 8 -28 q-12 8 -8 28\" fill=\"#5f8a5a\" stroke=\"none\"/>\n    <rect x=\"944\" y=\"162\" width=\"24\" height=\"34\" rx=\"4\" fill=\"#4b5a69\"/><rect x=\"972\" y=\"154\" width=\"20\" height=\"42\" rx=\"4\" fill=\"#8a3f55\"/>\n    <rect x=\"996\" y=\"166\" width=\"30\" height=\"30\" rx=\"4\" fill=\"#3f6b6b\"/>\n  </g>\n  <!-- framed print -->\n  <g stroke=\"#262230\" stroke-width=\"3\">\n    <rect x=\"862\" y=\"300\" width=\"136\" height=\"104\" rx=\"3\" fill=\"#f1e8d4\"/>\n    <rect x=\"876\" y=\"314\" width=\"108\" height=\"76\" fill=\"#2f7f7a\" stroke=\"none\"/>\n    <circle cx=\"930\" cy=\"340\" r=\"16\" fill=\"#e8c07a\" stroke=\"none\"/>\n    <path d=\"M876 378 q26 -22 52 0 t56 -6 v18 h-108 Z\" fill=\"#1f5a57\" stroke=\"none\"/>\n  </g>",
+      "parallax": 0,
+      "z": -100
+    },
+    {
+      "id": "windowNight",
+      "art": "\n  <defs><linearGradient id=\"roomNightSky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0d1738\"/><stop offset=\"0.7\" stop-color=\"#25356b\"/><stop offset=\"1\" stop-color=\"#4a4a86\"/></linearGradient></defs>\n  <rect x=\"112\" y=\"132\" width=\"216\" height=\"196\" fill=\"url(#roomNightSky)\"/>\n  <circle cx=\"272\" cy=\"178\" r=\"18\" fill=\"#f4ecc8\"/><circle cx=\"282\" cy=\"170\" r=\"16\" fill=\"#16224a\"/>\n  <circle cx=\"124\" cy=\"142\" r=\"1\" fill=\"#e8f0ff\"/><circle cx=\"171\" cy=\"173\" r=\"2\" fill=\"#e8f0ff\"/><circle cx=\"218\" cy=\"204\" r=\"1\" fill=\"#e8f0ff\"/><circle cx=\"265\" cy=\"145\" r=\"2\" fill=\"#e8f0ff\"/><circle cx=\"312\" cy=\"176\" r=\"1\" fill=\"#e8f0ff\"/><circle cx=\"169\" cy=\"207\" r=\"2\" fill=\"#e8f0ff\"/><circle cx=\"216\" cy=\"148\" r=\"1\" fill=\"#e8f0ff\"/><circle cx=\"263\" cy=\"179\" r=\"2\" fill=\"#e8f0ff\"/><circle cx=\"310\" cy=\"210\" r=\"1\" fill=\"#e8f0ff\"/><circle cx=\"167\" cy=\"151\" r=\"2\" fill=\"#e8f0ff\"/><circle cx=\"214\" cy=\"182\" r=\"1\" fill=\"#e8f0ff\"/><circle cx=\"261\" cy=\"213\" r=\"2\" fill=\"#e8f0ff\"/><circle cx=\"308\" cy=\"154\" r=\"1\" fill=\"#e8f0ff\"/><circle cx=\"165\" cy=\"185\" r=\"2\" fill=\"#e8f0ff\"/><circle cx=\"212\" cy=\"216\" r=\"1\" fill=\"#e8f0ff\"/><circle cx=\"259\" cy=\"157\" r=\"2\" fill=\"#e8f0ff\"/>\n  <rect x=\"112\" y=\"262\" width=\"26\" height=\"66\" fill=\"#141d3a\"/><rect x=\"140\" y=\"275\" width=\"26\" height=\"66\" fill=\"#141d3a\"/><rect x=\"168\" y=\"262\" width=\"26\" height=\"66\" fill=\"#141d3a\"/><rect x=\"196\" y=\"275\" width=\"26\" height=\"66\" fill=\"#141d3a\"/><rect x=\"224\" y=\"262\" width=\"26\" height=\"66\" fill=\"#141d3a\"/><rect x=\"252\" y=\"275\" width=\"26\" height=\"66\" fill=\"#141d3a\"/><rect x=\"280\" y=\"262\" width=\"26\" height=\"66\" fill=\"#141d3a\"/><rect x=\"308\" y=\"275\" width=\"26\" height=\"66\" fill=\"#141d3a\"/>\n  <rect x=\"118\" y=\"272\" width=\"6\" height=\"8\" fill=\"#ffcf8a\"/><rect x=\"169\" y=\"309\" width=\"6\" height=\"8\" fill=\"#ffcf8a\"/><rect x=\"220\" y=\"306\" width=\"6\" height=\"8\" fill=\"#ffcf8a\"/><rect x=\"271\" y=\"303\" width=\"6\" height=\"8\" fill=\"#ffcf8a\"/><rect x=\"122\" y=\"300\" width=\"6\" height=\"8\" fill=\"#ffcf8a\"/><rect x=\"173\" y=\"297\" width=\"6\" height=\"8\" fill=\"#ffcf8a\"/><rect x=\"224\" y=\"294\" width=\"6\" height=\"8\" fill=\"#ffcf8a\"/><rect x=\"275\" y=\"291\" width=\"6\" height=\"8\" fill=\"#ffcf8a\"/><rect x=\"126\" y=\"288\" width=\"6\" height=\"8\" fill=\"#ffcf8a\"/>",
+      "parallax": 0,
+      "z": -99
+    },
+    {
+      "id": "windowDay",
+      "art": "\n  <defs><linearGradient id=\"roomDaySky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#8ec8ee\"/><stop offset=\"1\" stop-color=\"#e6f3fb\"/></linearGradient></defs>\n  <rect x=\"112\" y=\"132\" width=\"216\" height=\"196\" fill=\"url(#roomDaySky)\"/>\n  <circle cx=\"286\" cy=\"168\" r=\"20\" fill=\"#ffe9a0\"/>\n  <g fill=\"#ffffff\"><ellipse cx=\"170\" cy=\"190\" rx=\"30\" ry=\"12\"/><ellipse cx=\"196\" cy=\"182\" rx=\"22\" ry=\"12\"/><ellipse cx=\"240\" cy=\"224\" rx=\"26\" ry=\"10\"/></g>\n  <rect x=\"112\" y=\"278\" width=\"30\" height=\"50\" fill=\"#9fb2c4\"/><rect x=\"144\" y=\"295\" width=\"30\" height=\"50\" fill=\"#9fb2c4\"/><rect x=\"176\" y=\"288\" width=\"30\" height=\"50\" fill=\"#9fb2c4\"/><rect x=\"208\" y=\"281\" width=\"30\" height=\"50\" fill=\"#9fb2c4\"/><rect x=\"240\" y=\"298\" width=\"30\" height=\"50\" fill=\"#9fb2c4\"/><rect x=\"272\" y=\"291\" width=\"30\" height=\"50\" fill=\"#9fb2c4\"/><rect x=\"304\" y=\"284\" width=\"30\" height=\"50\" fill=\"#9fb2c4\"/>",
+      "parallax": 0,
+      "z": -99
+    },
+    {
+      "id": "windowFrame",
+      "art": "\n  <g stroke=\"#262230\" stroke-width=\"3\" stroke-linejoin=\"round\">\n    <rect x=\"106\" y=\"126\" width=\"228\" height=\"208\" fill=\"none\" stroke=\"#efe6d2\" stroke-width=\"10\"/>\n    <rect x=\"106\" y=\"126\" width=\"228\" height=\"208\" fill=\"none\" stroke=\"#262230\" stroke-width=\"2.4\"/>\n    <line x1=\"220\" y1=\"130\" x2=\"220\" y2=\"330\" stroke=\"#efe6d2\" stroke-width=\"7\"/>\n    <line x1=\"110\" y1=\"230\" x2=\"330\" y2=\"230\" stroke=\"#efe6d2\" stroke-width=\"7\"/>\n    <rect x=\"90\" y=\"334\" width=\"260\" height=\"14\" rx=\"4\" fill=\"#efe6d2\"/>\n    <path d=\"M80 124 h44 v230 h-44 Z\" fill=\"#c98a6a\"/>\n    <path d=\"M316 124 h44 v230 h-44 Z\" fill=\"#c98a6a\"/>\n    <line x1=\"80\" y1=\"180\" x2=\"124\" y2=\"180\" stroke=\"#a86a50\" stroke-width=\"3\"/>\n    <line x1=\"316\" y1=\"200\" x2=\"360\" y2=\"200\" stroke=\"#a86a50\" stroke-width=\"3\"/>\n  </g>",
+      "parallax": 0,
+      "z": -98
+    },
+    {
+      "id": "floor",
+      "art": "\n  <rect x=\"-400\" y=\"522\" width=\"2100\" height=\"220\" fill=\"#a5754b\"/>\n  <rect x=\"-400\" y=\"522\" width=\"2100\" height=\"6\" fill=\"#7f5736\"/>\n  <line x1=\"-400\" y1=\"556\" x2=\"1700\" y2=\"556\" stroke=\"#8f6340\" stroke-width=\"2.4\"/><line x1=\"-400\" y1=\"598\" x2=\"1700\" y2=\"598\" stroke=\"#8f6340\" stroke-width=\"2.4\"/><line x1=\"-400\" y1=\"648\" x2=\"1700\" y2=\"648\" stroke=\"#8f6340\" stroke-width=\"2.4\"/><line x1=\"-400\" y1=\"704\" x2=\"1700\" y2=\"704\" stroke=\"#8f6340\" stroke-width=\"2.4\"/>\n  <line x1=\"-60\" y1=\"528\" x2=\"-96\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"56\" y1=\"528\" x2=\"20\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"172\" y1=\"528\" x2=\"136\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"288\" y1=\"528\" x2=\"252\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"404\" y1=\"528\" x2=\"368\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"520\" y1=\"528\" x2=\"484\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"636\" y1=\"528\" x2=\"600\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"752\" y1=\"528\" x2=\"716\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"868\" y1=\"528\" x2=\"832\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"984\" y1=\"528\" x2=\"948\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"1100\" y1=\"528\" x2=\"1064\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"1216\" y1=\"528\" x2=\"1180\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"1332\" y1=\"528\" x2=\"1296\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"1448\" y1=\"528\" x2=\"1412\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/>\n  <ellipse cx=\"660\" cy=\"672\" rx=\"430\" ry=\"36\" fill=\"#4c6b78\"/>\n  <ellipse cx=\"660\" cy=\"672\" rx=\"392\" ry=\"28\" fill=\"none\" stroke=\"#7fa3ae\" stroke-width=\"4\"/>",
+      "parallax": 1,
+      "z": -50
+    },
+    {
+      "id": "desk",
+      "art": "\n  <g stroke=\"#262230\" stroke-width=\"3\" stroke-linejoin=\"round\">\n    <ellipse cx=\"430\" cy=\"644\" rx=\"250\" ry=\"12\" fill=\"#6f5238\" stroke=\"none\"/>\n    <!-- chair -->\n    <rect x=\"536\" y=\"368\" width=\"18\" height=\"150\" rx=\"9\" fill=\"#5a6b7c\"/>\n    <rect x=\"552\" y=\"526\" width=\"86\" height=\"16\" rx=\"7\" fill=\"#4b5a69\"/>\n    <rect x=\"562\" y=\"540\" width=\"10\" height=\"104\" fill=\"#3f4c59\"/>\n    <rect x=\"622\" y=\"540\" width=\"10\" height=\"104\" fill=\"#3f4c59\"/>\n    <!-- desk -->\n    <rect x=\"264\" y=\"484\" width=\"12\" height=\"126\" fill=\"#5d3f2c\"/>\n    <rect x=\"612\" y=\"484\" width=\"12\" height=\"126\" fill=\"#5d3f2c\"/>\n    <rect x=\"286\" y=\"486\" width=\"340\" height=\"100\" fill=\"#6a452c\"/>\n    <rect x=\"304\" y=\"500\" width=\"120\" height=\"70\" rx=\"4\" fill=\"none\" stroke=\"#4f3320\" stroke-width=\"2.4\"/>\n    <rect x=\"344\" y=\"530\" width=\"40\" height=\"8\" rx=\"4\" fill=\"#c9a25c\" stroke=\"none\"/>\n    <rect x=\"440\" y=\"486\" width=\"180\" height=\"100\" fill=\"#63402a\"/>\n    <rect x=\"228\" y=\"466\" width=\"416\" height=\"18\" rx=\"4\" fill=\"#7a5336\"/>\n    <rect x=\"228\" y=\"466\" width=\"416\" height=\"5\" rx=\"2\" fill=\"#946a47\" stroke=\"none\"/>\n    <!-- laptop (screen on the left, facing Miles) -->\n    <polygon points=\"390,464 510,464 512,458 392,458\" fill=\"#343a45\"/>\n    <polygon points=\"392,458 402,458 388,356 372,356\" fill=\"#2b303b\"/>\n    <polygon points=\"374,360 386,360 398,452 392,456\" fill=\"#5fa8e0\" stroke=\"none\"/>\n    <circle cx=\"384\" cy=\"380\" r=\"3\" fill=\"#9fd4ff\" stroke=\"none\"/>\n    <polygon points=\"386,364 384,364 286,462 376,462\" fill=\"#806856\" stroke=\"none\"/>\n    <!-- desk lamp -->\n    <rect x=\"596\" y=\"452\" width=\"34\" height=\"12\" rx=\"4\" fill=\"#3a414c\"/>\n    <line x1=\"616\" y1=\"452\" x2=\"600\" y2=\"396\" stroke=\"#3a414c\" stroke-width=\"5\"/>\n    <line x1=\"600\" y1=\"396\" x2=\"548\" y2=\"382\" stroke=\"#3a414c\" stroke-width=\"5\"/>\n    <path d=\"M552 368 L520 372 L514 396 L544 402 Z\" fill=\"#c9a25c\"/>\n  </g>",
+      "parallax": 1,
+      "z": -12
+    }
+  ],
+  "actors": [
+    {
+      "id": "miles",
+      "character": "miles",
+      "x": 600,
+      "y": 648,
+      "scale": 0.72,
+      "flip": true,
+      "z": 2
+    },
+    {
+      "id": "wallClock",
+      "character": "clock",
+      "x": 1120,
+      "y": 168,
+      "scale": 1,
+      "flip": false,
+      "z": -92,
+      "holds": 0,
+      "twos": false
+    }
+  ],
+  "props": [
+    {
+      "id": "folder",
+      "art": "<g stroke=\"#262230\" stroke-width=\"2.4\" stroke-linejoin=\"round\"><path d=\"M-44 0 L-44 -62 L-10 -62 L-2 -52 L44 -52 L44 0 Z\" fill=\"#c9a25c\"/><rect x=\"-34\" y=\"-44\" width=\"68\" height=\"8\" rx=\"3\" fill=\"#f6f2e8\" stroke=\"none\"/><rect x=\"-44\" y=\"-12\" width=\"88\" height=\"6\" fill=\"#a8853f\" stroke=\"none\"/></g>",
+      "x": 548,
+      "y": 434,
+      "z": 3
+    },
+    {
+      "id": "phone",
+      "art": "<g stroke=\"#262230\" stroke-width=\"2.4\" stroke-linejoin=\"round\"><rect x=\"-15\" y=\"-28\" width=\"30\" height=\"56\" rx=\"6\" fill=\"#2c3440\"/><rect x=\"-11\" y=\"-23\" width=\"22\" height=\"44\" rx=\"3\" fill=\"#9fd4ff\"/><circle cx=\"0\" cy=\"24\" r=\"2\" fill=\"#5a6a7a\" stroke=\"none\"/></g>",
+      "back": "<g stroke=\"#262230\" stroke-width=\"2.4\" stroke-linejoin=\"round\"><rect x=\"-15\" y=\"-28\" width=\"30\" height=\"56\" rx=\"6\" fill=\"#3a4452\"/><circle cx=\"-6\" cy=\"-18\" r=\"3.4\" fill=\"#1c222c\" stroke=\"none\"/></g>",
+      "x": 574,
+      "y": 442,
+      "z": 3
+    },
+    {
+      "id": "cup1",
+      "art": "<g stroke=\"#262230\" stroke-width=\"2.4\" stroke-linejoin=\"round\"><path d=\"M-20 0 L-15 -52 L15 -52 L20 0 Z\" fill=\"#efe7d8\"/><rect x=\"-18\" y=\"-46\" width=\"36\" height=\"12\" fill=\"#b9854e\"/><path d=\"M-17 -34 h34 l-2 16 h-30 Z\" fill=\"#c8583a\" stroke=\"none\"/><ellipse cx=\"0\" cy=\"-52\" rx=\"15\" ry=\"5\" fill=\"#d9d0be\"/><ellipse cx=\"0\" cy=\"-52\" rx=\"10\" ry=\"3\" fill=\"#8a6440\" stroke=\"none\"/></g>",
+      "x": 626,
+      "y": 440,
+      "z": 3
+    },
+    {
+      "id": "cup2",
+      "art": "<g stroke=\"#262230\" stroke-width=\"2.4\" stroke-linejoin=\"round\"><path d=\"M-20 0 L-15 -52 L15 -52 L20 0 Z\" fill=\"#efe7d8\"/><rect x=\"-18\" y=\"-46\" width=\"36\" height=\"12\" fill=\"#b9854e\"/><path d=\"M-17 -34 h34 l-2 16 h-30 Z\" fill=\"#c8583a\" stroke=\"none\"/><ellipse cx=\"0\" cy=\"-52\" rx=\"15\" ry=\"5\" fill=\"#d9d0be\"/><ellipse cx=\"0\" cy=\"-52\" rx=\"10\" ry=\"3\" fill=\"#8a6440\" stroke=\"none\"/></g>",
+      "x": 606,
+      "y": 440,
+      "z": 3
+    },
+    {
+      "id": "note1",
+      "art": "<g transform=\"rotate(-4)\"><rect x=\"-20\" y=\"-20\" width=\"40\" height=\"40\" fill=\"#f2d86a\" stroke=\"#b89a2e\" stroke-width=\"2\"/><path d=\"M-12 -8 h24 M-12 0 h20 M-12 8 h22\" stroke=\"#a88c3a\" stroke-width=\"2.4\"/><path d=\"M10 -20 l10 10 l-10 0 Z\" fill=\"#d9bd4e\" stroke=\"#b89a2e\" stroke-width=\"1.6\"/></g>",
+      "x": 486,
+      "y": 154,
+      "z": 3
+    },
+    {
+      "id": "note3",
+      "art": "<g transform=\"rotate(-4)\"><rect x=\"-20\" y=\"-20\" width=\"40\" height=\"40\" fill=\"#f2d86a\" stroke=\"#b89a2e\" stroke-width=\"2\"/><path d=\"M-12 -8 h24 M-12 0 h20 M-12 8 h22\" stroke=\"#a88c3a\" stroke-width=\"2.4\"/><path d=\"M10 -20 l10 10 l-10 0 Z\" fill=\"#d9bd4e\" stroke=\"#b89a2e\" stroke-width=\"1.6\"/></g>",
+      "x": 746,
+      "y": 128,
+      "z": 3
+    }
+  ],
+  "tracks": {
+    "layers.windowNight.opacity": [
+      [
+        0,
+        1
+      ]
+    ],
+    "layers.windowDay.opacity": [
+      [
+        0,
+        0
+      ]
+    ],
+    "lights.lamp.intensity": [
+      [
+        0,
+        1
+      ]
+    ],
+    "lights.screen.intensity": [
+      [
+        0,
+        1
+      ]
+    ],
+    "lights.sun.intensity": [
+      [
+        0,
+        0
+      ]
+    ],
+    "lights.key.intensity": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  "lighting": {
+    "ambient": {
+      "color": "#1c1f4a",
+      "opacity": 0.12
+    },
+    "lights": [
+      {
+        "id": "lamp",
+        "type": "point",
+        "x": 536,
+        "y": 392,
+        "radius": 420,
+        "glow": 0.38,
+        "color": "#ffcf8a",
+        "flicker": {
+          "amount": 0.03
+        }
+      },
+      {
+        "id": "screen",
+        "type": "point",
+        "x": 380,
+        "y": 410,
+        "radius": 250,
+        "glow": 0.22,
+        "color": "#9fd4ff"
+      },
+      {
+        "id": "sun",
+        "type": "point",
+        "x": 220,
+        "y": 220,
+        "radius": 520,
+        "glow": 0.3,
+        "color": "#fff0b8"
+      },
+      {
+        "id": "key",
+        "type": "directional",
+        "angle": 120,
+        "glow": 0
+      }
+    ],
+    "vignette": {
+      "color": "#000",
+      "opacity": 0.3
+    }
+  },
+  "animation": {
+    "arcs": 1
+  },
+  "script": [
+    {
+      "at": 0,
+      "actor": "miles",
+      "action": "play",
+      "clip": "idle",
+      "loop": true,
+      "layer": -1,
+      "fadeIn": 0
+    },
+    {
+      "at": 0,
+      "actor": "miles",
+      "action": "pose",
+      "control": "emotion",
+      "value": "sad",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "actor": "miles",
+      "action": "pose",
+      "control": "view",
+      "value": "profile",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "actor": "wallClock",
+      "action": "play",
+      "clip": "loop",
+      "loop": true,
+      "fadeIn": 0
+    },
+    {
+      "at": 0,
+      "action": "light",
+      "channel": "lighting.grade.color",
+      "value": "#ff6f6f",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "action": "light",
+      "channel": "lighting.grade.opacity",
+      "value": 0.3,
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "action": "light",
+      "channel": "lighting.ambient.color",
+      "value": "#4a3a8a",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "action": "light",
+      "channel": "lighting.ambient.opacity",
+      "value": 0.25,
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "action": "camera",
+      "frame": [
+        "miles"
+      ],
+      "padding": 140,
+      "minZoom": 1,
+      "maxZoom": 2.4,
+      "blend": 1.2,
+      "band": [
+        198,
+        545
+      ]
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "y",
+      "value": 759,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.ground.y",
+      "value": -154.167,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.legF1.rotation",
+      "value": -85.3,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.legF2.rotation",
+      "value": 85.3,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "ik.footF.mix",
+      "value": 0,
+      "duration": 0.3
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.legB1.rotation",
+      "value": -85.3,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.legB2.rotation",
+      "value": 85.3,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "ik.footB.mix",
+      "value": 0,
+      "duration": 0.3
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.body.rotation",
+      "value": 4,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -3.28,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": -0.62,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -69.2,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 31.91,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": -3.28,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": 0.63,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -69.2,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -31.91,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.45,
+      "actor": "miles",
+      "action": "pose",
+      "control": "emotion",
+      "value": "sad",
+      "duration": 0.35
+    },
+    {
+      "at": 0.56,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -2.46,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 0.56,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 0.56,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": -0.46499999999999997,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 0.56,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -51.900000000000006,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 0.56,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 23.9325,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 0.56,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 0.635,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -1.64,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 0.635,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 0.635,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": -0.31,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 0.635,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -34.6,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 0.635,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 15.955,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 0.635,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 0.71,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -0.82,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 0.71,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 0.71,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": -0.155,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 0.71,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -17.3,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 0.71,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 7.977,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 0.71,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 0.785,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.785,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.785,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.785,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.785,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.785,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.86,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -8.79,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 0.86,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 27.59,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 0.86,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 0.86,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -67.16,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 0.86,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 53.73,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 0.86,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 0.86,
+      "actor": "miles",
+      "action": "set",
+      "channel": "parts.handF.variant",
+      "value": "open",
+      "duration": 0
+    },
+    {
+      "at": 0.98,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -19.79,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 0.98,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 18.82,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 0.98,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 0.98,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -91.8,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 0.98,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 33.7,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 0.98,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 1.099,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 1.1,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -42.92,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 1.1,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 6.88,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 1.1,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 1.1,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -106.99,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 1.1,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 35.9,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 1.1,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 1.219,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 1.22,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -76.42,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 1.22,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": -69.14,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 1.22,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 1.22,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -106.84,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 1.22,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 101.96,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 1.22,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 1.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -74.84,
+      "duration": 0.64,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 1.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": -60.95,
+      "duration": 0.64,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 1.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.64,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 1.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -107.5,
+      "duration": 0.64,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 1.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 94.73,
+      "duration": 0.64,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 1.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.64,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 1.98,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -41.71,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 1.98,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 7.31,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 1.98,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 1.98,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -106.79,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 1.98,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 36.07,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 1.98,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 2.048,
+      "actor": "miles",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": "closed",
+      "duration": 0
+    },
+    {
+      "at": 2.09,
+      "actor": "miles",
+      "action": "lookAt",
+      "target": [
+        420,
+        404
+      ]
+    },
+    {
+      "at": 2.1,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -19.48,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 2.1,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 18.6,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 2.1,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 2.1,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -90.34,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 2.1,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 34.01,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 2.1,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 2.173,
+      "actor": "miles",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 2.22,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -8.36,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 2.22,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 26.39,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 2.22,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 2.22,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -65.29,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 2.22,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 53.14,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 2.22,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 2.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 0,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 2.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 0,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 2.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 2.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": 0,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 2.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 0,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 2.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.12,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 2.46,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -0.82,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 2.46,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 2.46,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": -0.155,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 2.46,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -17.3,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 2.46,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 7.978,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 2.46,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 2.573,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -1.64,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 2.573,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 2.573,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": -0.31,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 2.573,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -34.6,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 2.573,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 15.955,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 2.573,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 2.685,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -2.46,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 2.685,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 2.685,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": -0.465,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 2.685,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -51.9,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 2.685,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 23.933,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 2.685,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 2.798,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -3.28,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 2.798,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": -0.62,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 2.798,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 2.798,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -69.2,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 2.798,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 2.798,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 31.91,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 3.094,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 3.214,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 4.69,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -4.127,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 4.69,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 4.69,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 1.46,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 4.69,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -71.975,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 4.69,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 31.155,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 4.69,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 4.765,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -4.975,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.765,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.765,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 3.54,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.765,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -74.75,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.765,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 30.4,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.765,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.84,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -5.822,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.84,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.84,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 5.62,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.84,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -77.525,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.84,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 29.645,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.84,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.915,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -6.67,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 4.915,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 4.915,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 7.7,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 4.915,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -80.3,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 4.915,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 28.89,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 4.915,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 4.99,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -10.19,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.99,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 7.85,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.99,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.99,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -78.26,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.99,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 26.12,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.99,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.99,
+      "actor": "miles",
+      "action": "set",
+      "channel": "parts.handF.variant",
+      "value": "open",
+      "duration": 0
+    },
+    {
+      "at": 5.084,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 5.19,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -12.62,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.19,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 8.35,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.19,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.19,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -76.9,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.19,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 23.81,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.19,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.204,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 5.39,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -13.22,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.39,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 9.36,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.39,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.39,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -77.65,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.39,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 21.91,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.39,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.59,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -12.43,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.59,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 10.73,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.59,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.59,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -80.39,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.59,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 20.22,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.59,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.79,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -13.22,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.79,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 9.36,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.79,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.79,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -77.66,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.79,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 21.91,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.79,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.99,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -12.61,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.99,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 8.35,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.99,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.99,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -76.91,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.99,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 23.81,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.99,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 6.19,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -10.18,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 6.19,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 7.86,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 6.19,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 6.19,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -78.26,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 6.19,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 26.12,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 6.19,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 6.38,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -23.812,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 6.38,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 6.38,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": -6.273,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 6.38,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -113.67,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 6.38,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": -7.4,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 6.38,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 6.455,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -35.015,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 6.455,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 6.455,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": -20.895,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 6.455,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -150.43,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 6.455,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": -38.61,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 6.455,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 6.53,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -46.217,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 6.53,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 6.53,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": -35.517,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 6.53,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -187.19,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 6.53,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": -69.82,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 6.53,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 6.605,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -57.42,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 6.605,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 6.605,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": -50.14,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 6.605,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -223.95,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 6.605,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": -101.03,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 6.605,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 6.68,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -57.42,
+      "duration": 2.4,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 6.68,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": -50.14,
+      "duration": 2.4,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 6.68,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 2.4,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 6.68,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -223.95,
+      "duration": 2.4,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 6.68,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": -101.03,
+      "duration": 2.4,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 6.68,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 2.4,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 6.68,
+      "actor": "miles",
+      "action": "set",
+      "channel": "parts.handF.variant",
+      "value": "open",
+      "duration": 0
+    },
+    {
+      "at": 6.68,
+      "actor": "miles",
+      "action": "pose",
+      "control": "emotion",
+      "value": "blank",
+      "duration": 0.35
+    },
+    {
+      "at": 7.069,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 7.189,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 9.05,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 9.08,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -43.885,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 9.08,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 9.08,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": -37.76,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 9.08,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -185.262,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 9.08,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": -67.795,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 9.08,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 9.17,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 9.192,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -30.35,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 9.192,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 9.192,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": -25.38,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 9.192,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -146.575,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 9.192,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": -34.56,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 9.192,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 9.305,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -16.815,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 9.305,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 9.305,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": -13,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 9.305,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -107.887,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 9.305,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": -1.325,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 9.305,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 9.417,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -3.28,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 9.417,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": -0.62,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 9.417,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 9.417,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -69.2,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 9.417,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 9.417,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 31.91,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 11.101,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 11.221,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 11.46,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -8.24,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 11.46,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 11.46,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 7.742,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 11.46,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -67.06,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 11.46,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 16.503,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 11.46,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 11.535,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -13.2,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 11.535,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 11.535,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 16.105,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 11.535,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -64.92,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 11.535,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 1.095,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 11.535,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 11.61,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -18.16,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 11.61,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 11.61,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 24.467,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 11.61,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -62.78,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 11.61,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": -14.312,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 11.61,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 11.685,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -23.12,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 11.685,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 11.685,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 32.83,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 11.685,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -60.64,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 11.685,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": -29.72,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 11.685,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 11.76,
+      "action": "camera",
+      "frame": [
+        "miles"
+      ],
+      "on": "face",
+      "padding": 110,
+      "minZoom": 1.6,
+      "maxZoom": 2.8,
+      "blend": 0.8
+    },
+    {
+      "at": 11.76,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -23.12,
+      "duration": 1.4,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 11.76,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 32.83,
+      "duration": 1.4,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 11.76,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 1.4,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 11.76,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -60.65,
+      "duration": 1.4,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 11.76,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": -29.71,
+      "duration": 1.4,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 11.76,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 1.4,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 11.76,
+      "actor": "miles",
+      "action": "set",
+      "channel": "parts.handF.variant",
+      "value": "open",
+      "duration": 0
+    },
+    {
+      "at": 12.26,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -33.067,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 12.26,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 12.26,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 25.18,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 12.26,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -56.465,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 12.26,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": -19.402,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 12.26,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 12.335,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -43.015,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 12.335,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 12.335,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 17.53,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 12.335,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -52.29,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 12.335,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": -9.085,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 12.335,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 12.41,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -52.962,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 12.41,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 12.41,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 9.88,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 12.41,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -48.115,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 12.41,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 1.232,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 12.41,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 12.485,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -62.91,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 12.485,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 12.485,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 2.23,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 12.485,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -43.94,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 12.485,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 11.55,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 12.485,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 12.56,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -62.9,
+      "duration": 1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 12.56,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 2.24,
+      "duration": 1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 12.56,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 12.56,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -43.94,
+      "duration": 1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 12.56,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 11.54,
+      "duration": 1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 12.56,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 12.56,
+      "actor": "miles",
+      "action": "set",
+      "channel": "parts.handF.variant",
+      "value": "open",
+      "duration": 0
+    },
+    {
+      "at": 13.11,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -47.182,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 13.11,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 13.11,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 1.672,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 13.11,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -32.955,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 13.11,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 8.663,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 13.11,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 13.11,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": -2.46,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 13.11,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 13.11,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": 0.473,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 13.11,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -51.9,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 13.11,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -23.932,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 13.11,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 13.147,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 13.185,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -31.455,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 13.185,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 13.185,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 1.115,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 13.185,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -21.97,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 13.185,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 5.775,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 13.185,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 13.185,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": -1.64,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 13.185,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 13.185,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": 0.315,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 13.185,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -34.6,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 13.185,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -15.955,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 13.185,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 13.26,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -15.727,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 13.26,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 13.26,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 0.558,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 13.26,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -10.985,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 13.26,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 2.887,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 13.26,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 13.26,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": -0.82,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 13.26,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 13.26,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": 0.157,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 13.26,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -17.3,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 13.26,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -7.977,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 13.26,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 13.267,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 13.335,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 13.335,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 13.335,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 13.335,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 13.335,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 13.335,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 13.335,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 13.335,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 13.335,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 13.335,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 13.335,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 13.335,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 13.41,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 6.7,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.41,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 9.71,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.41,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.41,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -41.53,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.41,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 21.09,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.41,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.41,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": 6.7,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.41,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": -9.71,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.41,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.41,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -41.53,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.41,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -21.09,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.41,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.41,
+      "actor": "miles",
+      "action": "set",
+      "channel": "parts.handF.variant",
+      "value": "open",
+      "duration": 0
+    },
+    {
+      "at": 13.52,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 5.4,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.52,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 11.27,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.52,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.52,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -60.53,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.52,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 15.75,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.52,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.52,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": 5.4,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.52,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": -11.27,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.52,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.52,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -60.53,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.52,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -15.75,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.52,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.62,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 7.64,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.62,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 12.97,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.62,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.62,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -79.2,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.62,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 12.6,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.62,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.62,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": 7.64,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.62,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": -12.97,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.62,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.62,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -79.2,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.62,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -12.6,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.62,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.72,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 12.98,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.72,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 14.51,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.72,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.72,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -99.2,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.72,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 9.83,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.72,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.72,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": 12.98,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.72,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": -14.51,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.72,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.72,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -99.2,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.72,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -9.83,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.72,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.83,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 12.98,
+      "duration": 0.42,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.83,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 14.51,
+      "duration": 0.42,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.83,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.42,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.83,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -99.2,
+      "duration": 0.42,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.83,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 9.83,
+      "duration": 0.42,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.83,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.42,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.83,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": 12.98,
+      "duration": 0.42,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.83,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": -14.51,
+      "duration": 0.42,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.83,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.42,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.83,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -99.2,
+      "duration": 0.42,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.83,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -9.83,
+      "duration": 0.42,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 13.83,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.42,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.25,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 7.64,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.25,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 12.97,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.25,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.25,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -79.2,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.25,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 12.6,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.25,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.25,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": 7.64,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.25,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": -12.97,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.25,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.25,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -79.2,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.25,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -12.6,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.25,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 5.4,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 11.27,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -60.53,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 15.74,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": 5.4,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": -11.27,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -60.53,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -15.74,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.43,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 6.7,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.43,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 9.71,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.43,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.43,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -41.52,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.43,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 21.1,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.43,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.43,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": 6.7,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.43,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": -9.71,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.43,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.43,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -41.52,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.43,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -21.1,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.43,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.52,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.52,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.52,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.52,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.52,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.52,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.52,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.52,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.52,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.52,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.52,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.52,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.61,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -0.82,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 14.61,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 14.61,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": -0.155,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 14.61,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -17.3,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 14.61,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 7.978,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 14.61,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 14.61,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": -0.82,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 14.61,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 14.61,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": 0.158,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 14.61,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -17.3,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 14.61,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -7.977,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 14.61,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 14.723,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -1.64,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 14.723,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 14.723,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": -0.31,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 14.723,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -34.6,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 14.723,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 15.955,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 14.723,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 14.723,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": -1.64,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 14.723,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 14.723,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": 0.315,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 14.723,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -34.6,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 14.723,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -15.955,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 14.723,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 14.835,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -2.46,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 14.835,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 14.835,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": -0.465,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 14.835,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -51.9,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 14.835,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 23.933,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 14.835,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 14.835,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": -2.46,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 14.835,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 14.835,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": 0.473,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 14.835,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -51.9,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 14.835,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -23.932,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 14.835,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 14.947,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -3.28,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 14.947,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": -0.62,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 14.947,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 14.947,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -69.2,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 14.947,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 14.947,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 31.91,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 14.947,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": -3.28,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 14.947,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": 0.63,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 14.947,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 14.947,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -69.2,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 14.947,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 14.947,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -31.91,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 15.732,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 15.852,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 16.578,
+      "actor": "miles",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": "closed",
+      "duration": 0
+    },
+    {
+      "at": 16.62,
+      "actor": "miles",
+      "action": "pose",
+      "control": "emotion",
+      "value": "calm",
+      "duration": 0.35
+    },
+    {
+      "at": 16.62,
+      "actor": "miles",
+      "action": "lookAt",
+      "target": [
+        140,
+        468
+      ]
+    },
+    {
+      "at": 16.703,
+      "actor": "miles",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 16.92,
+      "action": "camera",
+      "frame": [
+        "miles"
+      ],
+      "padding": 140,
+      "minZoom": 1,
+      "maxZoom": 2.4,
+      "blend": 1.2,
+      "band": [
+        307,
+        681
+      ]
+    },
+    {
+      "at": 18.322,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 18.442,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    }
+  ]
+}

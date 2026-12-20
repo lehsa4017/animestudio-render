@@ -1,0 +1,189 @@
+name: Render animeStudio sequence
+
+on:
+  push:
+    branches:
+      - kilo/animestudio-foundation
+      - freebuff/ce5e4124d7a8e31d4e6d4c7b
+    paths:
+      - 'productions/**'
+      - '.github/workflows/render.yml'
+  workflow_dispatch:
+    inputs:
+      sequence:
+        description: "Path to the toon-sequence document to render"
+        required: true
+        default: "productions/acceptance-test-02/sequence.sequence.json"
+      output:
+        description: "Output MP4 path (relative, inside output/)"
+        required: false
+        default: ""
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+      contents: read
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Discover affected productions
+        id: discover
+        env:
+          SEQUENCE_INPUT: ${{ github.event.inputs.sequence }}
+        run: |
+          SEQUENCE=""
+          SLUG=""
+          COUNT=0
+          if [ -n "$SEQUENCE_INPUT" ]; then
+            SEQUENCE="$SEQUENCE_INPUT"
+            COUNT=1
+          else
+            CHANGED=$(git diff --name-only "${{ github.event.before }}" "${{ github.sha }}" 2>/dev/null || echo "")
+            for f in $CHANGED; do
+              case "$f" in
+                productions/*/narration.txt|productions/*/build.ts|productions/*/characters/*.toon.json|productions/*/*.scene.json|productions/*/sequence.sequence.json)
+                  SLUG=$(echo "$f" | sed 's|productions/||; s|/.*||')
+                  SEQUENCE="productions/${SLUG}/sequence.sequence.json"
+                  COUNT=1
+                  break
+                  ;;
+              esac
+            done
+          fi
+          if [ "$COUNT" -eq 0 ]; then
+            echo "count=0" >> "$GITHUB_OUTPUT"
+            echo "skipping=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          echo "sequence=$SEQUENCE" >> "$GITHUB_OUTPUT"
+          echo "slug=$SLUG" >> "$GITHUB_OUTPUT"
+          echo "count=1" >> "$GITHUB_OUTPUT"
+
+      - name: Skip if no production changed
+        if: steps.discover.outputs.count == '0'
+        run: echo "No render-relevant production files changed. Skipping render."
+
+      - name: Generate production documents
+        if: steps.discover.outputs.count != '0'
+        env:
+          SEQUENCE_PATH: ${{ steps.discover.outputs.sequence }}
+        run: |
+          SLUG=$(echo "$SEQUENCE_PATH" | sed 's|productions/||; s|/sequence.sequence.json||')
+          BUILD="productions/${SLUG}/build.ts"
+          if [ -f "$BUILD" ]; then
+            npx tsx "$BUILD"
+          else
+            echo "No build.ts found for $SLUG, skipping generation."
+          fi
+
+      - name: Validate production documents
+        if: steps.discover.outputs.count != '0'
+        env:
+          SEQUENCE_PATH: ${{ steps.discover.outputs.sequence }}
+        run: |
+          SLUG=$(echo "$SEQUENCE_PATH" | sed 's|productions/||; s|/sequence.sequence.json||')
+          DIR="productions/${SLUG}"
+          npx toon validate "$DIR"/characters/*.toon.json "$DIR"/*.scene.json "$DIR"/sequence.sequence.json
+
+      - name: Render video
+        if: steps.discover.outputs.count != '0'
+        env:
+          SEQUENCE_PATH: ${{ steps.discover.outputs.sequence }}
+          OUTPUT_PATH: ${{ github.event.inputs.output }}
+        run: |
+          SLUG=$(echo "$SEQUENCE_PATH" | sed 's|productions/||; s|/sequence.sequence.json||')
+          OUT="output/${SLUG}/final.mp4"
+          if [ -n "$OUTPUT_PATH" ]; then
+            OUT="output/${OUTPUT_PATH}"
+          fi
+          mkdir -p "$(dirname "$OUT")"
+          npx toon video "$SEQUENCE_PATH" -o "$OUT"
+
+      - name: Verify MP4 with ffprobe
+        if: steps.discover.outputs.count != '0'
+        env:
+          SEQUENCE_PATH: ${{ steps.discover.outputs.sequence }}
+          OUTPUT_PATH: ${{ github.event.inputs.output }}
+        run: |
+          SLUG=$(echo "$SEQUENCE_PATH" | sed 's|productions/||; s|/sequence.sequence.json||')
+          OUT="output/${SLUG}/final.mp4"
+          if [ -n "$OUTPUT_PATH" ]; then
+            OUT="output/${OUTPUT_PATH}"
+          fi
+          if [ ! -f "$OUT" ]; then
+            echo "error: rendered MP4 not found: $OUT" >&2
+            exit 1
+          fi
+          ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,width,height,r_frame_rate -show_entries format=duration -of default=noprint_wrappers=1 "$OUT"
+
+      - name: Upload artifacts
+        if: steps.discover.outputs.count != '0'
+        uses: actions/upload-artifact@v4
+        with:
+          name: animeStudio-renders-${{ steps.discover.outputs.slug }}
+          path: |
+            output/${{ steps.discover.outputs.slug }}/final.mp4
+            productions/${{ steps.discover.outputs.slug }}/BEAT-LEDGER.md
+            productions/${{ steps.discover.outputs.slug }}/frames/
+            productions/${{ steps.discover.outputs.slug }}/QA-REPORT.md
+          retention-days: 30
+
+      - name: Report artifact download info
+        if: steps.discover.outputs.count != '0'
+        run: |
+          RUN_URL="https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          SLUG="${{ steps.discover.outputs.slug }}"
+          SEQ="${{ steps.discover.outputs.sequence }}"
+          echo ""
+          echo "=========================================="
+          echo "Render complete — artifact download info"
+          echo "=========================================="
+          echo ""
+          echo "Workflow run page: $RUN_URL"
+          echo "Production: $SLUG"
+          echo "Sequence: $SEQ"
+          echo "Artifact name: animeStudio-renders-$SLUG"
+          echo "Artifact expiration: 30 days from upload"
+          echo ""
+          echo "To download the MP4:"
+          echo "1. Open the workflow run page above"
+          echo "2. Scroll to the 'Artifacts' section"
+          echo "3. Click 'animeStudio-renders-$SLUG' to download the ZIP"
+          echo ""
+          echo "Important: You must be logged into GitHub and have access to this"
+          echo "repository to download workflow artifacts."
+          echo ""
+          echo "The REST API artifact ZIP endpoint"
+          echo "(https://api.github.com/repos/.../actions/artifacts/{id}/zip)"
+          echo "requires authentication and is NOT a public direct-download URL."
+          echo "=========================================="
+          echo ""
+          echo "## Render Complete — Artifact Download Info" >> "$GITHUB_STEP_SUMMARY"
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+          echo "- **Workflow run:** [$RUN_URL]($RUN_URL)" >> "$GITHUB_STEP_SUMMARY"
+          echo "- **Production:** $SLUG" >> "$GITHUB_STEP_SUMMARY"
+          echo "- **Sequence:** $SEQ" >> "$GITHUB_STEP_SUMMARY"
+          echo "- **Artifact name:** animeStudio-renders-$SLUG" >> "$GITHUB_STEP_SUMMARY"
+          echo "- **Artifact expiration:** 30 days from upload" >> "$GITHUB_STEP_SUMMARY"
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+          echo "To download the MP4, open the workflow run page above and select the" >> "$GITHUB_STEP_SUMMARY"
+          echo "artifact from the Artifacts section." >> "$GITHUB_STEP_SUMMARY"
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+          echo "> You must be logged into GitHub and have repository access to download workflow artifacts." >> "$GITHUB_STEP_SUMMARY"

@@ -1,0 +1,5944 @@
+{
+  "format": "toon-scene",
+  "version": 1,
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "duration": 23.64,
+  "clock": 427.64,
+  "background": "#2e3a52",
+  "characters": {
+    "miles": "./characters/miles.toon.json",
+    "dylan": "./characters/dylan.toon.json",
+    "clock": "./characters/clock.toon.json"
+  },
+  "camera": {
+    "x": 640,
+    "y": 360,
+    "zoom": 1,
+    "bounds": [
+      -150,
+      0,
+      1430,
+      720
+    ]
+  },
+  "layers": [
+    {
+      "id": "wall",
+      "art": "\n  <rect x=\"-200\" y=\"-80\" width=\"1700\" height=\"610\" fill=\"#d6c9b0\"/>\n  <rect x=\"-200\" y=\"-80\" width=\"1700\" height=\"54\" fill=\"#c3b497\"/>\n  <rect x=\"-200\" y=\"498\" width=\"1700\" height=\"26\" fill=\"#a3937a\"/>\n  <rect x=\"-200\" y=\"498\" width=\"1700\" height=\"5\" fill=\"#8c7c64\"/>\n  <!-- shelf with books and a plant -->\n  <g stroke=\"#262230\" stroke-width=\"2.4\" stroke-linejoin=\"round\">\n    <rect x=\"820\" y=\"196\" width=\"220\" height=\"12\" rx=\"3\" fill=\"#8a6a4a\"/>\n    <rect x=\"834\" y=\"150\" width=\"16\" height=\"46\" fill=\"#c8583a\"/><rect x=\"852\" y=\"158\" width=\"14\" height=\"38\" fill=\"#3f6fa8\"/>\n    <rect x=\"868\" y=\"146\" width=\"18\" height=\"50\" fill=\"#5f8a5a\"/><rect x=\"888\" y=\"160\" width=\"14\" height=\"36\" fill=\"#e8c07a\"/>\n    <polygon points=\"910,196 924,196 920,168 914,168\" fill=\"#c98a6a\"/>\n    <path d=\"M917 168 q-14 -18 -4 -30 q10 10 6 30 M917 168 q14 -14 8 -28 q-12 8 -8 28\" fill=\"#5f8a5a\" stroke=\"none\"/>\n    <rect x=\"944\" y=\"162\" width=\"24\" height=\"34\" rx=\"4\" fill=\"#4b5a69\"/><rect x=\"972\" y=\"154\" width=\"20\" height=\"42\" rx=\"4\" fill=\"#8a3f55\"/>\n    <rect x=\"996\" y=\"166\" width=\"30\" height=\"30\" rx=\"4\" fill=\"#3f6b6b\"/>\n  </g>\n  <!-- framed print -->\n  <g stroke=\"#262230\" stroke-width=\"3\">\n    <rect x=\"862\" y=\"300\" width=\"136\" height=\"104\" rx=\"3\" fill=\"#f1e8d4\"/>\n    <rect x=\"876\" y=\"314\" width=\"108\" height=\"76\" fill=\"#2f7f7a\" stroke=\"none\"/>\n    <circle cx=\"930\" cy=\"340\" r=\"16\" fill=\"#e8c07a\" stroke=\"none\"/>\n    <path d=\"M876 378 q26 -22 52 0 t56 -6 v18 h-108 Z\" fill=\"#1f5a57\" stroke=\"none\"/>\n  </g>",
+      "parallax": 0,
+      "z": -100
+    },
+    {
+      "id": "windowNight",
+      "art": "\n  <defs><linearGradient id=\"roomNightSky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#0d1738\"/><stop offset=\"0.7\" stop-color=\"#25356b\"/><stop offset=\"1\" stop-color=\"#4a4a86\"/></linearGradient></defs>\n  <rect x=\"112\" y=\"132\" width=\"216\" height=\"196\" fill=\"url(#roomNightSky)\"/>\n  <circle cx=\"272\" cy=\"178\" r=\"18\" fill=\"#f4ecc8\"/><circle cx=\"282\" cy=\"170\" r=\"16\" fill=\"#16224a\"/>\n  <circle cx=\"124\" cy=\"142\" r=\"1\" fill=\"#e8f0ff\"/><circle cx=\"171\" cy=\"173\" r=\"2\" fill=\"#e8f0ff\"/><circle cx=\"218\" cy=\"204\" r=\"1\" fill=\"#e8f0ff\"/><circle cx=\"265\" cy=\"145\" r=\"2\" fill=\"#e8f0ff\"/><circle cx=\"312\" cy=\"176\" r=\"1\" fill=\"#e8f0ff\"/><circle cx=\"169\" cy=\"207\" r=\"2\" fill=\"#e8f0ff\"/><circle cx=\"216\" cy=\"148\" r=\"1\" fill=\"#e8f0ff\"/><circle cx=\"263\" cy=\"179\" r=\"2\" fill=\"#e8f0ff\"/><circle cx=\"310\" cy=\"210\" r=\"1\" fill=\"#e8f0ff\"/><circle cx=\"167\" cy=\"151\" r=\"2\" fill=\"#e8f0ff\"/><circle cx=\"214\" cy=\"182\" r=\"1\" fill=\"#e8f0ff\"/><circle cx=\"261\" cy=\"213\" r=\"2\" fill=\"#e8f0ff\"/><circle cx=\"308\" cy=\"154\" r=\"1\" fill=\"#e8f0ff\"/><circle cx=\"165\" cy=\"185\" r=\"2\" fill=\"#e8f0ff\"/><circle cx=\"212\" cy=\"216\" r=\"1\" fill=\"#e8f0ff\"/><circle cx=\"259\" cy=\"157\" r=\"2\" fill=\"#e8f0ff\"/>\n  <rect x=\"112\" y=\"262\" width=\"26\" height=\"66\" fill=\"#141d3a\"/><rect x=\"140\" y=\"275\" width=\"26\" height=\"66\" fill=\"#141d3a\"/><rect x=\"168\" y=\"262\" width=\"26\" height=\"66\" fill=\"#141d3a\"/><rect x=\"196\" y=\"275\" width=\"26\" height=\"66\" fill=\"#141d3a\"/><rect x=\"224\" y=\"262\" width=\"26\" height=\"66\" fill=\"#141d3a\"/><rect x=\"252\" y=\"275\" width=\"26\" height=\"66\" fill=\"#141d3a\"/><rect x=\"280\" y=\"262\" width=\"26\" height=\"66\" fill=\"#141d3a\"/><rect x=\"308\" y=\"275\" width=\"26\" height=\"66\" fill=\"#141d3a\"/>\n  <rect x=\"118\" y=\"272\" width=\"6\" height=\"8\" fill=\"#ffcf8a\"/><rect x=\"169\" y=\"309\" width=\"6\" height=\"8\" fill=\"#ffcf8a\"/><rect x=\"220\" y=\"306\" width=\"6\" height=\"8\" fill=\"#ffcf8a\"/><rect x=\"271\" y=\"303\" width=\"6\" height=\"8\" fill=\"#ffcf8a\"/><rect x=\"122\" y=\"300\" width=\"6\" height=\"8\" fill=\"#ffcf8a\"/><rect x=\"173\" y=\"297\" width=\"6\" height=\"8\" fill=\"#ffcf8a\"/><rect x=\"224\" y=\"294\" width=\"6\" height=\"8\" fill=\"#ffcf8a\"/><rect x=\"275\" y=\"291\" width=\"6\" height=\"8\" fill=\"#ffcf8a\"/><rect x=\"126\" y=\"288\" width=\"6\" height=\"8\" fill=\"#ffcf8a\"/>",
+      "parallax": 0,
+      "z": -99
+    },
+    {
+      "id": "windowDay",
+      "art": "\n  <defs><linearGradient id=\"roomDaySky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#8ec8ee\"/><stop offset=\"1\" stop-color=\"#e6f3fb\"/></linearGradient></defs>\n  <rect x=\"112\" y=\"132\" width=\"216\" height=\"196\" fill=\"url(#roomDaySky)\"/>\n  <circle cx=\"286\" cy=\"168\" r=\"20\" fill=\"#ffe9a0\"/>\n  <g fill=\"#ffffff\"><ellipse cx=\"170\" cy=\"190\" rx=\"30\" ry=\"12\"/><ellipse cx=\"196\" cy=\"182\" rx=\"22\" ry=\"12\"/><ellipse cx=\"240\" cy=\"224\" rx=\"26\" ry=\"10\"/></g>\n  <rect x=\"112\" y=\"278\" width=\"30\" height=\"50\" fill=\"#9fb2c4\"/><rect x=\"144\" y=\"295\" width=\"30\" height=\"50\" fill=\"#9fb2c4\"/><rect x=\"176\" y=\"288\" width=\"30\" height=\"50\" fill=\"#9fb2c4\"/><rect x=\"208\" y=\"281\" width=\"30\" height=\"50\" fill=\"#9fb2c4\"/><rect x=\"240\" y=\"298\" width=\"30\" height=\"50\" fill=\"#9fb2c4\"/><rect x=\"272\" y=\"291\" width=\"30\" height=\"50\" fill=\"#9fb2c4\"/><rect x=\"304\" y=\"284\" width=\"30\" height=\"50\" fill=\"#9fb2c4\"/>",
+      "parallax": 0,
+      "z": -99
+    },
+    {
+      "id": "windowFrame",
+      "art": "\n  <g stroke=\"#262230\" stroke-width=\"3\" stroke-linejoin=\"round\">\n    <rect x=\"106\" y=\"126\" width=\"228\" height=\"208\" fill=\"none\" stroke=\"#efe6d2\" stroke-width=\"10\"/>\n    <rect x=\"106\" y=\"126\" width=\"228\" height=\"208\" fill=\"none\" stroke=\"#262230\" stroke-width=\"2.4\"/>\n    <line x1=\"220\" y1=\"130\" x2=\"220\" y2=\"330\" stroke=\"#efe6d2\" stroke-width=\"7\"/>\n    <line x1=\"110\" y1=\"230\" x2=\"330\" y2=\"230\" stroke=\"#efe6d2\" stroke-width=\"7\"/>\n    <rect x=\"90\" y=\"334\" width=\"260\" height=\"14\" rx=\"4\" fill=\"#efe6d2\"/>\n    <path d=\"M80 124 h44 v230 h-44 Z\" fill=\"#c98a6a\"/>\n    <path d=\"M316 124 h44 v230 h-44 Z\" fill=\"#c98a6a\"/>\n    <line x1=\"80\" y1=\"180\" x2=\"124\" y2=\"180\" stroke=\"#a86a50\" stroke-width=\"3\"/>\n    <line x1=\"316\" y1=\"200\" x2=\"360\" y2=\"200\" stroke=\"#a86a50\" stroke-width=\"3\"/>\n  </g>",
+      "parallax": 0,
+      "z": -98
+    },
+    {
+      "id": "floor",
+      "art": "\n  <rect x=\"-400\" y=\"522\" width=\"2100\" height=\"220\" fill=\"#a5754b\"/>\n  <rect x=\"-400\" y=\"522\" width=\"2100\" height=\"6\" fill=\"#7f5736\"/>\n  <line x1=\"-400\" y1=\"556\" x2=\"1700\" y2=\"556\" stroke=\"#8f6340\" stroke-width=\"2.4\"/><line x1=\"-400\" y1=\"598\" x2=\"1700\" y2=\"598\" stroke=\"#8f6340\" stroke-width=\"2.4\"/><line x1=\"-400\" y1=\"648\" x2=\"1700\" y2=\"648\" stroke=\"#8f6340\" stroke-width=\"2.4\"/><line x1=\"-400\" y1=\"704\" x2=\"1700\" y2=\"704\" stroke=\"#8f6340\" stroke-width=\"2.4\"/>\n  <line x1=\"-60\" y1=\"528\" x2=\"-96\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"56\" y1=\"528\" x2=\"20\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"172\" y1=\"528\" x2=\"136\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"288\" y1=\"528\" x2=\"252\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"404\" y1=\"528\" x2=\"368\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"520\" y1=\"528\" x2=\"484\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"636\" y1=\"528\" x2=\"600\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"752\" y1=\"528\" x2=\"716\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"868\" y1=\"528\" x2=\"832\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"984\" y1=\"528\" x2=\"948\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"1100\" y1=\"528\" x2=\"1064\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"1216\" y1=\"528\" x2=\"1180\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"1332\" y1=\"528\" x2=\"1296\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/><line x1=\"1448\" y1=\"528\" x2=\"1412\" y2=\"720\" stroke=\"#8f6340\" stroke-width=\"2.2\"/>\n  <ellipse cx=\"660\" cy=\"672\" rx=\"430\" ry=\"36\" fill=\"#4c6b78\"/>\n  <ellipse cx=\"660\" cy=\"672\" rx=\"392\" ry=\"28\" fill=\"none\" stroke=\"#7fa3ae\" stroke-width=\"4\"/>",
+      "parallax": 1,
+      "z": -50
+    },
+    {
+      "id": "desk",
+      "art": "\n  <g stroke=\"#262230\" stroke-width=\"3\" stroke-linejoin=\"round\">\n    <ellipse cx=\"430\" cy=\"644\" rx=\"250\" ry=\"12\" fill=\"#6f5238\" stroke=\"none\"/>\n    <!-- chair -->\n    <rect x=\"536\" y=\"368\" width=\"18\" height=\"150\" rx=\"9\" fill=\"#5a6b7c\"/>\n    <rect x=\"552\" y=\"526\" width=\"86\" height=\"16\" rx=\"7\" fill=\"#4b5a69\"/>\n    <rect x=\"562\" y=\"540\" width=\"10\" height=\"104\" fill=\"#3f4c59\"/>\n    <rect x=\"622\" y=\"540\" width=\"10\" height=\"104\" fill=\"#3f4c59\"/>\n    <!-- desk -->\n    <rect x=\"264\" y=\"484\" width=\"12\" height=\"126\" fill=\"#5d3f2c\"/>\n    <rect x=\"612\" y=\"484\" width=\"12\" height=\"126\" fill=\"#5d3f2c\"/>\n    <rect x=\"286\" y=\"486\" width=\"340\" height=\"100\" fill=\"#6a452c\"/>\n    <rect x=\"304\" y=\"500\" width=\"120\" height=\"70\" rx=\"4\" fill=\"none\" stroke=\"#4f3320\" stroke-width=\"2.4\"/>\n    <rect x=\"344\" y=\"530\" width=\"40\" height=\"8\" rx=\"4\" fill=\"#c9a25c\" stroke=\"none\"/>\n    <rect x=\"440\" y=\"486\" width=\"180\" height=\"100\" fill=\"#63402a\"/>\n    <rect x=\"228\" y=\"466\" width=\"416\" height=\"18\" rx=\"4\" fill=\"#7a5336\"/>\n    <rect x=\"228\" y=\"466\" width=\"416\" height=\"5\" rx=\"2\" fill=\"#946a47\" stroke=\"none\"/>\n    <!-- laptop (screen on the left, facing Miles) -->\n    <polygon points=\"390,464 510,464 512,458 392,458\" fill=\"#343a45\"/>\n    <polygon points=\"392,458 402,458 388,356 372,356\" fill=\"#2b303b\"/>\n    <polygon points=\"374,360 386,360 398,452 392,456\" fill=\"#5fa8e0\" stroke=\"none\"/>\n    <circle cx=\"384\" cy=\"380\" r=\"3\" fill=\"#9fd4ff\" stroke=\"none\"/>\n    <polygon points=\"386,364 384,364 286,462 376,462\" fill=\"#806856\" stroke=\"none\"/>\n    <!-- desk lamp -->\n    <rect x=\"596\" y=\"452\" width=\"34\" height=\"12\" rx=\"4\" fill=\"#3a414c\"/>\n    <line x1=\"616\" y1=\"452\" x2=\"600\" y2=\"396\" stroke=\"#3a414c\" stroke-width=\"5\"/>\n    <line x1=\"600\" y1=\"396\" x2=\"548\" y2=\"382\" stroke=\"#3a414c\" stroke-width=\"5\"/>\n    <path d=\"M552 368 L520 372 L514 396 L544 402 Z\" fill=\"#c9a25c\"/>\n  </g>",
+      "parallax": 1,
+      "z": -12
+    }
+  ],
+  "actors": [
+    {
+      "id": "miles",
+      "character": "miles",
+      "x": 600,
+      "y": 648,
+      "scale": 0.72,
+      "flip": false,
+      "z": 2
+    },
+    {
+      "id": "dylan",
+      "character": "dylan",
+      "x": 860,
+      "y": 648,
+      "scale": 0.72,
+      "flip": true,
+      "z": 2
+    },
+    {
+      "id": "wallClock",
+      "character": "clock",
+      "x": 1120,
+      "y": 168,
+      "scale": 1,
+      "flip": false,
+      "z": -92,
+      "holds": 0,
+      "twos": false
+    }
+  ],
+  "props": [
+    {
+      "id": "folder",
+      "art": "<g stroke=\"#262230\" stroke-width=\"2.4\" stroke-linejoin=\"round\"><path d=\"M-44 0 L-44 -62 L-10 -62 L-2 -52 L44 -52 L44 0 Z\" fill=\"#c9a25c\"/><rect x=\"-34\" y=\"-44\" width=\"68\" height=\"8\" rx=\"3\" fill=\"#f6f2e8\" stroke=\"none\"/><rect x=\"-44\" y=\"-12\" width=\"88\" height=\"6\" fill=\"#a8853f\" stroke=\"none\"/></g>",
+      "x": 548,
+      "y": 434,
+      "z": 3
+    },
+    {
+      "id": "cup1",
+      "art": "<g stroke=\"#262230\" stroke-width=\"2.4\" stroke-linejoin=\"round\"><path d=\"M-20 0 L-15 -52 L15 -52 L20 0 Z\" fill=\"#efe7d8\"/><rect x=\"-18\" y=\"-46\" width=\"36\" height=\"12\" fill=\"#b9854e\"/><path d=\"M-17 -34 h34 l-2 16 h-30 Z\" fill=\"#c8583a\" stroke=\"none\"/><ellipse cx=\"0\" cy=\"-52\" rx=\"15\" ry=\"5\" fill=\"#d9d0be\"/><ellipse cx=\"0\" cy=\"-52\" rx=\"10\" ry=\"3\" fill=\"#8a6440\" stroke=\"none\"/></g>",
+      "x": 626,
+      "y": 440,
+      "z": 3
+    },
+    {
+      "id": "cup2",
+      "art": "<g stroke=\"#262230\" stroke-width=\"2.4\" stroke-linejoin=\"round\"><path d=\"M-20 0 L-15 -52 L15 -52 L20 0 Z\" fill=\"#efe7d8\"/><rect x=\"-18\" y=\"-46\" width=\"36\" height=\"12\" fill=\"#b9854e\"/><path d=\"M-17 -34 h34 l-2 16 h-30 Z\" fill=\"#c8583a\" stroke=\"none\"/><ellipse cx=\"0\" cy=\"-52\" rx=\"15\" ry=\"5\" fill=\"#d9d0be\"/><ellipse cx=\"0\" cy=\"-52\" rx=\"10\" ry=\"3\" fill=\"#8a6440\" stroke=\"none\"/></g>",
+      "x": 606,
+      "y": 440,
+      "z": 3
+    }
+  ],
+  "tracks": {
+    "layers.windowNight.opacity": [
+      [
+        0,
+        0
+      ]
+    ],
+    "layers.windowDay.opacity": [
+      [
+        0,
+        1
+      ]
+    ],
+    "lights.lamp.intensity": [
+      [
+        0,
+        0
+      ]
+    ],
+    "lights.screen.intensity": [
+      [
+        0,
+        0
+      ]
+    ],
+    "lights.sun.intensity": [
+      [
+        0,
+        1
+      ]
+    ],
+    "lights.key.intensity": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  "lighting": {
+    "ambient": {
+      "color": "#1c1f4a",
+      "opacity": 0.12
+    },
+    "lights": [
+      {
+        "id": "lamp",
+        "type": "point",
+        "x": 536,
+        "y": 392,
+        "radius": 420,
+        "glow": 0.38,
+        "color": "#ffcf8a",
+        "flicker": {
+          "amount": 0.03
+        }
+      },
+      {
+        "id": "screen",
+        "type": "point",
+        "x": 380,
+        "y": 410,
+        "radius": 250,
+        "glow": 0.22,
+        "color": "#9fd4ff"
+      },
+      {
+        "id": "sun",
+        "type": "point",
+        "x": 220,
+        "y": 220,
+        "radius": 520,
+        "glow": 0.3,
+        "color": "#fff0b8"
+      },
+      {
+        "id": "key",
+        "type": "directional",
+        "angle": 120,
+        "glow": 0
+      }
+    ],
+    "vignette": {
+      "color": "#000",
+      "opacity": 0.3
+    }
+  },
+  "animation": {
+    "arcs": 1
+  },
+  "script": [
+    {
+      "at": 0,
+      "actor": "miles",
+      "action": "play",
+      "clip": "idle",
+      "loop": true,
+      "layer": -1,
+      "fadeIn": 0
+    },
+    {
+      "at": 0,
+      "actor": "miles",
+      "action": "pose",
+      "control": "emotion",
+      "value": "nervous",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "actor": "miles",
+      "action": "pose",
+      "control": "view",
+      "value": "profile",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "actor": "dylan",
+      "action": "play",
+      "clip": "idle",
+      "loop": true,
+      "layer": -1,
+      "fadeIn": 0
+    },
+    {
+      "at": 0,
+      "actor": "dylan",
+      "action": "pose",
+      "control": "emotion",
+      "value": "calm",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "actor": "dylan",
+      "action": "pose",
+      "control": "view",
+      "value": "profile",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "actor": "wallClock",
+      "action": "play",
+      "clip": "loop",
+      "loop": true,
+      "fadeIn": 0
+    },
+    {
+      "at": 0,
+      "action": "light",
+      "channel": "lighting.grade.color",
+      "value": "#ff9d5c",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "action": "light",
+      "channel": "lighting.grade.opacity",
+      "value": 0.22,
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "action": "light",
+      "channel": "lighting.ambient.color",
+      "value": "#1c1f4a",
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "action": "light",
+      "channel": "lighting.ambient.opacity",
+      "value": 0,
+      "duration": 0
+    },
+    {
+      "at": 0,
+      "action": "camera",
+      "frame": [
+        "miles"
+      ],
+      "padding": 140,
+      "minZoom": 1,
+      "maxZoom": 2.4,
+      "blend": 1.2,
+      "band": [
+        198,
+        545
+      ]
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "y",
+      "value": 759,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.ground.y",
+      "value": -154.167,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.legF1.rotation",
+      "value": -85.3,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.legF2.rotation",
+      "value": 85.3,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "ik.footF.mix",
+      "value": 0,
+      "duration": 0.3
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.legB1.rotation",
+      "value": -85.3,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.legB2.rotation",
+      "value": 85.3,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "ik.footB.mix",
+      "value": 0,
+      "duration": 0.3
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.body.rotation",
+      "value": 4,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -3.28,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": -0.62,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -69.2,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 31.91,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": -3.28,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": 0.63,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -69.2,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -31.91,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 0.3,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.5,
+      "ease": "easeOut"
+    },
+    {
+      "at": 1.411,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 1.531,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 1.89,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -8.24,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 1.89,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 1.89,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 7.742,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 1.89,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -67.06,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 1.89,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 16.503,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 1.89,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 1.965,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -13.2,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 1.965,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 1.965,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 16.105,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 1.965,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -64.92,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 1.965,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 1.095,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 1.965,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 2.04,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -18.16,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 2.04,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 2.04,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 24.467,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 2.04,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -62.78,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 2.04,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": -14.312,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 2.04,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 2.115,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -23.12,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 2.115,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 2.115,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 32.83,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 2.115,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -60.64,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 2.115,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": -29.72,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 2.115,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 2.182,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 2.19,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -23.12,
+      "duration": 1.4,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 2.19,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 32.83,
+      "duration": 1.4,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 2.19,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 1.4,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 2.19,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -60.65,
+      "duration": 1.4,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 2.19,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": -29.71,
+      "duration": 1.4,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 2.19,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 1.4,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 2.19,
+      "actor": "miles",
+      "action": "set",
+      "channel": "parts.handF.variant",
+      "value": "open",
+      "duration": 0
+    },
+    {
+      "at": 2.302,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 2.96,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -33.067,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 2.96,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 2.96,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 25.18,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 2.96,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -56.465,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 2.96,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": -19.402,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 2.96,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 3.035,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -43.015,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 3.035,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 3.035,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 17.53,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 3.035,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -52.29,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 3.035,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": -9.085,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 3.035,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 3.11,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -52.962,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 3.11,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 3.11,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 9.88,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 3.11,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -48.115,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 3.11,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 1.232,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 3.11,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 3.185,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -62.91,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 3.185,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 3.185,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 2.23,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 3.185,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -43.94,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 3.185,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 11.55,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 3.185,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 3.26,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -62.9,
+      "duration": 1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 3.26,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 2.24,
+      "duration": 1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 3.26,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 3.26,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -43.94,
+      "duration": 1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 3.26,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 11.54,
+      "duration": 1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 3.26,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 3.26,
+      "actor": "miles",
+      "action": "set",
+      "channel": "parts.handF.variant",
+      "value": "open",
+      "duration": 0
+    },
+    {
+      "at": 3.53,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 3.65,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 4.218,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 4.26,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -47.995,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 4.26,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 4.26,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 1.525,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 4.26,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -50.255,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 4.26,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 16.633,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 4.26,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 4.338,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 4.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -47.175,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 4.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 4.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 1.68,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 4.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -32.955,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 4.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 8.655,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 4.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 4.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": -2.46,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 4.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 4.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": 0.473,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 4.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -51.9,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 4.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -23.932,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 4.34,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeIn"
+    },
+    {
+      "at": 4.415,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -31.45,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.415,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.415,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 1.12,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.415,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -21.97,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.415,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 5.77,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.415,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.415,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": -1.64,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.415,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.415,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": 0.315,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.415,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -34.6,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.415,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -15.955,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.415,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.49,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -15.725,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.49,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.49,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 0.56,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.49,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -10.985,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.49,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 2.885,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.49,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.49,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": -0.82,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.49,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.49,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": 0.157,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.49,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -17.3,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.49,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -7.977,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.49,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "linear"
+    },
+    {
+      "at": 4.565,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 4.565,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 4.565,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 4.565,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 4.565,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 4.565,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 4.565,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 4.565,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 4.565,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 4.565,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 4.565,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 4.565,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.075,
+      "ease": "easeOut"
+    },
+    {
+      "at": 4.64,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 6.7,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.64,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 9.71,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.64,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.64,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -41.53,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.64,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 21.09,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.64,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.64,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": 6.7,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.64,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": -9.71,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.64,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.64,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -41.53,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.64,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -21.09,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.64,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.64,
+      "actor": "miles",
+      "action": "set",
+      "channel": "parts.handF.variant",
+      "value": "open",
+      "duration": 0
+    },
+    {
+      "at": 4.75,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 5.4,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.75,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 11.27,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.75,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.75,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -60.53,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.75,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 15.75,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.75,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.75,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": 5.4,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.75,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": -11.27,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.75,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.75,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -60.53,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.75,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -15.75,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.75,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.85,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 7.64,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.85,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 12.97,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.85,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.85,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -79.2,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.85,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 12.6,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.85,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.85,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": 7.64,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.85,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": -12.97,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.85,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.85,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -79.2,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.85,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -12.6,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.85,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.1,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.95,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 12.98,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.95,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 14.51,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.95,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.95,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -99.2,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.95,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 9.83,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.95,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.95,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": 12.98,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.95,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": -14.51,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.95,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.95,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -99.2,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.95,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -9.83,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 4.95,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.11,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.06,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 12.98,
+      "duration": 0.42,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.06,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 14.51,
+      "duration": 0.42,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.06,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.42,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.06,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -99.2,
+      "duration": 0.42,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.06,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 9.83,
+      "duration": 0.42,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.06,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.42,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.06,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": 12.98,
+      "duration": 0.42,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.06,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": -14.51,
+      "duration": 0.42,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.06,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.42,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.06,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -99.2,
+      "duration": 0.42,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.06,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -9.83,
+      "duration": 0.42,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.06,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.42,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.48,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 7.64,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.48,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 12.97,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.48,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.48,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -79.2,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.48,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 12.6,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.48,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.48,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": 7.64,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.48,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": -12.97,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.48,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.48,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -79.2,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.48,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -12.6,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.48,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.57,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 5.4,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.57,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 11.27,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.57,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.57,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -60.53,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.57,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 15.74,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.57,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.57,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": 5.4,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.57,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": -11.27,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.57,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.57,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -60.53,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.57,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -15.74,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.57,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.66,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 6.7,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.66,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 9.71,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.66,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.66,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -41.52,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.66,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 21.1,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.66,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.66,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": 6.7,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.66,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": -9.71,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.66,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.66,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -41.52,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.66,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -21.1,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.66,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.72,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 5.75,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.75,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.75,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.75,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.75,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.75,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.75,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.75,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.75,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.75,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.75,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.75,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.09,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 5.84,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -0.82,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 5.84,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 5.84,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": -0.155,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 5.84,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -17.3,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 5.84,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 7.978,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 5.84,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 5.84,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": -0.82,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 5.84,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 5.84,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": 0.158,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 5.84,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -17.3,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 5.84,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -7.977,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 5.84,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 5.84,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 5.952,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -1.64,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 5.952,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 5.952,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": -0.31,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 5.952,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -34.6,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 5.952,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 15.955,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 5.952,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 5.952,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": -1.64,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 5.952,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 5.952,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": 0.315,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 5.952,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -34.6,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 5.952,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -15.955,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 5.952,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 6.065,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -2.46,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 6.065,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 6.065,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": -0.465,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 6.065,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -51.9,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 6.065,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 23.933,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 6.065,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 6.065,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": -2.46,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 6.065,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 6.065,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": 0.473,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 6.065,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -51.9,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 6.065,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -23.932,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 6.065,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 6.177,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -3.28,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 6.177,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": -0.62,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 6.177,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 6.177,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -69.2,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 6.177,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 6.177,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 31.91,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 6.177,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": -3.28,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 6.177,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": 0.63,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 6.177,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 6.177,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -69.2,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 6.177,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 6.177,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -31.91,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 6.279,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 6.399,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 7.948,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": "closed",
+      "duration": 0
+    },
+    {
+      "at": 7.99,
+      "actor": "dylan",
+      "action": "lookAt",
+      "target": "miles"
+    },
+    {
+      "at": 8.073,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 8.09,
+      "actor": "dylan",
+      "action": "pose",
+      "control": "emotion",
+      "value": "calm",
+      "duration": 0.35
+    },
+    {
+      "at": 8.344,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 8.464,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 9.428,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 9.51,
+      "actor": "dylan",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 9.548,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 9.61,
+      "actor": "dylan",
+      "action": "lookAt",
+      "target": "miles"
+    },
+    {
+      "at": 9.668,
+      "actor": "miles",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": "closed",
+      "duration": 0
+    },
+    {
+      "at": 9.71,
+      "actor": "miles",
+      "action": "pose",
+      "control": "head",
+      "value": "q64",
+      "duration": 0
+    },
+    {
+      "at": 9.71,
+      "actor": "miles",
+      "action": "lookAt",
+      "target": "dylan"
+    },
+    {
+      "at": 9.793,
+      "actor": "miles",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 9.81,
+      "action": "camera",
+      "frame": [
+        "miles",
+        "dylan"
+      ],
+      "on": "face",
+      "padding": 150,
+      "minZoom": 1,
+      "maxZoom": 2.4,
+      "blend": 1
+    },
+    {
+      "at": 9.81,
+      "actor": "dylan",
+      "action": "say",
+      "cues": [
+        {
+          "start": 0.02,
+          "end": 0.15,
+          "value": "B"
+        },
+        {
+          "start": 0.15,
+          "end": 0.25,
+          "value": "X"
+        },
+        {
+          "start": 0.25,
+          "end": 0.325,
+          "value": "B"
+        },
+        {
+          "start": 0.325,
+          "end": 0.46,
+          "value": "E"
+        },
+        {
+          "start": 0.46,
+          "end": 0.56,
+          "value": "X"
+        },
+        {
+          "start": 0.56,
+          "end": 0.84,
+          "value": "B"
+        },
+        {
+          "start": 0.84,
+          "end": 0.962,
+          "value": "X"
+        },
+        {
+          "start": 0.962,
+          "end": 1.003,
+          "value": "B"
+        },
+        {
+          "start": 1.003,
+          "end": 1.085,
+          "value": "C"
+        },
+        {
+          "start": 1.085,
+          "end": 1.18,
+          "value": "B"
+        },
+        {
+          "start": 1.18,
+          "end": 1.28,
+          "value": "X"
+        },
+        {
+          "start": 1.28,
+          "end": 1.316,
+          "value": "D"
+        },
+        {
+          "start": 1.316,
+          "end": 1.387,
+          "value": "B"
+        },
+        {
+          "start": 1.387,
+          "end": 1.59,
+          "value": "X"
+        },
+        {
+          "start": 1.6,
+          "end": 1.663,
+          "value": "B"
+        },
+        {
+          "start": 1.663,
+          "end": 1.79,
+          "value": "C"
+        },
+        {
+          "start": 1.79,
+          "end": 1.89,
+          "value": "X"
+        },
+        {
+          "start": 1.89,
+          "end": 1.95,
+          "value": "B"
+        },
+        {
+          "start": 1.95,
+          "end": 2.305,
+          "value": "X"
+        },
+        {
+          "start": 2.305,
+          "end": 2.367,
+          "value": "A"
+        },
+        {
+          "start": 2.367,
+          "end": 2.469,
+          "value": "F"
+        },
+        {
+          "start": 2.469,
+          "end": 2.52,
+          "value": "B"
+        },
+        {
+          "start": 2.52,
+          "end": 2.642,
+          "value": "X"
+        },
+        {
+          "start": 2.642,
+          "end": 2.737,
+          "value": "E"
+        },
+        {
+          "start": 2.737,
+          "end": 2.778,
+          "value": "B"
+        },
+        {
+          "start": 2.778,
+          "end": 2.86,
+          "value": "C"
+        },
+        {
+          "start": 2.86,
+          "end": 2.972,
+          "value": "X"
+        },
+        {
+          "start": 2.972,
+          "end": 3.011,
+          "value": "H"
+        },
+        {
+          "start": 3.011,
+          "end": 3.061,
+          "value": "F"
+        },
+        {
+          "start": 3.061,
+          "end": 3.133,
+          "value": "D"
+        },
+        {
+          "start": 3.133,
+          "end": 3.24,
+          "value": "B"
+        },
+        {
+          "start": 3.24,
+          "end": 3.34,
+          "value": "X"
+        },
+        {
+          "start": 3.34,
+          "end": 3.419,
+          "value": "F"
+        },
+        {
+          "start": 3.419,
+          "end": 3.55,
+          "value": "B"
+        },
+        {
+          "start": 3.55,
+          "end": 3.65,
+          "value": "X"
+        },
+        {
+          "start": 3.65,
+          "end": 3.719,
+          "value": "E"
+        },
+        {
+          "start": 3.719,
+          "end": 3.89,
+          "value": "B"
+        },
+        {
+          "start": 3.89,
+          "end": 3.99,
+          "value": "X"
+        },
+        {
+          "start": 3.99,
+          "end": 4.032,
+          "value": "E"
+        },
+        {
+          "start": 4.032,
+          "end": 4.08,
+          "value": "C"
+        },
+        {
+          "start": 4.08,
+          "end": 4.211,
+          "value": "B"
+        },
+        {
+          "start": 4.211,
+          "end": 4.58,
+          "value": "X"
+        },
+        {
+          "start": 4.58,
+          "end": 4.73,
+          "value": "B"
+        },
+        {
+          "start": 4.73,
+          "end": 4.83,
+          "value": "X"
+        },
+        {
+          "start": 4.83,
+          "end": 4.932,
+          "value": "F"
+        },
+        {
+          "start": 4.932,
+          "end": 5.04,
+          "value": "B"
+        },
+        {
+          "start": 5.04,
+          "end": 5.14,
+          "value": "X"
+        },
+        {
+          "start": 5.14,
+          "end": 5.227,
+          "value": "D"
+        },
+        {
+          "start": 5.227,
+          "end": 5.34,
+          "value": "B"
+        },
+        {
+          "start": 5.34,
+          "end": 5.44,
+          "value": "X"
+        },
+        {
+          "start": 5.44,
+          "end": 5.486,
+          "value": "C"
+        },
+        {
+          "start": 5.486,
+          "end": 5.528,
+          "value": "A"
+        },
+        {
+          "start": 5.528,
+          "end": 5.599,
+          "value": "C"
+        },
+        {
+          "start": 5.599,
+          "end": 5.684,
+          "value": "A"
+        },
+        {
+          "start": 5.684,
+          "end": 5.755,
+          "value": "C"
+        },
+        {
+          "start": 5.755,
+          "end": 5.79,
+          "value": "B"
+        },
+        {
+          "start": 5.79,
+          "end": 5.89,
+          "value": "X"
+        },
+        {
+          "start": 5.89,
+          "end": 5.925,
+          "value": "B"
+        },
+        {
+          "start": 5.925,
+          "end": 6.06,
+          "value": "C"
+        },
+        {
+          "start": 6.06,
+          "end": 6.16,
+          "value": "X"
+        },
+        {
+          "start": 6.16,
+          "end": 6.264,
+          "value": "D"
+        },
+        {
+          "start": 6.264,
+          "end": 6.37,
+          "value": "B"
+        },
+        {
+          "start": 6.37,
+          "end": 6.47,
+          "value": "X"
+        },
+        {
+          "start": 6.47,
+          "end": 6.536,
+          "value": "B"
+        },
+        {
+          "start": 6.536,
+          "end": 6.586,
+          "value": "A"
+        },
+        {
+          "start": 6.586,
+          "end": 6.67,
+          "value": "C"
+        },
+        {
+          "start": 6.67,
+          "end": 6.77,
+          "value": "X"
+        },
+        {
+          "start": 6.77,
+          "end": 6.825,
+          "value": "B"
+        },
+        {
+          "start": 6.825,
+          "end": 6.94,
+          "value": "E"
+        },
+        {
+          "start": 6.94,
+          "end": 7.047,
+          "value": "X"
+        },
+        {
+          "start": 7.047,
+          "end": 7.114,
+          "value": "B"
+        },
+        {
+          "start": 7.114,
+          "end": 7.182,
+          "value": "F"
+        },
+        {
+          "start": 7.182,
+          "end": 7.249,
+          "value": "D"
+        },
+        {
+          "start": 7.249,
+          "end": 7.323,
+          "value": "H"
+        },
+        {
+          "start": 7.323,
+          "end": 7.39,
+          "value": "B"
+        },
+        {
+          "start": 7.39,
+          "end": 7.49,
+          "value": "X"
+        },
+        {
+          "start": 7.49,
+          "end": 7.731,
+          "value": "B"
+        },
+        {
+          "start": 7.731,
+          "end": 7.81,
+          "value": "C"
+        },
+        {
+          "start": 7.81,
+          "end": 7.85,
+          "value": "B"
+        },
+        {
+          "start": 7.85,
+          "end": 7.978,
+          "value": "X"
+        },
+        {
+          "start": 7.978,
+          "end": 8.022,
+          "value": "B"
+        },
+        {
+          "start": 8.022,
+          "end": 8.11,
+          "value": "C"
+        },
+        {
+          "start": 8.11,
+          "end": 8.21,
+          "value": "X"
+        },
+        {
+          "start": 8.21,
+          "end": 8.269,
+          "value": "E"
+        },
+        {
+          "start": 8.269,
+          "end": 8.34,
+          "value": "G"
+        },
+        {
+          "start": 8.34,
+          "end": 8.448,
+          "value": "X"
+        },
+        {
+          "start": 8.448,
+          "end": 8.545,
+          "value": "E"
+        },
+        {
+          "start": 8.545,
+          "end": 8.593,
+          "value": "B"
+        },
+        {
+          "start": 8.593,
+          "end": 8.69,
+          "value": "C"
+        },
+        {
+          "start": 8.69,
+          "end": 8.79,
+          "value": "X"
+        },
+        {
+          "start": 8.79,
+          "end": 8.95,
+          "value": "B"
+        },
+        {
+          "start": 8.95,
+          "end": 9.4,
+          "value": "X"
+        }
+      ]
+    },
+    {
+      "at": 9.96,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 1.24,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 9.96,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 11.51,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 9.96,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 9.96,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -37.38,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 9.96,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 39.62,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 9.96,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 9.96,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "parts.handF.variant",
+      "value": "open",
+      "duration": 0
+    },
+    {
+      "at": 10.072,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -1.94,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 10.072,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 11.05,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 10.072,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 10.072,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -53.89,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 10.072,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 35.07,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 10.072,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 10.185,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -2.23,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 10.185,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 11.06,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 10.185,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 10.185,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -70.14,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 10.185,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 35.69,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 10.185,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 10.297,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -0.65,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 10.297,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 11.18,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 10.297,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 10.297,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -87.3,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 10.297,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 39.67,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 10.297,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 10.31,
+      "actor": "miles",
+      "action": "pose",
+      "control": "emotion",
+      "value": "sad",
+      "duration": 0.35
+    },
+    {
+      "at": 10.31,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.head.rotation",
+      "value": 3,
+      "duration": 0.08,
+      "ease": "sineOut"
+    },
+    {
+      "at": 10.39,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.head.rotation",
+      "value": 0,
+      "duration": 0.16,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 10.395,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 10.515,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 11.137,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -0.488,
+      "duration": 0.098,
+      "ease": "easeIn"
+    },
+    {
+      "at": 11.137,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "easeIn"
+    },
+    {
+      "at": 11.137,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 8.385,
+      "duration": 0.098,
+      "ease": "easeIn"
+    },
+    {
+      "at": 11.137,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -65.475,
+      "duration": 0.098,
+      "ease": "easeIn"
+    },
+    {
+      "at": 11.137,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 29.753,
+      "duration": 0.098,
+      "ease": "easeIn"
+    },
+    {
+      "at": 11.137,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "easeIn"
+    },
+    {
+      "at": 11.236,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -0.325,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 11.236,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 11.236,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 5.59,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 11.236,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -43.65,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 11.236,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 19.835,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 11.236,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 11.334,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -0.162,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 11.334,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 11.334,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 2.795,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 11.334,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -21.825,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 11.334,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 9.918,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 11.334,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 11.432,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "easeOut"
+    },
+    {
+      "at": 11.432,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "easeOut"
+    },
+    {
+      "at": 11.432,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "easeOut"
+    },
+    {
+      "at": 11.432,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "easeOut"
+    },
+    {
+      "at": 11.432,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "easeOut"
+    },
+    {
+      "at": 11.432,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "easeOut"
+    },
+    {
+      "at": 11.53,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": 0.04,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 11.53,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": -10,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 11.53,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 11.53,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -31.92,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 11.53,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -40.78,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 11.53,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 11.53,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "parts.handB.variant",
+      "value": "open",
+      "duration": 0
+    },
+    {
+      "at": 11.64,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.head.rotation",
+      "value": 3,
+      "duration": 0.08,
+      "ease": "sineOut"
+    },
+    {
+      "at": 11.642,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": -3.12,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 11.642,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": -9.39,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 11.642,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 11.642,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -46.15,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 11.642,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -36.9,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 11.642,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 11.72,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.head.rotation",
+      "value": 0,
+      "duration": 0.16,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 11.755,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": -3.34,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 11.755,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": -9.31,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 11.755,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 11.755,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -60.26,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 11.755,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -37.76,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 11.755,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 11.867,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": -1.48,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 11.867,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": -9.59,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 11.867,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 11.867,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -75.25,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 11.867,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -41.46,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 11.867,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 12.451,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 12.571,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 12.707,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": -1.11,
+      "duration": 0.098,
+      "ease": "easeIn"
+    },
+    {
+      "at": 12.707,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "easeIn"
+    },
+    {
+      "at": 12.707,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": -7.192,
+      "duration": 0.098,
+      "ease": "easeIn"
+    },
+    {
+      "at": 12.707,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -56.437,
+      "duration": 0.098,
+      "ease": "easeIn"
+    },
+    {
+      "at": 12.707,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -31.095,
+      "duration": 0.098,
+      "ease": "easeIn"
+    },
+    {
+      "at": 12.707,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "easeIn"
+    },
+    {
+      "at": 12.806,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": -0.74,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 12.806,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 12.806,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": -4.795,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 12.806,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -37.625,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 12.806,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -20.73,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 12.806,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 12.904,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": -0.37,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 12.904,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 12.904,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": -2.397,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 12.904,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -18.812,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 12.904,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -10.365,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 12.904,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 12.99,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 12.99,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 12.99,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 12.99,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 12.99,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 12.99,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 12.99,
+      "actor": "dylan",
+      "action": "play",
+      "clip": "point",
+      "loop": false,
+      "fadeIn": 0.25,
+      "fadeOut": 0.3
+    },
+    {
+      "at": 13.002,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "easeOut"
+    },
+    {
+      "at": 13.002,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "easeOut"
+    },
+    {
+      "at": 13.002,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "easeOut"
+    },
+    {
+      "at": 13.002,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "easeOut"
+    },
+    {
+      "at": 13.002,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "easeOut"
+    },
+    {
+      "at": 13.002,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "easeOut"
+    },
+    {
+      "at": 13.74,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.head.rotation",
+      "value": 3,
+      "duration": 0.08,
+      "ease": "sineOut"
+    },
+    {
+      "at": 13.82,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.head.rotation",
+      "value": 0,
+      "duration": 0.16,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 14.455,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 14.575,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 14.67,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": 0.41,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 14.67,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": -10.44,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 14.67,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 14.67,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -33.62,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 14.67,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -40.48,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 14.67,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 14.67,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "parts.handB.variant",
+      "value": "open",
+      "duration": 0
+    },
+    {
+      "at": 14.782,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": -2.75,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 14.782,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": -9.88,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 14.782,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 14.782,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -48.56,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 14.782,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -36.45,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 14.782,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 14.895,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": -3,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 14.895,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": -9.81,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 14.895,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 14.895,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -63.33,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 14.895,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -37.28,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 14.895,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 15.007,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": -1.2,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 15.007,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": -10.03,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 15.007,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 15.007,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -78.94,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 15.007,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -41.15,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 15.007,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 15.09,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 15.09,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 15.09,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 15.09,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 15.09,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 15.09,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.2,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 15.09,
+      "actor": "dylan",
+      "action": "play",
+      "clip": "present",
+      "loop": false,
+      "fadeIn": 0.25,
+      "fadeOut": 0.3
+    },
+    {
+      "at": 15.19,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.head.rotation",
+      "value": 3,
+      "duration": 0.08,
+      "ease": "sineOut"
+    },
+    {
+      "at": 15.27,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.head.rotation",
+      "value": 0,
+      "duration": 0.16,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 15.847,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": -0.9,
+      "duration": 0.098,
+      "ease": "easeIn"
+    },
+    {
+      "at": 15.847,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "easeIn"
+    },
+    {
+      "at": 15.847,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": -7.522,
+      "duration": 0.098,
+      "ease": "easeIn"
+    },
+    {
+      "at": 15.847,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -59.205,
+      "duration": 0.098,
+      "ease": "easeIn"
+    },
+    {
+      "at": 15.847,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -30.862,
+      "duration": 0.098,
+      "ease": "easeIn"
+    },
+    {
+      "at": 15.847,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "easeIn"
+    },
+    {
+      "at": 15.946,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": -0.6,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 15.946,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 15.946,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": -5.015,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 15.946,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -39.47,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 15.946,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -20.575,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 15.946,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 16.044,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": -0.3,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 16.044,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 16.044,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": -2.508,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 16.044,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": -19.735,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 16.044,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": -10.288,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 16.044,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 16.142,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.rotation",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "easeOut"
+    },
+    {
+      "at": 16.142,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.spread",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "easeOut"
+    },
+    {
+      "at": 16.142,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB1.turn",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "easeOut"
+    },
+    {
+      "at": 16.142,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.rotation",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "easeOut"
+    },
+    {
+      "at": 16.142,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.spread",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "easeOut"
+    },
+    {
+      "at": 16.142,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armB2.turn",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "easeOut"
+    },
+    {
+      "at": 16.463,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 16.583,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 17.81,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 0.06,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 17.81,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 9.96,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 17.81,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 17.81,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -33.9,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 17.81,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 41.05,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 17.81,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeIn"
+    },
+    {
+      "at": 17.81,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "parts.handF.variant",
+      "value": "open",
+      "duration": 0
+    },
+    {
+      "at": 17.923,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -3.68,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 17.923,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 8.74,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 17.923,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 17.923,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -48.44,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 17.923,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 37.73,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 17.923,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 18.035,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -4.37,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 18.035,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 7.98,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 18.035,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 18.035,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -62.87,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 18.035,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 39.39,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 18.035,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "linear"
+    },
+    {
+      "at": 18.147,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -3.03,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 18.147,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 7.27,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 18.147,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 18.147,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -78.01,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 18.147,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 44.19,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 18.147,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.113,
+      "ease": "easeOut"
+    },
+    {
+      "at": 18.477,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 18.54,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.head.rotation",
+      "value": 3,
+      "duration": 0.08,
+      "ease": "sineOut"
+    },
+    {
+      "at": 18.597,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 18.62,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.head.rotation",
+      "value": 0,
+      "duration": 0.16,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 18.988,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -2.272,
+      "duration": 0.098,
+      "ease": "easeIn"
+    },
+    {
+      "at": 18.988,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "easeIn"
+    },
+    {
+      "at": 18.988,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 5.453,
+      "duration": 0.098,
+      "ease": "easeIn"
+    },
+    {
+      "at": 18.988,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -58.508,
+      "duration": 0.098,
+      "ease": "easeIn"
+    },
+    {
+      "at": 18.988,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 33.143,
+      "duration": 0.098,
+      "ease": "easeIn"
+    },
+    {
+      "at": 18.988,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "easeIn"
+    },
+    {
+      "at": 19.086,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -1.515,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 19.086,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 19.086,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 3.635,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 19.086,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -39.005,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 19.086,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 22.095,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 19.086,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 19.184,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": -0.757,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 19.184,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 19.184,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 1.818,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 19.184,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": -19.502,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 19.184,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 11.048,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 19.184,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "linear"
+    },
+    {
+      "at": 19.282,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.rotation",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "easeOut"
+    },
+    {
+      "at": 19.282,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.spread",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "easeOut"
+    },
+    {
+      "at": 19.282,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF1.turn",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "easeOut"
+    },
+    {
+      "at": 19.282,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.rotation",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "easeOut"
+    },
+    {
+      "at": 19.282,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.spread",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "easeOut"
+    },
+    {
+      "at": 19.282,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.armF2.turn",
+      "value": 0,
+      "duration": 0.098,
+      "ease": "easeOut"
+    },
+    {
+      "at": 19.43,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "parts.handB.variant",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 20.077,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 20.197,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 20.486,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": -2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 20.606,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 21.639,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 21.759,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 22.348,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": "closed",
+      "duration": 0
+    },
+    {
+      "at": 22.39,
+      "actor": "dylan",
+      "action": "pose",
+      "control": "view",
+      "value": "q24",
+      "duration": 0
+    },
+    {
+      "at": 22.46,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "rotation",
+      "value": -3,
+      "duration": 0.18,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 22.473,
+      "actor": "dylan",
+      "action": "pose",
+      "control": "view",
+      "value": "half",
+      "duration": 0
+    },
+    {
+      "at": 22.473,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "parts.eyes.variant",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 22.49,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 2,
+      "duration": 0.03,
+      "ease": "sineOut"
+    },
+    {
+      "at": 22.557,
+      "actor": "dylan",
+      "action": "pose",
+      "control": "view",
+      "value": "front",
+      "duration": 0
+    },
+    {
+      "at": 22.61,
+      "actor": "miles",
+      "action": "set",
+      "channel": "bones.pupils.x",
+      "value": 0,
+      "duration": 0.03,
+      "ease": "sineIn"
+    },
+    {
+      "at": 22.64,
+      "action": "camera",
+      "frame": [
+        "dylan"
+      ],
+      "padding": 140,
+      "minZoom": 1,
+      "maxZoom": 2.4,
+      "blend": 1.2,
+      "band": [
+        184,
+        542
+      ]
+    },
+    {
+      "at": 22.64,
+      "actor": "dylan",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 22.64,
+      "actor": "dylan",
+      "action": "lookAt",
+      "target": null
+    },
+    {
+      "at": 22.64,
+      "actor": "dylan",
+      "action": "pose",
+      "control": "head",
+      "value": null,
+      "duration": 0
+    },
+    {
+      "at": 22.64,
+      "actor": "dylan",
+      "action": "walkTo",
+      "x": 1876,
+      "duration": 4.41,
+      "clip": "walk"
+    },
+    {
+      "at": 22.64,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "rotation",
+      "value": 5,
+      "duration": 0.25,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 22.723,
+      "actor": "dylan",
+      "action": "pose",
+      "control": "view",
+      "value": "half",
+      "duration": 0
+    },
+    {
+      "at": 22.807,
+      "actor": "dylan",
+      "action": "pose",
+      "control": "view",
+      "value": "q24",
+      "duration": 0
+    },
+    {
+      "at": 22.89,
+      "actor": "dylan",
+      "action": "pose",
+      "control": "view",
+      "value": "profile",
+      "duration": 0
+    },
+    {
+      "at": 23.64,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "rotation",
+      "value": -2.5,
+      "duration": 0.15,
+      "ease": "sineInOut"
+    },
+    {
+      "at": 23.64,
+      "actor": "dylan",
+      "action": "set",
+      "channel": "rotation",
+      "value": 0,
+      "duration": 0.3,
+      "ease": "sineInOut"
+    }
+  ]
+}

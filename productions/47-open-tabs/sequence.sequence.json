@@ -1,0 +1,483 @@
+{
+  "format": "toon-sequence",
+  "version": 1,
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "scenes": {
+    "intro-desk": "./intro-desk.scene.json",
+    "desk-clutter": "./desk-clutter.scene.json",
+    "browser-47": "./browser-47.scene.json",
+    "room-creative": "./room-creative.scene.json",
+    "room-chime": "./room-chime.scene.json",
+    "mail-northline": "./mail-northline.scene.json",
+    "room-smile": "./room-smile.scene.json",
+    "portfolio-folder": "./portfolio-folder.scene.json",
+    "room-tutorial": "./room-tutorial.scene.json",
+    "browser-rabbit": "./browser-rabbit.scene.json",
+    "room-late": "./room-late.scene.json",
+    "living-morning": "./living-morning.scene.json",
+    "living-talk": "./living-talk.scene.json",
+    "living-fade": "./living-fade.scene.json",
+    "living-dylan-answer": "./living-dylan-answer.scene.json",
+    "room-resolve": "./room-resolve.scene.json",
+    "flashback-list": "./flashback-list.scene.json",
+    "flashback-avoid": "./flashback-avoid.scene.json",
+    "flashback-organize": "./flashback-organize.scene.json",
+    "flashback-client": "./flashback-client.scene.json",
+    "flashback-montage": "./flashback-montage.scene.json",
+    "room-confront": "./room-confront.scene.json",
+    "room-defend": "./room-defend.scene.json",
+    "room-upset": "./room-upset.scene.json",
+    "experiment-setup": "./experiment-setup.scene.json",
+    "experiment-marks": "./experiment-marks.scene.json",
+    "experiment-53": "./experiment-53.scene.json",
+    "experiment-realize": "./experiment-realize.scene.json",
+    "room-look-laptop": "./room-look-laptop.scene.json",
+    "tabs-realization": "./tabs-realization.scene.json",
+    "choose-two": "./choose-two.scene.json",
+    "room-ask-dylan": "./room-ask-dylan.scene.json",
+    "room-clean": "./room-clean.scene.json",
+    "kitchen-put": "./kitchen-put.scene.json",
+    "kitchen-closed": "./kitchen-closed.scene.json",
+    "room-plan": "./room-plan.scene.json",
+    "room-day1": "./room-day1.scene.json",
+    "room-day3": "./room-day3.scene.json",
+    "kitchen-retrieve": "./kitchen-retrieve.scene.json",
+    "room-distracted": "./room-distracted.scene.json",
+    "room-return": "./room-return.scene.json",
+    "room-progress": "./room-progress.scene.json",
+    "room-corrupt": "./room-corrupt.scene.json",
+    "room-corrupt-react": "./room-corrupt-react.scene.json",
+    "living-dylan-notice": "./living-dylan-notice.scene.json",
+    "room-dylan-help": "./room-dylan-help.scene.json",
+    "room-recover": "./room-recover.scene.json",
+    "room-review": "./room-review.scene.json",
+    "room-simplify": "./room-simplify.scene.json",
+    "room-deadline-night": "./room-deadline-night.scene.json",
+    "room-are-you-done": "./room-are-you-done.scene.json",
+    "room-send": "./room-send.scene.json",
+    "mail-sent": "./mail-sent.scene.json",
+    "living-boxes": "./living-boxes.scene.json",
+    "room-invite": "./room-invite.scene.json",
+    "mail-invite": "./mail-invite.scene.json",
+    "room-invite-reaction": "./room-invite-reaction.scene.json",
+    "room-prepare": "./room-prepare.scene.json",
+    "browser-one": "./browser-one.scene.json",
+    "final-desk": "./final-desk.scene.json"
+  },
+  "shots": [
+    {
+      "scene": "intro-desk",
+      "from": 0,
+      "duration": 19.12
+    },
+    {
+      "scene": "desk-clutter",
+      "from": 0.25,
+      "duration": 16.33
+    },
+    {
+      "scene": "browser-47",
+      "from": 0.25,
+      "duration": 30.44
+    },
+    {
+      "scene": "room-creative",
+      "from": 0.25,
+      "duration": 14.95
+    },
+    {
+      "scene": "room-chime",
+      "from": 0.25,
+      "duration": 19.09
+    },
+    {
+      "scene": "mail-northline",
+      "from": 0.25,
+      "duration": 13.36
+    },
+    {
+      "scene": "room-smile",
+      "from": 0.25,
+      "duration": 20.95
+    },
+    {
+      "scene": "portfolio-folder",
+      "from": 0.25,
+      "duration": 28.92
+    },
+    {
+      "scene": "room-tutorial",
+      "from": 0.25,
+      "duration": 14.58
+    },
+    {
+      "scene": "browser-rabbit",
+      "from": 0.25,
+      "duration": 15.82
+    },
+    {
+      "scene": "room-late",
+      "from": 0.25,
+      "duration": 17.51
+    },
+    {
+      "scene": "living-morning",
+      "from": 0.25,
+      "duration": 22.5,
+      "transition": {
+        "type": "fade",
+        "duration": 0.6
+      }
+    },
+    {
+      "scene": "living-talk",
+      "from": 0.25,
+      "duration": 15.79
+    },
+    {
+      "scene": "living-fade",
+      "from": 0.25,
+      "duration": 27.3
+    },
+    {
+      "scene": "living-dylan-answer",
+      "from": 0.25,
+      "duration": 10.2
+    },
+    {
+      "scene": "room-resolve",
+      "from": 0.25,
+      "duration": 9.37,
+      "transition": {
+        "type": "fade",
+        "duration": 0.6
+      }
+    },
+    {
+      "scene": "flashback-list",
+      "from": 0.25,
+      "duration": 18.51,
+      "transition": {
+        "type": "fade",
+        "duration": 0.6
+      }
+    },
+    {
+      "scene": "flashback-avoid",
+      "from": 0.25,
+      "duration": 19.89
+    },
+    {
+      "scene": "flashback-organize",
+      "from": 0.25,
+      "duration": 14.91
+    },
+    {
+      "scene": "flashback-client",
+      "from": 0.25,
+      "duration": 28.33
+    },
+    {
+      "scene": "flashback-montage",
+      "from": 0.25,
+      "duration": 26.98
+    },
+    {
+      "scene": "room-confront",
+      "from": 0.25,
+      "duration": 23.04,
+      "transition": {
+        "type": "fade",
+        "duration": 0.6
+      }
+    },
+    {
+      "scene": "room-defend",
+      "from": 0.25,
+      "duration": 23.39
+    },
+    {
+      "scene": "room-upset",
+      "from": 0.25,
+      "duration": 19.33,
+      "transition": {
+        "type": "fade",
+        "duration": 0.6
+      }
+    },
+    {
+      "scene": "experiment-setup",
+      "from": 0.25,
+      "duration": 19.86,
+      "transition": {
+        "type": "fade",
+        "duration": 0.6
+      }
+    },
+    {
+      "scene": "experiment-marks",
+      "from": 0.25,
+      "duration": 19.5
+    },
+    {
+      "scene": "experiment-53",
+      "from": 0.25,
+      "duration": 9.57
+    },
+    {
+      "scene": "experiment-realize",
+      "from": 0.25,
+      "duration": 46.9
+    },
+    {
+      "scene": "room-look-laptop",
+      "from": 0.25,
+      "duration": 2.26
+    },
+    {
+      "scene": "tabs-realization",
+      "from": 0.25,
+      "duration": 7.39
+    },
+    {
+      "scene": "choose-two",
+      "from": 0.25,
+      "duration": 31.95
+    },
+    {
+      "scene": "room-ask-dylan",
+      "from": 0.25,
+      "duration": 19.24
+    },
+    {
+      "scene": "room-clean",
+      "from": 0.25,
+      "duration": 13.18,
+      "transition": {
+        "type": "fade",
+        "duration": 0.6
+      }
+    },
+    {
+      "scene": "kitchen-put",
+      "from": 0.25,
+      "duration": 4.17
+    },
+    {
+      "scene": "kitchen-closed",
+      "from": 0.25,
+      "duration": 5.34
+    },
+    {
+      "scene": "room-plan",
+      "from": 0.25,
+      "duration": 26.35
+    },
+    {
+      "scene": "room-day1",
+      "from": 0.25,
+      "duration": 3.96
+    },
+    {
+      "scene": "room-day3",
+      "from": 0.25,
+      "duration": 18.59
+    },
+    {
+      "scene": "kitchen-retrieve",
+      "from": 0.25,
+      "duration": 8.12
+    },
+    {
+      "scene": "room-distracted",
+      "from": 0.25,
+      "duration": 15.36
+    },
+    {
+      "scene": "room-return",
+      "from": 0.25,
+      "duration": 9.31
+    },
+    {
+      "scene": "room-progress",
+      "from": 0.25,
+      "duration": 29.52
+    },
+    {
+      "scene": "room-corrupt",
+      "from": 0.25,
+      "duration": 16.79,
+      "transition": {
+        "type": "fade",
+        "duration": 0.6
+      }
+    },
+    {
+      "scene": "room-corrupt-react",
+      "from": 0.25,
+      "duration": 18.76
+    },
+    {
+      "scene": "living-dylan-notice",
+      "from": 0.25,
+      "duration": 8.75
+    },
+    {
+      "scene": "room-dylan-help",
+      "from": 0.25,
+      "duration": 17.16
+    },
+    {
+      "scene": "room-recover",
+      "from": 0.25,
+      "duration": 29.98
+    },
+    {
+      "scene": "room-review",
+      "from": 0.25,
+      "duration": 30.27,
+      "transition": {
+        "type": "fade",
+        "duration": 0.6
+      }
+    },
+    {
+      "scene": "room-simplify",
+      "from": 0.25,
+      "duration": 9.15
+    },
+    {
+      "scene": "room-deadline-night",
+      "from": 0.25,
+      "duration": 15.94,
+      "transition": {
+        "type": "fade",
+        "duration": 0.6
+      }
+    },
+    {
+      "scene": "room-are-you-done",
+      "from": 0.25,
+      "duration": 15.9
+    },
+    {
+      "scene": "room-send",
+      "from": 0.25,
+      "duration": 8.62
+    },
+    {
+      "scene": "mail-sent",
+      "from": 0.25,
+      "duration": 14.18
+    },
+    {
+      "scene": "living-boxes",
+      "from": 0.25,
+      "duration": 26.92,
+      "transition": {
+        "type": "fade",
+        "duration": 0.6
+      }
+    },
+    {
+      "scene": "room-invite",
+      "from": 0.25,
+      "duration": 7.18,
+      "transition": {
+        "type": "fade",
+        "duration": 0.6
+      }
+    },
+    {
+      "scene": "mail-invite",
+      "from": 0.25,
+      "duration": 4.89
+    },
+    {
+      "scene": "room-invite-reaction",
+      "from": 0.25,
+      "duration": 15.99
+    },
+    {
+      "scene": "room-prepare",
+      "from": 0.25,
+      "duration": 34.02
+    },
+    {
+      "scene": "browser-one",
+      "from": 0.25,
+      "duration": 19.45
+    },
+    {
+      "scene": "final-desk",
+      "from": 0,
+      "duration": 6.89,
+      "transition": {
+        "type": "crossfade",
+        "duration": 0.6
+      }
+    },
+    {
+      "scene": "browser-rabbit",
+      "from": 0,
+      "duration": 2.81,
+      "muteSpeech": true,
+      "transition": {
+        "type": "crossfade",
+        "duration": 0.25
+      }
+    },
+    {
+      "scene": "room-progress",
+      "from": 14.58,
+      "duration": 3.92,
+      "muteSpeech": true,
+      "transition": {
+        "type": "crossfade",
+        "duration": 0.6
+      }
+    },
+    {
+      "scene": "choose-two",
+      "from": 19.14,
+      "duration": 4.07,
+      "muteSpeech": true,
+      "transition": {
+        "type": "crossfade",
+        "duration": 0.6
+      }
+    },
+    {
+      "scene": "kitchen-put",
+      "from": 0,
+      "duration": 3.57,
+      "muteSpeech": true,
+      "transition": {
+        "type": "crossfade",
+        "duration": 0.25
+      }
+    },
+    {
+      "scene": "room-recover",
+      "from": 10.21,
+      "duration": 2.3,
+      "muteSpeech": true,
+      "transition": {
+        "type": "crossfade",
+        "duration": 0.6
+      }
+    },
+    {
+      "scene": "final-desk",
+      "from": 21.26,
+      "duration": 2.57,
+      "transition": {
+        "type": "flash",
+        "duration": 0.3,
+        "color": "#ffffff"
+      }
+    }
+  ]
+}

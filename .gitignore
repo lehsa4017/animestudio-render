@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build / render outputs (never commit rendered media)
+output/
+*.mp4
+*.webm
+*.mov
+*.gif
+
+# Generated preview frames under output/ are not committed (output/ is fully ignored above).
+# QA evidence frames under productions/<slug>/frames/ ARE committed as production source.
+
+# Environment and logs
+.env
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db

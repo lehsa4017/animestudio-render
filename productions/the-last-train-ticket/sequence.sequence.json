@@ -1,0 +1,51 @@
+{
+  "format": "toon-sequence",
+  "version": 1,
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "scenes": {
+    "hall-search": "./hall-search.scene.json",
+    "hall-envelope": "./hall-envelope.scene.json",
+    "hall-photo": "./hall-photo.scene.json",
+    "hall-ticket": "./hall-ticket.scene.json",
+    "platform-train": "./platform-train.scene.json",
+    "hall-photo2": "./hall-photo2.scene.json"
+  },
+  "shots": [
+    {
+      "scene": "hall-search",
+      "from": 0,
+      "duration": 24.4
+    },
+    {
+      "scene": "hall-envelope",
+      "from": 0.25,
+      "duration": 10.2
+    },
+    {
+      "scene": "hall-photo",
+      "from": 0.25,
+      "duration": 20.6
+    },
+    {
+      "scene": "hall-ticket",
+      "from": 0.25,
+      "duration": 13.4
+    },
+    {
+      "scene": "platform-train",
+      "from": 0.25,
+      "duration": 24
+    },
+    {
+      "scene": "hall-photo2",
+      "from": 0.25,
+      "duration": 24.68,
+      "transition": {
+        "type": "fade",
+        "duration": 0.6
+      }
+    }
+  ]
+}
