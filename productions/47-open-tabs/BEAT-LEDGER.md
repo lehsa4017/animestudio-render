@@ -86,9 +86,9 @@ The last lines (241–247) play over silent replays of earlier blocks (official 
 
 ## Continuity anchors
 
-- **Opening (0:00–0:35):** clean desk in the studio, no cups, no clutter; then the browser `browser-47` with the **47** tab rectangles and the `47 TABS` chip (0:35–1:05) — **47** stays visible through the episode (tab counter keeps 47, never drops) until the cleanup in the bathroom of tabs.
+- **Opening (0:00–0:35):** the studio desk as the narration describes it — laptop on, coffee cups in one corner, sticky notes on the desk, monitor and wall (`intro-desk`, `desk-clutter`); then the browser `browser-47` with the **47** tab rectangles and the `47 TABS` chip (0:35–1:05). **47** stays the tab count through the episode until the cleanup in the bathroom of tabs.
 - **53 marks:** in `experiment-setup / experiment-marks / experiment-53` Miles counts the blank sheet's pencil strokes — the sheet prop draws exactly **53** marks.
 - **The phone** lives in the kitchen drawer (`kitchen-put`, drawer fixture at `drawerSpot`, phone on `drawerInside`) and is retrieved in `kitchen-retrieve`.
-- **Mirrored ending:** `browser-one` shows exactly **1 TAB** ("Interview prep"), then `final-desk` repeats the opening composition — the same clean desk, no cups or clutter, one tab on the laptop.
+- **Mirrored ending:** `browser-one` shows exactly **1 TAB** ("Interview prep", one tab rectangle), then `final-desk` repeats the opening wide framing of the same laptop and the same desk — clean this time (no cups, no notes, only the project folder) — and the final lines play over the silent repo replays.
 - **Rigs/sets reused:** Miles (`miles.toon.json`), Dylan (`dylan.toon.json`), the drawer and the clock are built once and reused in every block; sets `room`, `living`, `kitchen`, `browser47`, `browser1`, `mailInbox`, `mailNorthline`, `mailSent`, `mailInvite`, `portfolio`, `folderGrid`.
 - **Pauses:** `[beat]` markers become ~1 s holds, `[PAUSE 2s]` markers become 2 s holds in the line timings (never visible text).
