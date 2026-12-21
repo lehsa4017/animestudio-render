@@ -162,14 +162,30 @@ if (errors.length || process.argv.includes("--no-write")) process.exit(errors.le
 // 2. Direct: one continuous scene per block + one sequence for the whole episode.
 const { sequence, scenes } = direct(staging, lines, kit);
 
+// Fix duplicate transform attributes in SVG art (invalid SVG that resvg rejects).
+// Some generated layers carry two `transform` attributes on one element; combine them.
+function fixDupTransforms(v: any): any {
+  if (typeof v === "string") {
+    return v.replace(/transform="([^"]+)" transform="([^"]+)"/g, 'transform="$1 $2"');
+  }
+  if (Array.isArray(v)) return v.map(fixDupTransforms);
+  if (v && typeof v === "object") {
+    const r: any = {};
+    for (const [k, x] of Object.entries(v)) r[k] = fixDupTransforms(x);
+    return r;
+  }
+  return v;
+}
+
 // 3. Write the documents the official CLI validates and renders.
 for (const [id, doc] of Object.entries(kit.characters)) {
   writeFileSync(join(dir, "characters", `${id}.toon.json`), JSON.stringify(doc, null, 2));
 }
 for (const [id, scene] of Object.entries(scenes)) {
+  const fixed = fixDupTransforms(scene) as any;
   const doc = {
-    ...scene,
-    characters: Object.fromEntries(Object.keys(scene.characters).map((c) => [c, `./characters/${c}.toon.json`])),
+    ...fixed,
+    characters: Object.fromEntries(Object.keys(fixed.characters).map((c) => [c, `./characters/${c}.toon.json`])),
   };
   writeFileSync(join(dir, `${id}.scene.json`), JSON.stringify(doc, null, 2));
 }
