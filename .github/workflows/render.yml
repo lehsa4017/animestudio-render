@@ -48,7 +48,7 @@ jobs:
             let s = fs.readFileSync(p, 'utf8');
             s = s.replace(
               'return [id, absoluteAudio(await prepareScene(sceneDoc, loadSceneAssets(scenePath, sceneDoc)), scenePath)];',
-              'const sceneAssets = loadSceneAssets(scenePath, sceneDoc); absoluteAudio(sceneDoc, scenePath); return [id, { doc: sceneDoc, assets: sceneAssets }];'
+              'const sceneAssets = loadSceneAssets(scenePath, sceneDoc); const sceneBase = dirname(scenePath); if (sceneDoc.audio) { for (const [aid, src] of Object.entries(sceneDoc.audio)) { if (!isUrl(src)) { sceneDoc.audio[aid] = resolve(sceneBase, src); } } } return [id, { doc: sceneDoc, assets: sceneAssets }];'
             );
             s = s.replace('import { prepareScene } from \"@anime-studio/rigid\";\n', '');
             fs.writeFileSync(p, s);
