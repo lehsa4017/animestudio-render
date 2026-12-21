@@ -53,6 +53,7 @@ jobs:
           COUNT=0
           if [ -n "$SEQUENCE_INPUT" ]; then
             SEQUENCE="$SEQUENCE_INPUT"
+            SLUG=$(echo "$SEQUENCE_INPUT" | sed 's|productions/||; s|/sequence.sequence.json||')
             COUNT=1
           else
             CHANGED=$(git diff --name-only "${{ github.event.before }}" "${{ github.sha }}" 2>/dev/null || echo "")
