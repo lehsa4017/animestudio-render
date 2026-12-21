@@ -67,6 +67,19 @@ jobs:
                   ;;
               esac
             done
+            # Fallback: when only the workflow file changed, render the default production
+            if [ "$COUNT" -eq 0 ]; then
+              for f in $CHANGED; do
+                case "$f" in
+                  .github/workflows/render.yml)
+                    SEQUENCE="productions/47-open-tabs/sequence.sequence.json"
+                    SLUG="47-open-tabs"
+                    COUNT=1
+                    break
+                    ;;
+                esac
+              done
+            fi
           fi
           if [ "$COUNT" -eq 0 ]; then
             echo "count=0" >> "$GITHUB_OUTPUT"
