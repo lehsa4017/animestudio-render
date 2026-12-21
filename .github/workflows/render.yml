@@ -40,6 +40,20 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Patch CLI doctor.js for muteSpeech support
+        run: |
+          node -e "
+            const fs = require('fs');
+            const p = 'node_modules/@anime-studio/cli/dist/doctor.js';
+            let s = fs.readFileSync(p, 'utf8');
+            s = s.replace(
+              'return [id, absoluteAudio(await prepareScene(sceneDoc, loadSceneAssets(scenePath, sceneDoc)), scenePath)];',
+              'const sceneAssets = loadSceneAssets(scenePath, sceneDoc); absoluteAudio(sceneDoc, scenePath); return [id, { doc: sceneDoc, assets: sceneAssets }];'
+            );
+            s = s.replace('import { prepareScene } from \"@anime-studio/rigid\";\n', '');
+            fs.writeFileSync(p, s);
+          "
+
       - name: Install FFmpeg
         run: sudo apt-get update && sudo apt-get install -y ffmpeg
 
