@@ -25,6 +25,8 @@ const T = (x: number, y: number, size: number, fill: string, text: string, weigh
 // ════════════════════════════════════════════════════════════════════════════════════════════
 // PORTFOLIO ARTWORKS — the two projects (and the earlier busy version) as recognizable pieces
 // ════════════════════════════════════════════════════════════════════════════════════════════
+/** Adds a placement transform to an artwork's root group without creating a second transform attribute. */
+const placeArt = (svg: string, transform: string) => svg.replace(/<g transform="([^"]+)"/, `<g transform="${transform} $1"`);
 /** Packaging design: a kraft coffee box with a bold terracotta label and a cup mark. */
 export const PACKAGING_ART = (w = 110, h = 110) => {
   const s = w / 110;
@@ -677,10 +679,10 @@ export function folderGridSet() {
       const x = 150 + c * 168, y = 100 + r * 186;
       if (i === 7) {
         // the packaging project (col 1, row 1)
-        cards.push(`<g><rect x="${x}" y="${y}" width="150" height="160" rx="8" fill="#f3ead8" stroke="#c8583a" stroke-width="3"/>${PACKAGING_ART(84, 84).replace("<g ", `<g transform="translate(${x + 75},${y + 70})" `)}${T(x + 75, y + 146, 13, "#3a3a3a", "pack v3", "bold", "middle")}</g>`);
+        cards.push(`<g><rect x="${x}" y="${y}" width="150" height="160" rx="8" fill="#f3ead8" stroke="#c8583a" stroke-width="3"/>${placeArt(PACKAGING_ART(84, 84), `translate(${x + 75},${y + 70})`)}${T(x + 75, y + 146, 13, "#3a3a3a", "pack v3", "bold", "middle")}</g>`);
       } else if (i === 16) {
         // the coffee shop identity (col 4, row 2)
-        cards.push(`<g><rect x="${x}" y="${y}" width="150" height="160" rx="8" fill="#eef3ee" stroke="#2f7f7a" stroke-width="3"/>${COFFEE_IDENTITY_ART(84, 84).replace("<g ", `<g transform="translate(${x + 75},${y + 70})" `)}${T(x + 75, y + 146, 13, "#2f4f4c", "cafe id", "bold", "middle")}</g>`);
+        cards.push(`<g><rect x="${x}" y="${y}" width="150" height="160" rx="8" fill="#eef3ee" stroke="#2f7f7a" stroke-width="3"/>${placeArt(COFFEE_IDENTITY_ART(84, 84), `translate(${x + 75},${y + 70})`)}${T(x + 75, y + 146, 13, "#2f4f4c", "cafe id", "bold", "middle")}</g>`);
       } else {
         const col = ["#d9d2c4", "#cfd8e0", "#e4d6c8", "#d6dfd2"][i % 4];
         cards.push(`<g><rect x="${x}" y="${y}" width="150" height="160" rx="8" fill="${col}"/><rect x="${x + 12}" y="${y + 12}" width="126" height="96" rx="5" fill="${mix("#ffffff", col, 0.4)}"/><rect x="${x + 14}" y="${y + 122}" width="86" height="9" rx="4" fill="#8d8a82"/><rect x="${x + 14}" y="${y + 138}" width="56" height="7" rx="3" fill="#a8a49a"/>${T(x + 140, y + 24, 12, "#8a5a2b", "WIP", "bold", "end")}</g>`);
@@ -811,12 +813,12 @@ export const PROPS = {
   /** Portfolio card: packaging design. */
   cardPack: {
     radius: 150,
-    art: () => `<g stroke="${INK}" stroke-width="3" stroke-linejoin="round"><rect x="-130" y="-160" width="260" height="330" rx="10" fill="#fbf8f0"/><rect x="-114" y="-144" width="228" height="210" rx="6" fill="#f4e6d0"/>${PACKAGING_ART(150, 150).replace("<g ", `<g transform="translate(0,-44)" `)}<rect x="-114" y="84" width="120" height="14" rx="5" fill="#b9854e" stroke="none"/><rect x="-114" y="110" width="196" height="10" rx="5" fill="#cfc6b4" stroke="none"/><rect x="-114" y="130" width="150" height="10" rx="5" fill="#ded6c6" stroke="none"/><rect x="62" y="80" width="52" height="24" rx="8" fill="#c8583a"/><text x="88" y="97" font-family="${FONT}" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">WIP</text></g>`,
+    art: () => `<g stroke="${INK}" stroke-width="3" stroke-linejoin="round"><rect x="-130" y="-160" width="260" height="330" rx="10" fill="#fbf8f0"/><rect x="-114" y="-144" width="228" height="210" rx="6" fill="#f4e6d0"/>${placeArt(PACKAGING_ART(150, 150), "translate(0,-44)")}<rect x="-114" y="84" width="120" height="14" rx="5" fill="#b9854e" stroke="none"/><rect x="-114" y="110" width="196" height="10" rx="5" fill="#cfc6b4" stroke="none"/><rect x="-114" y="130" width="150" height="10" rx="5" fill="#ded6c6" stroke="none"/><rect x="62" y="80" width="52" height="24" rx="8" fill="#c8583a"/><text x="88" y="97" font-family="${FONT}" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">WIP</text></g>`,
   },
   /** Portfolio card: coffee shop identity. */
   cardCoffee: {
     radius: 150,
-    art: () => `<g stroke="${INK}" stroke-width="3" stroke-linejoin="round"><rect x="-130" y="-160" width="260" height="330" rx="10" fill="#fbf8f0"/><rect x="-114" y="-144" width="228" height="210" rx="6" fill="#eef3ee"/>${COFFEE_IDENTITY_ART(150, 150).replace("<g ", `<g transform="translate(0,-44)" `)}<rect x="-114" y="84" width="130" height="14" rx="5" fill="#2f7f7a" stroke="none"/><rect x="-114" y="110" width="180" height="10" rx="5" fill="#cfc6b4" stroke="none"/><rect x="-114" y="130" width="140" height="10" rx="5" fill="#ded6c6" stroke="none"/><rect x="62" y="80" width="52" height="24" rx="8" fill="#c8583a"/><text x="88" y="97" font-family="${FONT}" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">WIP</text></g>`,
+    art: () => `<g stroke="${INK}" stroke-width="3" stroke-linejoin="round"><rect x="-130" y="-160" width="260" height="330" rx="10" fill="#fbf8f0"/><rect x="-114" y="-144" width="228" height="210" rx="6" fill="#eef3ee"/>${placeArt(COFFEE_IDENTITY_ART(150, 150), "translate(0,-44)")}<rect x="-114" y="84" width="130" height="14" rx="5" fill="#2f7f7a" stroke="none"/><rect x="-114" y="110" width="180" height="10" rx="5" fill="#cfc6b4" stroke="none"/><rect x="-114" y="130" width="140" height="10" rx="5" fill="#ded6c6" stroke="none"/><rect x="62" y="80" width="52" height="24" rx="8" fill="#c8583a"/><text x="88" y="97" font-family="${FONT}" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">WIP</text></g>`,
   },
   /** Portfolio card: the third, long-developed concept (still unfinished). */
   cardConcept: {
